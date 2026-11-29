@@ -241,3 +241,110 @@ Chandragupta II, Chandragupta Vikramaditya, Vikramaditya, Gupta Empire, Gupta dy
 - Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
 - Language: English (bilingual title/description also works for Hindi audience) · **Altered/synthetic content: YES — AI-generated voice & visuals**
 - Playlist position: Ep 2 · End screen: subscribe + Ep 3 · Cards: Ep 3 at 4:30
+
+---
+
+# YouTube Upload Package — EP 3 (Full) — स्कान्दगुप्त और हूण
+
+## Title (Hindi) — 95 chars
+स्कान्दगुप्त — हूणों से भारत की रक्षा, फिर भी साम्राज्य डूबा | The Untold Story of Samudragupta
+
+(Short version — 60 chars: "हूणों को हराया, फिर भी साम्राज्य डूबा — स्कान्दगुप्त #shorts")
+
+## Description (Hindi)
+उसने हूणों को भारत की सीमा के पार भगा दिया था — और फिर भी गुप्त साम्राज्य डूबता चला गया। जानिए स्कान्दगुप्त की पूरी कहानी — कुमारगुप्त के पुत्र, हूणों की दूसरी लहर के खिलाफ अकेला खड़ा योद्धा, और वह जीत जिसकी कीमत इतनी भारी थी कि साम्राज्य कभी पूरी तरह नहीं चढ़ पाया।
+
+~455 CE — कुमारगुप्त की मृत्यु — हूणों की दूसरी लहर उत्तर-पश्चिमी सीमा पर — भक्तरि स्मारक (Bhitari pillar) की गवाही, सुदर्शन झील की मरम्मत (Junagadh शिलालेख, चक्रपालित द्वारा), सिक्कों में मिलावट — जीत "वीर" तो थी, पर खज़ाने को खाली कर गई।
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: गुप्तों का आखिरी महान सम्राट
+0:25 — 455 ईसवी का संकट: हूणों की आहट
+1:06 — हूणों को खदेड़ दिया: उत्तर-पश्चिमी सीमा की जीत
+1:38 — भेतरी स्तंभ की गवाही (Bhitari Pillar)
+2:04 — सुदर्शन झील: मरम्मत और चक्रपालित की भक्तरि
+2:38 — हार की कीमत: सिक्कों में मिलावट और साम्राज्य की थकान
+3:14 — सच क्या था? जीत और पतन दोनों
+3:44 — समापन: एपिसोड 4 — गुप्त सूर्यास्त
+
+═══════════════════════
+📜 इस वीडियो में
+═══════════════════════
+• Bhitari pillar inscription — हूण युद्धों का समकालीन प्रमाण
+• सुदर्शन झील की मरम्मत — Junagadh शिलालेख (चक्रपालित द्वारा)
+• सिक्कों की मिलावट — numismatics से गिरावट का दस्तावेज़
+• नाटक बनाम अभिलेख — क्या सच है, क्या दंतकथा
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta
+
+प्रामाणिक स्रोत: Bhitari pillar, Junagadh शिलालेख, गुप्त सिक्के, Skandagupta की वंशावली अभिलेख। Drama और inscriptions अलग-अलग हैं — वीडियो में दोनों को अलग करके दिखाया गया है।
+
+🎵 Music: tanpura drone / royalty-free (upload से पहले जोड़ें)
+🤖 आवाज़ और तस्वीरें AI-generated हैं (एकल महिला narrator) — स्रोत ऊपर दिए गए हैं।
+
+#स्कान्दगुप्त #हुण #गुप्तसाम्राज्य #BhitariPillar #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+स्कान्दगुप्त, Skandagupta, हूण, Huna, Gupta Empire, गुप्त साम्राज्य, Bhitari Pillar, Junagadh, सुदर्शन झील, कुमारगुप्त, Indian History, Golden Age, Indian history channel, गुप्त सम्राट, Skanda Gupta, Huna invasion, गुप्त वंश
+
+## Upload settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: Hindi · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 3 · End screen: subscribe + Ep 4 · Cards: Ep 4 at 3:44
+
+---
+
+## Title — 98 chars
+Skandagupta — He Saved India from the Hunas, But Not His Empire | The Untold Story of Samudragupta
+
+(Alt — 84 chars: "Skandagupta: The Last Great Gupta — The Huna Wars | The Untold Story of Samudragupta")
+(Short version — 57 chars: "He defeated the Hunas — but his empire still fell #shorts")
+
+## Description
+He drove the Hunas beyond India's frontier — and yet the Gupta Empire sank anyway. This is the complete story of Skandagupta — son of Kumaragupta, the lone warrior against the second Huna wave, and the victory whose price was so heavy the empire never truly recovered.
+
+~455 CE — Kumaragupta's death — the second Huna wave on the northwest frontier — the Bhitari pillar inscription (Skandagupta's own memorial), the repair of Sudarshana Lake (Junagadh inscription, by Chakrapalita), the debasement of coins — a "heroic" win that drained the treasury.
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: the last great Gupta emperor
+0:25 — The crisis of 455 CE: the Huna tide rises
+1:06 — The Hunas repelled: victory on the northwest frontier
+1:38 — The Bhitari Pillar: Skandagupta's own testimony
+2:04 — Sudarshana Lake: repair and Chakrapalita's devotion
+2:38 — The price of victory: debased coins and an exhausted empire
+3:14 — What was actually true? Both victory and collapse
+3:44 — Closing: Episode 4 — the fall of the Guptas
+
+═══════════════════════
+📜 In this video
+═══════════════════════
+• Bhitari pillar inscription — contemporary proof of the Huna wars
+• Sudarshana Lake repair — Junagadh inscription (by Chakrapalita)
+• Coin debasement — numismatic evidence of decline
+• Drama vs inscription — what is fact, what is legend
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta
+
+Sources: Bhitari pillar, Junagadh inscription, Gupta coinage, Skandagupta genealogy inscriptions. Drama and inscriptions separated throughout.
+
+🎵 Music: tanpura drone / royalty-free (add before upload)
+🤖 Voice and images are AI-generated (single female narrator) — sources listed above.
+
+#Skandagupta #Huna #GuptaEmpire #BhitariPillar #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+Skandagupta, Skanda Gupta, Huna, Hunas, Gupta Empire, Bhitari Pillar, Junagadh inscription, Sudarshana Lake, Kumaragupta, Indian history, Golden Age, Gupta dynasty, Huna invasion, ancient India, history
+
+## Settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: English (bilingual title also works) · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 3 · End screen: subscribe + Ep 4 · Cards: Ep 4 at 3:44
