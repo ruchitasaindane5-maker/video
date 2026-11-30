@@ -1,14 +1,65 @@
 {
   "vertical": true,
-  "resolution": [1080, 1920],
+  "resolution": [
+    1080,
+    1920
+  ],
   "fps": 30,
   "tag": "HRIDAAN BUILDERS AND DEVELOPERS",
   "scenes": [
-    { "image": "assets/hridaan/01-elevation-3d.jpg", "audio": ["audio/hridaan/01-narrator.wav"], "text": "स्वप्नातलं घर आता प्रत्यक्षात", "hold": 0.6 },
-    { "image": "assets/hridaan/01-elevation-3d.jpg", "audio": ["audio/hridaan/02-narrator.wav"], "text": "पिंप्राळा — उत्तम ठिकाण", "hold": 0.6 },
-    { "image": "assets/hridaan/02-plan-sheet.jpg", "audio": ["audio/hridaan/03-narrator.wav"], "text": "रो हाऊस १ व २ — प्रशस्त प्लॉट", "hold": 0.6 },
-    { "image": "assets/hridaan/04-ground-floor-plan.jpg", "audio": ["audio/hridaan/04-narrator.wav"], "text": "ग्राउंड फ्लोअर — प्रशस्त घर", "hold": 0.6 },
-    { "image": "assets/hridaan/03-first-floor-plan.jpg", "audio": ["audio/hridaan/05-narrator.wav"], "text": "फर्स्ट फ्लोअर — बेडरूम व टेरेस", "hold": 0.6 },
-    { "image": "assets/hridaan/02-poster-floorplans.jpg", "audio": ["audio/hridaan/06-narrator.wav"], "text": "आजच संपर्क करा — घर बुक करा", "hold": 1.2 }
+    {
+      "image": "assets/hridaan/01-elevation-3d.jpg",
+      "audio": [
+        "audio/hridaan/01-narrator.wav"
+      ],
+      "text": "स्वप्नातलं घर आता प्रत्यक्षात",
+      "hold": 0.6,
+      "zoom": "in"
+    },
+    {
+      "image": "assets/hridaan/01-elevation-3d.jpg",
+      "audio": [
+        "audio/hridaan/02-narrator.wav"
+      ],
+      "text": "पिंप्राळा — उत्तम ठिकाण",
+      "hold": 0.6,
+      "zoom": "out"
+    },
+    {
+      "image": "assets/hridaan/02-plan-sheet.jpg",
+      "audio": [
+        "audio/hridaan/03-narrator.wav"
+      ],
+      "text": "रो हाऊस १ व २ — प्रशस्त प्लॉट",
+      "hold": 0.6,
+      "zoom": "in"
+    },
+    {
+      "image": "assets/hridaan/04-ground-floor-plan.jpg",
+      "audio": [
+        "audio/hridaan/04-narrator.wav"
+      ],
+      "text": "ग्राउंड फ्लोअर — प्रशस्त घर",
+      "hold": 0.6,
+      "zoom": "out"
+    },
+    {
+      "image": "assets/hridaan/03-first-floor-plan.jpg",
+      "audio": [
+        "audio/hridaan/05-narrator.wav"
+      ],
+      "text": "फर्स्ट फ्लोअर — बेडरूम व टेरेस",
+      "hold": 0.6,
+      "zoom": "in"
+    },
+    {
+      "image": "assets/hridaan/02-poster-floorplans.jpg",
+      "audio": [
+        "audio/hridaan/06-narrator.wav"
+      ],
+      "text": "आजच संपर्क करा — घर बुक करा",
+      "hold": 1.2,
+      "zoom": "out"
+    }
   ]
 }

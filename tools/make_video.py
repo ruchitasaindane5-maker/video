@@ -23,7 +23,7 @@ from pathlib import Path
 import imageio_ffmpeg
 import numpy as np
 import soundfile as sf
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from scipy.signal import resample_poly
 
 
@@ -64,6 +64,30 @@ def load_scene_audio(files, sr_target=44100):
         parts.append(mono)
         parts.append(pause)
     return np.concatenate(parts), sr_target
+
+
+
+def make_scene_base(image_path, W: int, H: int, workdir: Path, idx: int) -> Path:
+    """2x canvas for zoompan: blurred cover background + contain-fitted
+    FULL image centred on top — nothing is cropped off the sides, so
+    floor plans / posters stay fully readable in vertical video."""
+    W2, H2 = W * 2, H * 2
+    im = Image.open(image_path).convert("RGB")
+    bg = im.copy()
+    scale = max(W2 / bg.width, H2 / bg.height)
+    bg = bg.resize((int(bg.width * scale + 0.5), int(bg.height * scale + 0.5)),
+                   Image.LANCZOS)
+    bx = (bg.width - W2) // 2
+    by = (bg.height - H2) // 2
+    bg = bg.crop((bx, by, bx + W2, by + H2)).filter(ImageFilter.GaussianBlur(40))
+    bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), 0.35)
+    sfit = min(W2 / im.width, H2 / im.height)
+    fg = im.resize((int(im.width * sfit + 0.5), int(im.height * sfit + 0.5)),
+                   Image.LANCZOS)
+    bg.paste(fg, ((W2 - fg.width) // 2, (H2 - fg.height) // 2))
+    out = workdir / f"base-{idx:02d}.png"
+    bg.save(out)
+    return out
 
 
 def make_caption_overlay(W: int, H: int, tag: str = "THE UNTOLD STORY OF SAMUDRAGUPTA") -> Image.Image:
@@ -130,19 +154,24 @@ def render_scene(idx, scene, W, H, fps, workdir: Path, tag: str = "THE UNTOLD ST
     else:
         font_arg = FONT_CANDIDATES[0]
 
+    base_img = make_scene_base(image, W, H, workdir, idx)
+    zoom_mode = scene.get("zoom", "in")
+    if zoom_mode == "out":
+        z_expr = "if(eq(on,1),1.12,max(zoom-0.0011,1.0))"
+    elif zoom_mode == "none":
+        z_expr = "1.0"
+    else:
+        z_expr = "min(zoom+0.0011,1.12)"
     out = workdir / f"scene-{idx:02d}.mp4"
     vf = (
-        f"scale={W}:{H}:force_original_aspect_ratio=increase,"
-        f"crop={W}:{H},"
-        f"scale={W*2}:{H*2},"
-        f"zoompan=z='min(zoom+0.0011,1.12)':d={frames}:"
+        f"zoompan=z='{z_expr}':d={frames}:"
         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={fps},"
         f"fade=t=in:st=0:d=0.35,fade=t=out:st={max(0.0, dur-0.45):.3f}:d=0.45,"
         f"format=yuv420p"
     )
     run([
         FFMPEG, "-y",
-        "-loop", "1", "-framerate", str(fps), "-i", str(image),
+        "-loop", "1", "-framerate", str(fps), "-i", str(base_img),
         "-i", str(scene_wav),
         "-loop", "1", "-framerate", str(fps), "-i", str(overlay_path),
         "-filter_complex",
