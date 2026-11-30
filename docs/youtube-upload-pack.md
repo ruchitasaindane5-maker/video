@@ -348,3 +348,127 @@ Skandagupta, Skanda Gupta, Huna, Hunas, Gupta Empire, Bhitari Pillar, Junagadh i
 - Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
 - Language: English (bilingual title also works) · **Altered/synthetic content: YES — AI-generated voice & visuals**
 - Playlist position: Ep 3 · End screen: subscribe + Ep 4 · Cards: Ep 4 at 3:44
+
+---
+
+# YouTube Upload Package — EP 4 (Full) — गुप्त सूर्यास्त / हूण / यशोधर्मन
+
+## Title (Hindi) — 64 chars
+गुप्त सूर्यास्त — जब आखिरी दीवार गिर गई: हूणों की वापसी (पूरा सच) | The Untold Story of Samudragupta
+
+(Short version: "आखिरी दीवार गिर गई — Gupta Empire का सूर्यास्त #shorts")
+
+## Description (Hindi)
+467 ईसवी — स्कान्दगुप्त का निधन। और एक ऐसा साम्राज्य जो कभी उपमहाद्वीप पर राज करता था — अब अपनी सीमाएँ समेट रहा था। जानिए उस गिरावट की पूरी कहानी — हूणों की तीसरी लहर के तोरामण और मिहिरकुल, मलवा के यशोधर्मन की सोन्दानी विजय (~528 ईस्वी), नरसिंहगुप्त का संघर्ष, Mandasor के विजय स्तंभ — और आखिर में कन्नौज, थानेसर और मगध में बँटा हुआ साम्राज्य।
+
+पुरानी कहानियों में मिहिरकुल को एक जल्लाद की तरह दिखाया गया है — पर ध्यान रखिए: पुराण, राजतरंगिणी और ह्वेनसांग के वर्णन एकतरफा हो सकते हैं; कुछ इतिहासकार मानते हैं कि ये विवरण उसके विरोधियों का प्रचार भी थे। यह एपिसोड दोनों संस्करण दिखाता है — अभिलेख और दंतकथा, साफ-साफ अलग करके।
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: गुप्त सूर्यास्त
+0:40 — 467: बिना नेतृत्व के — पुरुगुप्त और उसके बाद
+1:50 — तोरामण की वापसी: पंजाब, सिंध, राजस्थान
+3:05 — मिहिरकुल: क्रूर शासक या प्रचार का शिकार?
+4:20 — दो दीवारें: यशोधर्मन (सोन्दानी, ~528 CE) और नरसिंहगुप्त
+5:45 — साम्राज्य के टुकड़े: कन्नौज, थानेसर, मगध
+7:00 — सच क्या था? ट्रिगर बनाम जड़
+7:50 — समापन: एपिसोड 5 — हर्ष
+
+═══════════════════════
+📜 इस वीडियो में
+═══════════════════════
+• सोन्दानी की लड़ाई (~528 CE) — यशोधर्मन का मिहिरकुल पर विजय; Mandasor के दो विजय स्तंभ आज भी मौजूद
+• मिहिरकुल की कथा — पुराण, राजतरंगिणी, ह्वेनसांग — तीन अलग स्रोत, तीन अलग कोण (विरोधियों के आख्यान की संभावना के साथ)
+• तोरामण (~500–510 CE) — गुप्त-छाप के सिक्के बदले, पश्चिमी राजाओं पर प्रभुत्व
+• मौखरि (कन्नौज), पुष्यभूति (थानेसर), मगध के अवशिष्ट गुप्त — तीन उत्तराधिकारी शक्तियाँ
+• क्यों हुण एक ट्रिगर थे, पतन की जड़ नहीं: सोने की मिलावट, स्थानीय सरदार, राजधानी की पकड़
+• गुप्त विरासत: अंक प्रणाली, शून्य, नालंदा, संस्कृत का स्वर्ण युग
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta
+
+प्रामाणिक स्रोत: Mandasor विजय स्तंभ अभिलेख, Rajatarangini (कलहण), पुराण, ह्वेनसांग का यात्रा-वृत्तांत, गुप्त/तोरामण के सिक्के। Drama और अभिलेख अलग-अलग हैं — वीडियो में दोनों को अलग करके दिखाया गया है।
+
+🎵 Music: tanpura drone / royalty-free (upload से पहले जोड़ें)
+🤖 आवाज़ और तस्वीरें AI-generated हैं (एकल महिला narrator) — स्रोत ऊपर दिए गए हैं।
+
+#हूण #Mihirakula #गुप्तसाम्राज्य #यशोधर्मन #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+गुप्त सूर्यास्त, Gupta Empire fall, हूण, Huna, मिहिरकुल, Mihirakula, यशोधर्मन, Yashodharman, Mandasor, सोन्दानी, Toramana, तोरामण, पुरुगुप्त, नरसिंहगुप्त, Narsingh Gupta, Skandagupta death, Gupta dynasty decline, भारतीय इतिहास, Indian history, 600 AD India, The Untold Story of Samudragupta
+
+## Upload settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: Hindi · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 4 · End screen: subscribe + Ep 5 · Cards: Ep 5 at 7:50
+
+---
+
+## Title — 98 chars
+The Fall of the Guptas — Toramana, Mihirakula & the Battle of Sondani | The Untold Story of Samudragupta
+
+(Short version: "The last wall fell — the twilight of the Gupta Empire #shorts")
+
+## Description
+467 CE — Skandagupta died, and the empire that had ruled the subcontinent began to shrink. This is the full story of that fall — the Huna waves under Toramana and Mihirakula, the young Aulikara king Yashodharman's victory at Sondani (c. 528 CE), Narasimhagupta's struggle, the pillars of Mandasor — and finally an empire broken into Kanauj, Thanesar and Magadha.
+
+Mihirakula is remembered as a tyrant — but remember: the Puranas, Kalhana's Rajatarangini and Xuanzang may all be one-sided; some historians read these accounts as enemy propaganda. This episode shows both versions — inscription and legend, clearly separated.
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: the twilight of the Guptas
+0:40 — 467: leaderless — Purugupta and after
+1:50 — Toramana's return: Punjab, Sindh, Rajasthan
+3:05 — Mihirakula: tyrant or propaganda?
+4:20 — Two walls: Yashodharman (Sondani, c. 528 CE) and Narasimhagupta
+5:45 — The fragments: Kanauj, Thanesar, Magadha
+7:00 — What was actually true? Trigger vs root cause
+7:50 — Closing: Episode 5 — Harsha
+
+═══════════════════════
+📜 In this video
+═══════════════════════
+• Battle of Sondani (c. 528 CE) — Yashodharman's victory over Mihirakula; the Mandasor victory pillars stand today
+• The Mihirakula legend — Puranas, Rajatarangini, Xuanzang: three sources, three angles
+• Toramana (c. 500–510 CE) — overstruck Gupta coins under his name
+• Maukharis (Kanauj), Pushyabhutis (Thanesar), residual Guptas (Magadha) — three successor powers
+• Why the Hunas were a trigger, not the root: debased coins, local chiefs, lost grip on the capital
+• The living Gupta legacy: zero, the decimal system, Nalanda, Sanskrit's golden age
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta
+
+Sources: Mandasor victory-pillar inscriptions, Kalhana's Rajatarangini, the Puranas, Xuanzang's travelogue, Gupta/Toramana coinage. Drama and inscriptions are separated throughout.
+
+🎵 Music: tanpura drone / royalty-free (add before upload)
+🤖 Voice and images are AI-generated (single female narrator) — sources listed above.
+
+#Mihirakula #Hunas #GuptaEmpire #Yashodharman #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+Fall of Gupta Empire, Mihirakula, Hunas, Huna invasion, Yashodharman, Mandasor, Sondani, Toramana, Purugupta, Narasimhagupta, Skandagupta, Gupta dynasty decline, Indian history, ancient India, The Untold Story of Samudragupta
+
+## Settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: English (bilingual title works) · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 4 · End screen: subscribe + Ep 5 · Cards: Ep 5 at 7:50
+
+---
+
+# YouTube Upload Package — EP 4 (Short)
+
+## Title
+आखिरी दीवार गिर गई — Gupta Empire का सूर्यास्त #shorts
+
+## Description
+स्कान्दगुप्त के बाद ~467 ईस्वी — गुप्त साम्राज्य नेतृत्व के बिना लड़खड़ाया। तोरामण, मिहिरकुल — और दो योद्धा जो रास्ते में खड़े रहे: यशोधर्मन और नरसिंहगुप्त। ~528 ईस्वी सोन्दानी की लड़ाई। फिर भी साम्राज्य टुकड़ों में बँट गया। पूरी कहानी चैनल पर 👇\nPlaylist: The Untold Story of Samudragupta\n\n#GuptaEmpire #Mihirakula #Huna #IndianHistory #Shorts #GuptaSuryaast
+
+## Settings
+- Vertical 9:16, #shorts in title, playlist linked, Altered/synthetic content: **Yes (AI)**
+- Playlist position: Ep 4 Short
