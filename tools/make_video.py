@@ -125,6 +125,9 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     bar_h = int(H * (0.14 if vertical else 0.17))
     bar_top = H - bar_h
     fontsize = int(H * (0.036 if vertical else 0.046))
+    _est = max(1, len(caption_text))
+    _max_fs = int((W * 0.88) / (_est * 0.60))
+    fontsize = min(fontsize, max(28, _max_fs))
     cap_y = bar_top + (bar_h - fontsize) // 2
     caption_text = scene.get("text", "")
     has_deva = any("\u0900" <= ch <= "\u097f" for ch in caption_text)

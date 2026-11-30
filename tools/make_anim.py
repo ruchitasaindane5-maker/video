@@ -384,6 +384,9 @@ def main():
             bar_h = int(height * (0.14 if vertical else 0.17))
             bar_top = height - bar_h
             fontsize = int(height * (0.036 if vertical else 0.046))
+            _est = max(1, len(caption_text))
+            _max_fs = int((width * 0.88) / (_est * 0.60))
+            fontsize = min(fontsize, max(28, _max_fs))
             cap_y = bar_top + (bar_h - fontsize) // 2
             has_deva = any("\u0900" <= ch <= "\u097f" for ch in scene.get("text", ""))
             font_arg = str(noto_bold) if (has_deva and noto_bold.exists()) else FONT_CANDIDATES[0]
