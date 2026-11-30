@@ -66,7 +66,7 @@ def load_scene_audio(files, sr_target=44100):
     return np.concatenate(parts), sr_target
 
 
-def make_caption_overlay(W: int, H: int) -> Image.Image:
+def make_caption_overlay(W: int, H: int, tag: str = "THE UNTOLD STORY OF SAMUDRAGUPTA") -> Image.Image:
     """Dark bottom bar + gold accent line + English brand tag.
     Hindi/Unicode caption text is drawn by ffmpeg drawtext (HarfBuzz) —
     PIL without raqm cannot shape Devanagari."""
@@ -79,7 +79,7 @@ def make_caption_overlay(W: int, H: int) -> Image.Image:
     d.rectangle([0, y0, W, H], fill=(8, 6, 4, 165))
     d.rectangle([0, y0, W, y0 + accent], fill=(212, 175, 55, 255))
     tag_font = get_font(int(H * 0.020))
-    d.text((int(W * 0.045), int(H * 0.028)), "THE UNTOLD STORY OF SAMUDRAGUPTA",
+    d.text((int(W * 0.045), int(H * 0.028)), tag,
             font=tag_font, fill=(212, 175, 55, 220))
     return img
 
@@ -91,7 +91,7 @@ def run(cmd):
     return res
 
 
-def render_scene(idx, scene, W, H, fps, workdir: Path):
+def render_scene(idx, scene, W, H, fps, workdir: Path, tag: str = "THE UNTOLD STORY OF SAMUDRAGUPTA"):
     image = Path(scene["image"])
     audio_files = [Path(f) for f in scene["audio"]]
     for f in audio_files:
@@ -111,7 +111,7 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
 
     # caption overlay png (bar + tag only)
     overlay_path = workdir / f"overlay-{idx:02d}.png"
-    overlay = make_caption_overlay(W, H)
+    overlay = make_caption_overlay(W, H, tag)
     overlay.save(overlay_path)
 
     # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
@@ -173,8 +173,9 @@ def main():
     with tempfile.TemporaryDirectory(prefix="brag-render-") as tmp:
         workdir = Path(tmp)
         scene_files = []
+        tag = cfg.get("tag", "THE UNTOLD STORY OF SAMUDRAGUPTA")
         for i, scene in enumerate(cfg["scenes"], 1):
-            path, dur = render_scene(i, scene, W, H, fps, workdir)
+            path, dur = render_scene(i, scene, W, H, fps, workdir, tag)
             scene_files.append(path)
             total += dur
             print(f"scene {i:02d}: {dur:.1f}s -> {path.name}")
