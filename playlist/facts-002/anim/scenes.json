@@ -1,0 +1,13 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": null, "anim": "hook", "audio": ["audio/facts-002/01-narrator.wav"], "text": "पानीपत की 3 लड़ाइयाँ", "hold": 0.7 },
+    { "image": null, "anim": "s1526", "audio": ["audio/facts-002/02-narrator.wav"], "text": "तथ्य 1·2 — 1526: बबर बनाम लोधी", "hold": 0.5 },
+    { "image": null, "anim": "s1556", "audio": ["audio/facts-002/03-narrator.wav"], "text": "तथ्य 3·4 — 1556: हेमू का उत्थान और तीर", "hold": 0.5 },
+    { "image": null, "anim": "s1761", "audio": ["audio/facts-002/04-narrator.wav"], "text": "तथ्य 5 — 1761: मराठा की सबसे भारी हार", "hold": 0.5 },
+    { "image": null, "anim": "s_map", "audio": ["audio/facts-002/05-narrator.wav"], "text": "तथ्य 6 — पानीपत क्यों?", "hold": 0.5 },
+    { "image": null, "anim": "outro", "audio": ["audio/facts-002/06-narrator.wav"], "text": "रोज़ नए Facts — Subscribe", "hold": 1.2 }
+  ]
+}
