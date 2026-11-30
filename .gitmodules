@@ -1,0 +1,3 @@
+[submodule "tools/anim-studio"]
+	path = tools/anim-studio
+	url = https://github.com/DvaitAI-tech/anim-studio.git

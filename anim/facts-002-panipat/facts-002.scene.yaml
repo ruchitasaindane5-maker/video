@@ -1,0 +1,61 @@
+# Anim-Studio compatible scene — Facts Short #002: पानीपत
+# Requires a built character (e.g. `python build_character.py ../../../tools/anim-studio/characters/riya/character.yaml`
+# from your anim-studio checkout — see repo README/docs/CHARACTER_PIPELINE.md) and Blender 4.5+.
+# Subprocess pipeline notes: 16:9 is the reference path; 9:16 works per scene.schema.md but is less tested.
+# Voice: Orpheus Hindi female 'ऋतिका' (anim-studio's built-in Hindi female). Channel voice for
+#        assembled episodes is the Arena TTS voice-02 — to keep character elsewhere, the facts series
+#        intentionally uses ऋतिका here like other anim-studio stories.
+title: "Facts #002 — पानीपत की 3 लड़ाइयाँ"
+fps: 30
+aspects: [9x16, 16x9]
+hdri: null            # graceful fallback: flat world lighting (assets gitignored; Poly Haven HDRI optional)
+hdri_strength: 1.0
+
+positions:
+  stand_center: {loc: [0, -0.2, 0], face: 165}
+  stand_side:   {loc: [1.6, 0.4, 0], face: 205}
+
+cast:
+  narrator:
+    use: riya                                        # built storyteller character (see docs/CHARACTER_PIPELINE.md)
+    voice: {engine: orpheus, voice: "ऋतिका", lang: hi}
+    clothes: {kind: skirt, shirt: [0.96, 0.82, 0.24], lower: [0.32, 0.18, 0.52]}  # saffron+royal purple: facts-brand palette
+
+shots:
+  - id: hook
+    camera: {shot: wide, on: [narrator], move: push_in}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "पंद्रह सौ छब्बीस… पंद्रह सौ छप्पन… सत्रह सौ इकसठ — तीन लड़ाइयाँ, एक मैदान, पानीपत। हर बार यहाँ भारत का अगला राजा तय हुआ। आज छह अनकहे Facts।"}
+
+  - id: s1526
+    camera: {shot: medium, on: [narrator], move: push_in}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "Fact अध्याय एक — बबर की केवल बारह हज़ार सेना ने कई गुना बड़ी सेना को हराया, क्योंकि तोपें उनके पास थीं।"}
+      - {who: narrator, line: "अध्याय दो — इब्राहिम लोधी की मौत के साथ दिल्ली में लोधी वंश ख़त्म हुआ, और मुग़ल शासन शुरू हुआ।"}
+
+  - id: s1556
+    camera: {shot: medium, on: [narrator], move: static}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "अध्याय तीन — सोलह सौ छप्पन में हेमू ने अकबर की सेना को पहले ही कई बार हराया और दिल्ली भी जीती — राजा विक्रमादित्य कहलाया।"}
+      - {who: narrator, line: "अध्याय चार — लेकिन पानीपत में एक तीर उसकी आँख में लगा। वो धराशाई हुए, सेना बिखर गई, और तेरह साल के अकबर का राज बचा।"}
+
+  - id: s1761
+    camera: {shot: wide, on: [narrator], move: push_in}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "अध्याय पाँच — सत्रह सौ इकसठ में अहमदशाह अब्दाली ने मराठा सेना को हराया — उनके इतिहास की सबसे भारी हार। आँकड़े विवादित हैं, पर साफ़ है — पेशवाई कभी पूरी तरह नहीं चढ़ पाई।"}
+
+  - id: why_panipat
+    camera: {shot: wide, on: [narrator]}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "अध्याय छह — तीनों बार एक ही पैटर्न: दिल्ली का रास्ता पानीपत से ही जाता है। समतल मैदान, पानी की व्यवस्था, और जिसके logistics बेहतर — उसकी जीत।"}
+
+  - id: outro
+    camera: {shot: medium, on: [narrator], move: static}
+    cast: [{who: narrator, at: stand_center, action: talk_gesture}]
+    dialogue:
+      - {who: narrator, line: "ऐसे ही रोज़ाना भारत के इतिहास के अनकहे Facts — चैनल को subscribe करें, कल फिर मिलेंगे।"}
