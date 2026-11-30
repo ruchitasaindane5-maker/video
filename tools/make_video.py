@@ -66,10 +66,13 @@ def load_scene_audio(files, sr_target=44100):
     return np.concatenate(parts), sr_target
 
 
+import os
+
 def make_caption_overlay(W: int, H: int) -> Image.Image:
-    """Dark bottom bar + gold accent line + English brand tag.
+    """Dark bottom bar + gold accent line + brand tag.
     Hindi/Unicode caption text is drawn by ffmpeg drawtext (HarfBuzz) —
-    PIL without raqm cannot shape Devanagari."""
+    PIL without raqm cannot shape Devanagari.
+    Brand tag comes from FACTS_BRAND env var; defaults to the history-facts series."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     vertical = H > W
@@ -79,7 +82,8 @@ def make_caption_overlay(W: int, H: int) -> Image.Image:
     d.rectangle([0, y0, W, H], fill=(8, 6, 4, 165))
     d.rectangle([0, y0, W, y0 + accent], fill=(212, 175, 55, 255))
     tag_font = get_font(int(H * 0.020))
-    d.text((int(W * 0.045), int(H * 0.028)), "THE UNTOLD STORY OF SAMUDRAGUPTA",
+    brand = os.environ.get("FACTS_BRAND", "BHARAT KE ANKAHE FACTS")
+    d.text((int(W * 0.045), int(H * 0.028)), brand,
             font=tag_font, fill=(212, 175, 55, 220))
     return img
 
