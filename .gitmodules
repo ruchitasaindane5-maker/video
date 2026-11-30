@@ -1,3 +1,6 @@
 [submodule "tools/anim-studio"]
 	path = tools/anim-studio
 	url = https://github.com/DvaitAI-tech/anim-studio.git
+[submodule "tools/poseforge"]
+	path = tools/poseforge
+	url = https://github.com/wolfgangjblack/poseforge.git
