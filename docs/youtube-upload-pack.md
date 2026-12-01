@@ -472,3 +472,76 @@ Fall of Gupta Empire, Mihirakula, Hunas, Huna invasion, Yashodharman, Mandasor, 
 ## Settings
 - Vertical 9:16, #shorts in title, playlist linked, Altered/synthetic content: **Yes (AI)**
 - Playlist position: Ep 4 Short
+
+---
+
+# YouTube Upload Package — EP 5 (Full) — हर्ष / Harshavardhana
+
+## Title (Hindi) — 62 chars
+हर्ष — वो 16 साल का लड़का जिसने फिर से भारत को एक किया | Harshavardhana (पूरा सच) | The Untold Story of Samudragupta
+
+(Short version: "वो 16 साल का लड़का जिसने फिर से भारत को एक किया — Harsha #shorts")
+
+## Description (English)
+The Gupta sun had set — and India lay broken into small kingdoms, small ambitions. Then a sixteen-year-old prince from Thanesar did what the Guptas had done: he reunited northern India. This is the complete story of Harshavardhana — history just calls him "Harsha".
+
+Orphaned by the murder of his elder brother Rajyavardhana (by Bengal's Sasanka), with his sister Rajyashri imprisoned at Kanauj, the 16-year-old was placed on the throne of Thanesar — and swore, says Bana in the Harshacharita, not to eat until the prison walls were broken. What followed: war against Sasanka, alliance with Bhaskaravarman of Assam, Kanauj as the new capital, an empire from Punjab to Magadha — and one wall he could never cross: the Narmada, where Chalukya emperor Pulakeshin II defeated him (Aihole inscription, c. 618 CE). Then came Xuanzang — 13 years in India, the nine temples of Nalanda, the five-yearly Prayag mahadana where Harsha gave away everything. And in 647 CE, Harsha died without an heir — his minister Arjuna seized power, robbed the Chinese embassy of Wang Xuanze, fled, and was dragged back by a Chinese army. One of history's strangest turns.
+
+Bana's Harshacharita and Xuanzang's Si-Yu-Ki are both courtly, admiring sources — treat them accordingly. South India was never his. The empire collapsed within years of his death because he left no heir. Harsha was the last Gupta dream — "one India" — a dream that lived in the future, not the past.
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: the last great king of North India
+0:28 — 16 की उम्र में सम्राट: Rajyavardhana's murder, the throne
+1:07 — A united North: Kanauj becomes the capital
+1:44 — नर्मदा की दीवार: Pulakeshin II, Aihole inscription (c. 618 CE)
+2:19 — Xuanzang & Nalanda: 13 years in India, the Prayag mahadana
+3:00 — 647 CE: death, Arjuna, and the Chinese army that came for him
+3:40 — What was actually true? The last Gupta dream
+4:14 — Closing: watch the full playlist — Ep 1 to 5
+
+═══════════════════════
+📜 In this video
+═══════════════════════
+• Rajyavardhana's assassination by Sasanka of Bengal — and the making of a teenage emperor
+• Kanauj as the new imperial capital — the arc of Gupta → Pushyabhuti power
+• Harsha as Sanskrit poet-playwright — Ratnavali, Priyadarshika, Nagananda (unmatched for an Indian emperor)
+• Pulakeshin II's Aihole inscription — the one king Harsha never beat
+• Xuanzang's Si-Yu-Ki — Nalanda, peaceful subjects, the five-yearly Prayag mahadana
+• Wang Xuanze's 647–648 CE expedition — a Chinese army fighting inside India
+• Was Harsha really "the unifier"? Courtly sources vs reality — separated honestly
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta
+
+Sources: Bana's Harshacharita, Xuanzang's Si-Yu-Ki, the Aihole inscription, Tang dynasty chronicles (Old/New Book of Tang). Courtly sources are labeled as such throughout.
+
+🎵 Music: tanpura drone / royalty-free (add before upload)
+🤖 Voice and images are AI-generated (single female narrator — voice-02) — sources listed above.
+
+#Harsha #Harshavardhana #Xuanzang #Nalanda #Kannauj #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+Harsha, Harshavardhana, Harshvardhan, Thanesar, Thaneshwar, Pushyabhuti, Kanauj, Kannauj, Pulakeshin II, Aihole inscription, Xuanzang, Hiuen Tsang, Nalanda, Prayag, Harshacharita, Bana, Sasanka, Rajyavardhana, Wang Xuanze, Indian history, The Untold Story of Samudragupta
+
+## Upload settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: English (bilingual title works; video itself is Hindi narration) · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 5 · End screen: subscribe + playlist · Cards: none needed (final episode)
+
+---
+
+# YouTube Upload Package — EP 5 (Short)
+
+## Title
+वो 16 साल का लड़का जिसने फिर से भारत को एक किया — Harsha #shorts
+
+## Description
+16 साल की उम्र में थानेसर का सिंहासन, कन्नौज राजधानी, नर्मदा पर पुलकेशिन ने किया रोका — और ह्वेनसांग की डायरी में नालंदा फिर जाग गई। 647 में बिना उत्तराधिकारी के निधन — साम्राज्य बिखरा, विरासत जीवित। पूरी कहानी चैनल पर 👇\nPlaylist: The Untold Story of Samudragupta\n\n#Harshavardhana #Harsha #Kannauj #Nalanda #IndianHistory #Shorts
+
+## Settings
+- Vertical 9:16, #shorts in title, playlist linked, Altered/synthetic content: **Yes (AI)**
+- Playlist position: Ep 5 Short
