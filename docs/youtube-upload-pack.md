@@ -482,12 +482,12 @@ Fall of Gupta Empire, Mihirakula, Hunas, Huna invasion, Yashodharman, Mandasor, 
 
 (Short version: "वो 16 साल का लड़का जिसने फिर से भारत को एक किया — Harsha #shorts")
 
-## Description (English)
-The Gupta sun had set — and India lay broken into small kingdoms, small ambitions. Then a sixteen-year-old prince from Thanesar did what the Guptas had done: he reunited northern India. This is the complete story of Harshavardhana — history just calls him "Harsha".
+## Description (English) — compact
+The Gupta sun had set — then a sixteen-year-old prince from Thanesar reunited northern India. This is the story of Harshavardhana — history just calls him "Harsha".
 
-Orphaned by the murder of his elder brother Rajyavardhana (by Bengal's Sasanka), with his sister Rajyashri imprisoned at Kanauj, the 16-year-old was placed on the throne of Thanesar — and swore, says Bana in the Harshacharita, not to eat until the prison walls were broken. What followed: war against Sasanka, alliance with Bhaskaravarman of Assam, Kanauj as the new capital, an empire from Punjab to Magadha — and one wall he could never cross: the Narmada, where Chalukya emperor Pulakeshin II defeated him (Aihole inscription, c. 618 CE). Then came Xuanzang — 13 years in India, the nine temples of Nalanda, the five-yearly Prayag mahadana where Harsha gave away everything. And in 647 CE, Harsha died without an heir — his minister Arjuna seized power, robbed the Chinese embassy of Wang Xuanze, fled, and was dragged back by a Chinese army. One of history's strangest turns.
+Orphaned when Bengal's Sasanka killed his brother Rajyavardhana, with his sister imprisoned at Kanauj, the 16-year-old took the throne — and rebuilt the Gupta dream. Kanauj became his capital; only the Narmada stopped him — Pulakeshin II defeated him there (Aihole inscription, c. 618 CE). Xuanzang spent 13 years in his India, saw Nalanda at its peak, and the Prayag mahadana where Harsha gave away everything. In 647 CE Harsha died without an heir — minister Arjuna seized power, robbed the Chinese embassy, and a Chinese army came. The empire broke within years.
 
-Bana's Harshacharita and Xuanzang's Si-Yu-Ki are both courtly, admiring sources — treat them accordingly. South India was never his. The empire collapsed within years of his death because he left no heir. Harsha was the last Gupta dream — "one India" — a dream that lived in the future, not the past.
+Courtly sources (Bana's Harshacharita, Xuanzang) are labeled as such — the full truth is more complicated than the legends.
 
 ═══════════════════════
 ⏱️ Chapters
