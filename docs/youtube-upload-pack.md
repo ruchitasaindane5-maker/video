@@ -408,7 +408,7 @@ Playlist: The Untold Story of Samudragupta
 ---
 
 ## Title — 98 chars
-The Fall of the Guptas — Toramana, Mihirakula & the Battle of Sondani | The Untold Story of Samudragupta
+The Fall of the Guptas — Mihirakula & Sondani | The Untold Story of Samudragupta
 
 (Short version: "The last wall fell — the twilight of the Gupta Empire #shorts")
 
@@ -478,7 +478,7 @@ Fall of Gupta Empire, Mihirakula, Hunas, Huna invasion, Yashodharman, Mandasor, 
 # YouTube Upload Package — EP 5 (Full) — हर्ष / Harshavardhana
 
 ## Title (Hindi) — 62 chars
-हर्ष — वो 16 साल का लड़का जिसने फिर से भारत को एक किया | Harshavardhana (पूरा सच) | The Untold Story of Samudragupta
+हर्ष — वो 16 साल का लड़का जिसने फिर से भारत को एक किया | Harshavardhana
 
 (Short version: "वो 16 साल का लड़का जिसने फिर से भारत को एक किया — Harsha #shorts")
 
