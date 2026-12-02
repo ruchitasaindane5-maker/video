@@ -93,4 +93,4 @@ concatenated into `master.wav` by the renderer.
 | 4 | Roopkund | रूपकुंड Skeleton Lake — 800 कंकालों का राज़ | बर्फ़ीली झील में सैकड़ों कंकाल कैसे? #shorts |
 | 5 | Underground Temples | भारत के भूमिगत मंदिर — चट्टान के नीचे छिपा इतिहास | ज़मीन के नीचे छिपा है पूरा मंदिर शहर? #shorts |
 
-**Status:** Episode 1 — scripts and images final; Short re-rendered in the single user-selected voice (63.7s). Full is being re-recorded in that same voice (Arena speech cap: 10 clips/turn, 4/9 clips done) and re-rendered next. Episodes 2–5 planned.
+**Status:** Episode 1 COMPLETE — one narrator voice (user-selected), single video per format: Short 63.7s (1080×1920) + Full 5:01 (1920×1080), both loudness-normalized to −15.7 LUFS. Episodes 2–5 planned.
