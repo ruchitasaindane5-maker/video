@@ -14,6 +14,13 @@ NON-STOP visual effects, so the video never feels like a static slideshow:
   • Film grain     — animated fine noise
   • Color grade    — warm gold shadows / teal highlights
 
+Mystery layer (opt-in per scene, used by Episode 2):
+  • Light shafts   — volumetric god-rays slowly swinging across the frame
+  • Torch flicker  — breathing exposure + warm pulse (firelight/discovery)
+  • Ancient letters — faint glyphs swimming through the haze
+  • Push-in        — accelerate-in zoom onto one detail (reveal shot)
+  • Darkness       — deepened shadows for a buried/secret mood
+
 Scenes are defined in scenes.json; each scene may set:
     { "image": "...", "audio": [...], "text": "...",
       "fx": {"particles":"dust|embers|none", "shimmer":0..1, "fog":0..1,
@@ -92,14 +99,18 @@ def vignette(arr, r2, strength=0.34):
     return arr * mask
 
 
-def warp(arr, xx, yy, p, amount=0.10, drift=0.02, shimmer_strength=0.0):
+def warp(arr, xx, yy, p, amount=0.10, drift=0.02, shimmer_strength=0.0, push=0.0):
     """FUSED continuous Ken Burns + water shimmer — one resampling pass.
 
     The zoom/pan field and the ripple displacement are composed analytically
     first, then the image is sampled once with bilinear interpolation.
     """
     h, w = arr.shape[:2]
-    zoom = 1.0 + amount * (0.5 - 0.5 * math.cos(p * math.pi)) + 0.015 * math.sin(p * 9.42)
+    if push > 0:
+        # accelerate-in: slow start, then a committed push onto the detail
+        zoom = 1.0 + amount * (2.6 * p ** 2.2) + 0.012 * math.sin(p * 9.42)
+    else:
+        zoom = 1.0 + amount * (0.5 - 0.5 * math.cos(p * math.pi)) + 0.015 * math.sin(p * 9.42)
     cx = w * (0.5 + drift * math.sin(p * 3.1) + 0.02 * math.sin(p * 7.3))
     cy = h * (0.5 + drift * math.cos(p * 2.3))
     sx = (xx - cx) / zoom + cx
@@ -128,6 +139,89 @@ def light_sweep(arr, xx, yy, p, strength):
     flicker = 0.85 + 0.15 * math.sin(p * 17.0)
     gain = 1.0 + band[..., None] * 0.30 * strength * flicker
     return arr * gain
+
+
+_GLYPH_CACHE = {}
+
+
+def _glyph(ch, size, rot, warm):
+    key = (ch, int(size), int(rot), bool(warm))
+    if key not in _GLYPH_CACHE:
+        from PIL import ImageFont
+        f = ImageFont.truetype(str(Path(__file__).parent / "fonts" / "NotoSansDevanagari-SemiBold.ttf"), max(8, int(size)))
+        im = Image.new("L", (size * 3, size * 3), 0)
+        d = ImageDraw.Draw(im)
+        d.text((size * 0.4, size * 0.4), ch, font=f, fill=255)
+        im = im.rotate(rot, expand=False, resample=Image.BICUBIC)
+        _GLYPH_CACHE[key] = np.asarray(im, dtype=np.float32) / 255.0
+    return _GLYPH_CACHE[key]
+
+
+GLYPHS = "ॐ शिव नमः कैलाश रहस्य गुप्त ॐ नमः शिवाय रुद्र"
+
+
+def ancient_letters(arr, p, strength=0.0, count=9):
+    """Faint Devanagari glyphs drifting up through the haze — a 'secret text' layer."""
+    if strength <= 0:
+        return arr
+    h, w = arr.shape[:2]
+    out = arr
+    for i in range(count):
+        ch = GLYPHS[i % len(GLYPHS)]
+        size = int((h * 0.055) * (0.55 + 0.75 * _h(i, 21)))
+        spr = _glyph(ch, size, int(_h(i, 22) * 40 - 20), i % 2 == 0)
+        sh, sw = spr.shape
+        cyc = (p * (0.14 + 0.10 * _h(i, 23)) + _h(i, 24)) % 1.0
+        x = int(_h(i, 25) * (w - sw) + math.sin(cyc * 6.283 + i) * w * 0.01)
+        y = int(h * (1.02 - cyc * 1.10))
+        x0, y0 = max(0, x), max(0, y)
+        x1, y1 = min(w, x + sw), min(h, y + sh)
+        if x1 <= x0 or y1 <= y0:
+            continue
+        a = spr[y0 - y:y1 - y, x0 - x:x1 - x][..., None] * (0.42 * strength * (0.35 + 0.65 * math.sin(cyc * math.pi)))
+        col = np.array([232, 200, 120] if i % 2 == 0 else [190, 210, 235], dtype=np.float32)
+        out[y0:y1, x0:x1] = out[y0:y1, x0:x1] * (1 - a) + col * a
+    return out
+
+
+def light_shafts(arr, xx, yy, p, strength=0.0, count=3):
+    """Volumetric god-rays descending from the top, slowly swinging."""
+    if strength <= 0:
+        return arr
+    h, w = arr.shape[:2]
+    acc = np.zeros((h, w), dtype=np.float32)
+    for k in range(count):
+        sway = math.sin(p * 1.9 + k * 2.4) * 0.16
+        width_k = 0.035 + 0.02 * _h(k, 31)
+        center = 0.15 + 0.70 * ((k + 0.5) / count) + sway
+        x_n = xx / w
+        y_n = yy / h
+        band = np.exp(-((x_n - (center + 0.35 * y_n)) ** 2) / width_k)
+        fall = np.clip(1.15 - y_n * 1.25, 0, 1)
+        acc += band * fall
+    flicker = 0.82 + 0.18 * math.sin(p * 13.0) * math.sin(p * 5.3 + 1.1)
+    gain = 1.0 + np.clip(acc, 0, 1.4)[..., None] * 0.22 * strength * flicker
+    warm = np.array([1.04, 1.0, 0.92], dtype=np.float32)
+    return arr * gain * warm
+
+
+def torch_flicker(arr, p, strength=0.0):
+    """Breathing exposure + warm pulse — torchlight/discovery mood."""
+    if strength <= 0:
+        return arr
+    f = 1.0 + strength * (0.055 * math.sin(p * 23.0) + 0.035 * math.sin(p * 41.0 + 0.7)
+                          + 0.02 * math.sin(p * 9.0))
+    warm = np.array([1.0 + 0.05 * strength, 1.0 + 0.01 * strength, 1.0 - 0.06 * strength], dtype=np.float32)
+    return arr * f * warm
+
+
+def deepen(arr, strength=0.0):
+    """Crush shadows for a buried/secret mood without losing highlight detail."""
+    if strength <= 0:
+        return arr
+    luma = arr.mean(axis=2, keepdims=True) / 255.0
+    mask = np.clip(1.0 - luma * 2.2, 0, 1)
+    return arr * (1.0 - 0.35 * strength * mask)
 
 
 def fog(arr, xx, yy, p, strength):
@@ -212,12 +306,19 @@ def render_frame(args):
     fx = cfg.get("fx", {})
     frame = warp(arr, xx, yy, p, amount=float(fx.get("zoom", 0.10)),
                  drift=float(fx.get("drift", 0.02)),
-                 shimmer_strength=float(fx.get("shimmer", 0.0)))
+                 shimmer_strength=float(fx.get("shimmer", 0.0)),
+                 push=float(fx.get("push", 0.0)))
     frame = fog(frame, xx, yy, p, float(fx.get("fog", 0.0)))
+    frame = light_shafts(frame, xx, yy, p, float(fx.get("shafts", 0.0)),
+                         int(fx.get("shaft_count", 3)))
     frame = light_sweep(frame, xx, yy, p, float(fx.get("sweep", 0.45)))
+    frame = torch_flicker(frame, p, float(fx.get("flicker", 0.0)))
     frame = particles(frame, p, fx.get("particles", "dust"),
                       int(fx.get("particle_count", 46)))
+    frame = ancient_letters(frame, p, float(fx.get("letters", 0.0)),
+                            int(fx.get("letter_count", 9)))
     frame = grade(frame, rw, rh)
+    frame = deepen(frame, float(fx.get("darkness", 0.0)))
     frame = vignette(frame, r2, 0.34 + 0.04 * math.sin(p * 3.1))
     frame = grain(frame, seed=idx * 7 + scene_idx, amount=float(fx.get("grain", 2.2)))
     img = Image.fromarray(np.clip(frame, 0, 255).astype(np.uint8), "RGB")

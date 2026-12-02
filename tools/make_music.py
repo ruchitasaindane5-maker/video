@@ -10,6 +10,7 @@ at 44.1 kHz.
 Usage:
     python tools/make_music.py --out audio/music/tanpura-drone.wav --seconds 45
     python tools/make_music.py --out audio/music/water-ambience.wav --seconds 45 --variant water
+    python tools/make_music.py --out audio/music/cavern-bed.wav --seconds 45 --variant cavern
 """
 
 import argparse
@@ -41,7 +42,52 @@ def karplus_string(freq, dur, sr=SR, decay=0.996, brightness=0.5, seed=0):
     return (out / m).astype(np.float32)
 
 
+def cavern(seconds, root=82.0):
+    """Dark stone-temple bed: minor drone, deep sub pulse, distant stone booms."""
+    n = int(seconds * SR)
+    t = np.arange(n, dtype=np.float64) / SR
+    out = np.zeros(n, dtype=np.float64)
+    # low minor cluster (root, minor third, fifth, minor seventh, octave)
+    for k, r in enumerate([1.0, 1.189, 1.498, 1.782, 2.0, 3.0]):
+        f = root * r
+        amp = 0.26 / (1 + k * 0.55)
+        vib = 1.0 + 0.0022 * np.sin(2 * np.pi * (0.045 + 0.02 * k) * t + k * 1.7)
+        ph = 2 * np.pi * f * np.cumsum(vib) / SR
+        out += amp * np.sin(ph) + amp * 0.18 * np.sin(ph * 2.004 + 0.5)
+    # heartbeat sub pulse (slow, ominous)
+    pulse = np.clip(np.sin(2 * np.pi * 0.42 * t), 0, 1) ** 6
+    out += 0.16 * np.sin(2 * np.pi * root * 0.5 * t) * pulse
+    # distant stone booms with long tails, every ~7.5s
+    pos, step = 3.0, 0
+    while pos < seconds - 1:
+        dur = min(6.0, seconds - pos)
+        tt = np.arange(int(dur * SR)) / SR
+        boom = (np.sin(2 * np.pi * (root * 0.62) * tt) * np.exp(-tt * 0.9)
+                + 0.4 * np.sin(2 * np.pi * (root * 1.1) * tt) * np.exp(-tt * 2.2))
+        boom *= 0.22 if step % 2 == 0 else 0.13
+        i0 = int(pos * SR); i1 = min(n, i0 + len(boom))
+        out[i0:i1] += boom[: i1 - i0]
+        pos += 7.5 if step % 2 == 0 else 4.0
+        step += 1
+    # airy cave noise, slow swells
+    rng = np.random.default_rng(11)
+    noise = rng.standard_normal(n)
+    lp = np.zeros(n); a = 0.006; acc = 0.0
+    for i in range(n):
+        acc += a * (noise[i] - acc); lp[i] = acc
+    out += lp * 26.0 * (0.45 + 0.55 * np.sin(2 * np.pi * 0.031 * t + 0.8) ** 2)
+    fade = int(2.0 * SR)
+    out[:fade] *= np.linspace(0, 1, fade)
+    out[-fade:] *= np.linspace(1, 0, fade)
+    out = np.tanh(out * 1.15) * 0.8
+    delay = int(0.017 * SR)
+    right = np.roll(out, delay); right[:delay] = 0
+    return np.stack([out, right * 0.97], axis=1).astype(np.float32)
+
+
 def drone(seconds, root=110.0, variant="tanpura"):
+    if variant == "cavern":
+        return cavern(seconds, root if root != 110.0 else 82.0)
     n = int(seconds * SR)
     t = np.arange(n, dtype=np.float64) / SR
     out = np.zeros(n, dtype=np.float64)

@@ -83,8 +83,10 @@ def make_caption_overlay(W: int, H: int) -> Image.Image:
     d.rectangle([0, y0, W, y0 + accent], fill=(212, 175, 55, 255))
     tag_font = get_font(int(H * 0.020))
     brand = os.environ.get("FACTS_BRAND", "BHARAT KE ANKAHE FACTS")
-    d.text((int(W * 0.045), int(H * 0.028)), brand,
-            font=tag_font, fill=(212, 175, 55, 220))
+    # soft shadow behind the brand tag so it stays legible over bright skies
+    bx, by = int(W * 0.045), int(H * 0.028)
+    d.text((bx + 2, by + 2), brand, font=tag_font, fill=(0, 0, 0, 130))
+    d.text((bx, by), brand, font=tag_font, fill=(212, 175, 55, 235))
     return img
 
 

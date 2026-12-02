@@ -88,9 +88,36 @@ concatenated into `master.wav` by the renderer.
 
 | # | Topic | Full title | Short title |
 |---|---|---|---|
-| 2 | Kailasa Temple | कैलाश मंदिर — पहाड़ को काटकर बना एकल-शिला आश्चर्य | एक ही चट्टान से बना इतना बड़ा मंदिर कैसे? #shorts |
+| 2 ✅ | Kailasa Temple | कैलाश मंदिर — जो बना नहीं, पहाड़ में से खोदा गया | ये मंदिर बना नहीं… खोदा गया है #shorts |
 | 3 | Nalanda | नालंदा विश्वविद्यालय — जलाया किसने, और क्यों? | नालंदा के 90 लाख ग्रंथ कहाँ गए? #shorts |
 | 4 | Roopkund | रूपकुंड Skeleton Lake — 800 कंकालों का राज़ | बर्फ़ीली झील में सैकड़ों कंकाल कैसे? #shorts |
 | 5 | Underground Temples | भारत के भूमिगत मंदिर — चट्टान के नीचे छिपा इतिहास | ज़मीन के नीचे छिपा है पूरा मंदिर शहर? #shorts |
+
+## Episode 2 — Kailasa Temple (Ellora Cave 16)
+
+```
+playlist/unsolved-ep2/
+  short/script.md, voice-script.txt      ← 6 scenes, ~68s
+  full/script.md, voice-script.txt       ← 9 narration blocks, ~5:20
+  short-cinematic/scenes.json            ← dark mystery FX map
+  full-cinematic/scenes.json             ← in progress
+assets/unsolved-ep2-short/  ← 6 vertical images
+assets/unsolved-ep2-full/   ← 10 landscape images (4 done, 6 next batch)
+audio/unsolved-ep2-short/   ← 6 clips + master, SAME narrator voice as Ep 1
+audio/music/cavern-bed.wav  ← new minor-key stone-temple bed (make_music --variant cavern)
+video/unsolved-ep2/kailasa-short.mp4  ← 1080×1920, 67.6s, 26 MB, −15.8 LUFS ✅
+```
+
+**Mystery FX added to `tools/make_cinematic.py`** (opt-in per scene):
+`shafts` god-rays, `flicker` torch breathing, `letters` drifting Devanagari glyphs,
+`darkness` shadow crush, `push` accelerating zoom onto a detail, plus a new
+`sparks` particle type and a shadowed brand tag.
+
+Render:
+```bash
+python tools/make_music.py --out audio/music/cavern-bed.wav --seconds 45 --variant cavern --root 82
+FACTS_BRAND="UNSOLVED MYSTERIES OF INDIA" python tools/make_cinematic.py \
+  --scenes playlist/unsolved-ep2/short-cinematic/scenes.json --out video/unsolved-ep2/kailasa-short.mp4
+```
 
 **Status:** Episode 1 COMPLETE — one narrator voice (user-selected), single video per format: Short 63.7s (1080×1920) + Full 5:01 (1920×1080), both loudness-normalized to −15.7 LUFS. Episodes 2–5 planned.
