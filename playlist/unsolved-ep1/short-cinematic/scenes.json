@@ -13,8 +13,7 @@
     {
       "image": "assets/unsolved-ep1-short/01-rigveda-river.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/01-sage.wav",
-        "audio/unsolved-ep1-short/02-narrator.wav"
+        "audio/unsolved-ep1-short/scene-01.wav"
       ],
       "text": "जो नदी वेदों में थी…",
       "hold": 0.6,
@@ -31,7 +30,7 @@
     {
       "image": "assets/unsolved-ep1-short/02-mighty-river.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/03-narrator.wav"
+        "audio/unsolved-ep1-short/scene-02.wav"
       ],
       "text": "नदीतमा… अंबितमे… देवितमे",
       "hold": 0.6,
@@ -48,7 +47,7 @@
     {
       "image": "assets/unsolved-ep1-short/03-dry-riverbed.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/04-narrator.wav"
+        "audio/unsolved-ep1-short/scene-03.wav"
       ],
       "text": "फिर धारा सूखने लगी",
       "hold": 0.6,
@@ -65,7 +64,7 @@
     {
       "image": "assets/unsolved-ep1-short/04-satellite-paleo.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/05-narrator.wav"
+        "audio/unsolved-ep1-short/scene-04.wav"
       ],
       "text": "पुरानी नदी-पथ की निशानी",
       "hold": 0.6,
@@ -82,7 +81,7 @@
     {
       "image": "assets/unsolved-ep1-short/05-harappan-sites.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/06-historian.wav"
+        "audio/unsolved-ep1-short/scene-05.wav"
       ],
       "text": "हड़प्पा के शहर, उसी पट्टी पर",
       "hold": 0.6,
@@ -99,8 +98,7 @@
     {
       "image": "assets/unsolved-ep1-short/06-outro-triveni.jpg",
       "audio": [
-        "audio/unsolved-ep1-short/07-narrator.wav",
-        "audio/unsolved-ep1-short/08-sage.wav"
+        "audio/unsolved-ep1-short/scene-06.wav"
       ],
       "text": "जल सूखा… स्मृति नहीं",
       "hold": 1.4,
