@@ -1,6 +1,6 @@
 # Audit report — The Untold Story of Samudragupta (Ep 1)
 
-## Checked 246 assets — 0 issue(s)
+## Checked 245 assets — 0 issue(s)
 
 ## Issues
 
@@ -124,35 +124,34 @@ _None detected._
 - ok [AUDIO] `audio/preview/ep2-short-04.wav` — 10.3s, sr=24000, peak=0.54, RMS=-18.7dBFS, dc=-0.0000
 - ok [AUDIO] `audio/preview/ep2-short-05.wav` — 9.8s, sr=24000, peak=0.60, RMS=-19.4dBFS, dc=-0.0000
 - ok [AUDIO] `audio/preview/ep2-short-06.wav` — 11.0s, sr=24000, peak=0.62, RMS=-19.3dBFS, dc=+0.0001
-- ok [AUDIO] `audio/preview/unsolved-ep1-full-master.wav` — 332.0s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
-- ok [AUDIO] `audio/preview/unsolved-ep1-short-master.wav` — 67.4s, sr=44100, peak=0.84, RMS=-19.1dBFS, dc=-0.0005
-- ok [AUDIO] `audio/unsolved-ep1-full/01-sage.wav` — 8.8s, sr=44100, peak=0.72, RMS=-22.4dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/02-narrator.wav` — 31.4s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/03-narrator.wav` — 17.8s, sr=44100, peak=0.72, RMS=-22.1dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/04-sage.wav` — 5.8s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/05-narrator.wav` — 15.1s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/06-narrator.wav` — 33.6s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/07-historian.wav` — 18.4s, sr=44100, peak=0.72, RMS=-22.0dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/08-narrator.wav` — 16.9s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/09-historian.wav` — 29.0s, sr=44100, peak=0.72, RMS=-22.0dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/10-narrator.wav` — 3.6s, sr=44100, peak=0.72, RMS=-20.7dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/11-narrator.wav` — 18.4s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/12-historian.wav` — 21.5s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/13-historian.wav` — 20.3s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/14-narrator.wav` — 16.4s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/15-narrator.wav` — 28.2s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/16-sage.wav` — 8.2s, sr=44100, peak=0.72, RMS=-21.3dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/17-narrator.wav` — 29.3s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/18-sage.wav` — 2.2s, sr=44100, peak=0.72, RMS=-22.5dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-full/master.wav` — 332.9s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
-- ok [AUDIO] `audio/unsolved-ep1-short/01-sage.wav` — 7.9s, sr=24000, peak=0.59, RMS=-20.2dBFS, dc=-0.0005
-- ok [AUDIO] `audio/unsolved-ep1-short/02-narrator.wav` — 3.2s, sr=44100, peak=0.84, RMS=-19.2dBFS, dc=-0.0007
-- ok [AUDIO] `audio/unsolved-ep1-short/03-narrator.wav` — 10.3s, sr=44100, peak=0.84, RMS=-18.5dBFS, dc=-0.0008
-- ok [AUDIO] `audio/unsolved-ep1-short/04-narrator.wav` — 12.1s, sr=44100, peak=0.78, RMS=-18.7dBFS, dc=-0.0007
-- ok [AUDIO] `audio/unsolved-ep1-short/05-narrator.wav` — 11.0s, sr=44100, peak=0.82, RMS=-18.2dBFS, dc=-0.0007
-- ok [AUDIO] `audio/unsolved-ep1-short/06-historian.wav` — 9.9s, sr=44100, peak=0.84, RMS=-19.1dBFS, dc=-0.0002
-- ok [AUDIO] `audio/unsolved-ep1-short/07-narrator.wav` — 6.6s, sr=44100, peak=0.81, RMS=-19.4dBFS, dc=-0.0007
-- ok [AUDIO] `audio/unsolved-ep1-short/08-sage.wav` — 3.2s, sr=24000, peak=0.58, RMS=-19.3dBFS, dc=+0.0007
+- ok [AUDIO] `audio/unsolved-ep1-full/01-sage.wav` — 5.5s, sr=44100, peak=0.80, RMS=-17.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/02-narrator.wav` — 31.1s, sr=44100, peak=0.82, RMS=-16.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/03-narrator.wav` — 17.7s, sr=44100, peak=0.83, RMS=-16.2dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/04-sage.wav` — 3.6s, sr=44100, peak=0.82, RMS=-16.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/05-narrator.wav` — 14.7s, sr=44100, peak=0.80, RMS=-17.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/06-narrator.wav` — 34.4s, sr=44100, peak=0.81, RMS=-16.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/07-historian.wav` — 20.1s, sr=44100, peak=0.80, RMS=-16.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/08-narrator.wav` — 16.1s, sr=44100, peak=0.82, RMS=-16.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/09-historian.wav` — 32.1s, sr=44100, peak=0.81, RMS=-15.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/10-narrator.wav` — 4.1s, sr=44100, peak=0.82, RMS=-17.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/11-narrator.wav` — 18.0s, sr=44100, peak=0.83, RMS=-17.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/12-historian.wav` — 23.0s, sr=44100, peak=0.80, RMS=-15.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/13-historian.wav` — 22.1s, sr=44100, peak=0.81, RMS=-15.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/14-narrator.wav` — 16.8s, sr=44100, peak=0.80, RMS=-16.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/15-narrator.wav` — 27.4s, sr=44100, peak=0.83, RMS=-16.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/16-sage.wav` — 5.6s, sr=44100, peak=0.80, RMS=-17.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/17-narrator.wav` — 29.5s, sr=44100, peak=0.82, RMS=-16.6dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/18-sage.wav` — 1.4s, sr=44100, peak=0.80, RMS=-17.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/master.wav` — 331.4s, sr=44100, peak=0.83, RMS=-16.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/01-sage.wav` — 5.5s, sr=44100, peak=0.80, RMS=-17.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/02-narrator.wav` — 3.1s, sr=44100, peak=0.82, RMS=-17.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/03-narrator.wav` — 11.2s, sr=44100, peak=0.81, RMS=-16.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/04-narrator.wav` — 11.3s, sr=44100, peak=0.80, RMS=-16.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/05-narrator.wav` — 11.4s, sr=44100, peak=0.80, RMS=-16.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/06-historian.wav` — 10.8s, sr=44100, peak=0.80, RMS=-16.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/07-narrator.wav` — 5.9s, sr=44100, peak=0.81, RMS=-16.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/08-sage.wav` — 1.5s, sr=44100, peak=0.81, RMS=-17.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/master.wav` — 64.3s, sr=44100, peak=0.82, RMS=-16.9dBFS, dc=-0.0000
 - ok [IMAGE] `assets/ep2-full/01-empire-map.jpg` — 1376x768, ratio 1.79
 - ok [IMAGE] `assets/ep2-full/02-succession.jpg` — 1376x768, ratio 1.79
 - ok [IMAGE] `assets/ep2-full/03-dhruvadevi-legend.jpg` — 1376x768, ratio 1.79

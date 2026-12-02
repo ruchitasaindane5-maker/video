@@ -31,7 +31,7 @@
 शांत, तथ्य-आधारित पड़ताल। Subscribe + bell icon.
 
 🎵 Music: procedural tanpura drone (royalty-free, generated in-repo).
-🤖 Voice और images AI-generated हैं (3-voice storytelling) —
+🤖 Voice और images AI-generated हैं (3 distinct neural speakers — Rohan, Priyamvada, Amit) —
 स्रोत: ऋग्वेद/महाभारत-कालीन पाठ-परंपरा, पुरातात्विक सर्वेक्षण,
 उपग्रह/भूगर्भ अध्ययन। पहचान और कारणों पर विद्वानों में बहस है।
 
@@ -58,6 +58,7 @@
 ```
 
 **Settings:** Vertical 9:16 · #shorts in title · playlist linked · Altered/synthetic: YES
+**Video files:** Short → `video/unsolved-ep1/saraswati-short.mp4` (one video only, AI images + continuous cinematic animation); Full → `video/unsolved-ep1/saraswati-full.mp4`
 
 ---
 

@@ -58,43 +58,49 @@ Replace with OmniVoice output for the production master.
 
 ## Unsolved Mysteries of India — Episode 1 (Saraswati) pipeline
 
-New playlist uses 3 storytelling voices (NARRATOR / HISTORIAN / SAGE).
-The SAGE preset is now in `generate_voice_omnivoice.py`.
+3 genuinely different storytelling voices (not one voice with tone changes):
+
+| Speaker | Voice model | Who |
+|---|---|---|
+| NARRATOR | Rohan (hi_IN) | male, warm storyteller |
+| HISTORIAN | Priyamvada (hi_IN) | female, clear researcher |
+| SAGE | Amit (hi_IN) | male, deep ancient sage |
 
 ```bash
-# Natural voices (recommended)
+# TRUE multi-voice TTS (offline neural, distinct speakers, ~250MB one-time)
+pip install piper-tts soundfile numpy scipy
+python tools/generate_voice_multivoice.py \
+  --script playlist/unsolved-ep1/short/voice-script.txt --out audio/unsolved-ep1-short
+python tools/generate_voice_multivoice.py \
+  --script playlist/unsolved-ep1/full/voice-script.txt --out audio/unsolved-ep1-full
+
+# Production masters (same 3 characters, higher quality)
 python tools/generate_voice_omnivoice.py \
   --script playlist/unsolved-ep1/short/voice-script.txt --out audio/unsolved-ep1-short
 python tools/generate_voice_omnivoice.py \
   --script playlist/unsolved-ep1/full/voice-script.txt  --out audio/unsolved-ep1-full
 
-# Offline fallback when HF Hub is blocked (espeak-ng; robotic previews only)
-pip install espeakng-loader soundfile numpy scipy
-python tools/generate_voice_local.py \
-  --script playlist/unsolved-ep1/full/voice-script.txt --out audio/unsolved-ep1-full
-
 # Procedural royalty-free music beds
 python tools/make_music.py --out audio/music/tanpura-drone.wav --seconds 48
 python tools/make_music.py --out audio/music/mystery-bed.wav --seconds 48 --root 98
 
-# Ken Burns + captions + music (brag composition step, headless)
-FACTS_BRAND="UNSOLVED MYSTERIES OF INDIA" python tools/make_video.py \
-  --scenes playlist/unsolved-ep1/short/scenes.json \
-  --out video/unsolved-ep1/saraswati-short-hindi.mp4
-FACTS_BRAND="UNSOLVED MYSTERIES OF INDIA" python tools/make_video.py \
-  --scenes playlist/unsolved-ep1/full/scenes.json \
-  --out video/unsolved-ep1/saraswati-full-hindi.mp4
-
-# Procedural 2D animated Short (6 scenes; no GPU, no Hyperframes browser)
-python tools/make_mystery_anim.py \
-  --scenes playlist/unsolved-ep1/anim/scenes.json \
-  --out video/unsolved-ep1/saraswati-short-animated.mp4
+# ONE video per format — AI images with CONTINUOUS animation
+# (Ken Burns drift + particles + fog + light sweep + water shimmer + grain)
+python tools/make_cinematic.py \
+  --scenes playlist/unsolved-ep1/short-cinematic/scenes.json \
+  --out video/unsolved-ep1/saraswati-short.mp4
+python tools/make_cinematic.py \
+  --scenes playlist/unsolved-ep1/full-cinematic/scenes.json \
+  --out video/unsolved-ep1/saraswati-full.mp4
 ```
 
-`make_video.py` now understands `music` / `music_volume` keys in `scenes.json`
-(loops the bed, fades it in/out under narration) and has a fixed caption-text
-ordering bug (`caption_text` was referenced before assignment).
+`make_cinematic.py` replaces both the old static slideshow and the separate
+procedural animation: your AI artwork stays on screen the whole time while
+never-static effects (slow zoom/pan, floating dust/embers, drifting fog,
+light sweeps, water shimmer, film grain) run continuously. One Short, one
+Full video — no duplicate "animated vs images" outputs.
 
-`make_mystery_anim.py --still <scene> --still-out <jpg> --width 1920 --height 1080`
-renders a single high-quality frame from any procedural scene — used to create
-the full-video stills for chapters without AI images.
+Legacy tools (still used by earlier playlists): `make_video.py` (Ken Burns +
+music, with a fixed caption-text ordering bug and `music` key support),
+`make_mystery_anim.py` (procedural scenes + `--still` renderer used for the
+full-video chapter images), `generate_voice_local.py` (espeak fallback).

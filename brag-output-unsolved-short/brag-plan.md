@@ -3,9 +3,9 @@
 **Product:** YouTube playlist "Unsolved Mysteries of India" — Episode 1 Short
 **Tone:** cinematic mystery-documentary (gold/indigo on dark), curious not sensational
 **Format:** vertical 1080×1920 @30fps · ~72s animated / ~67s Ken Burns
-**Voice:** 3 storytelling voices — NARRATOR (voice-00), HISTORIAN (voice-01), SAGE (voice-02)
+**Voice:** 3 distinct neural speakers — NARRATOR Rohan (male), HISTORIAN Priyamvada (female), SAGE Amit (male); not pitch variants
 **Music:** procedural mystery bed (tanpura-like drone + air + sparse bells), ducked under narration (`audio/music/mystery-bed.wav`, `tools/make_music.py`)
-**Voice pipeline:** Arena TTS previews → production via OmniVoice (`tools/generate_voice_omnivoice.py`) or VoiceStudio; offline fallback `tools/generate_voice_local.py`
+**Voice pipeline:** `tools/generate_voice_multivoice.py` (offline, 3 different people) → production via OmniVoice (`tools/generate_voice_omnivoice.py`) or VoiceStudio
 
 ## Angle
 Not "we found the river!" — the hook is the gap between a Rigvedic hymn everyone
@@ -33,14 +33,19 @@ Close on a sage at a vast river at dawn; a deep voice intones
 - Audio-coupled moments: golden rings rise on SAGE's triad; scan line on "पैलियो-चैनल"
 - Restraint rule: no jump-scare SFX, no dramatic booms; mystery from space, not noise
 
-## Render
-- Animated: `python tools/make_mystery_anim.py --scenes playlist/unsolved-ep1/anim/scenes.json --out video/unsolved-ep1/saraswati-short-animated.mp4`
-- Ken Burns: `python tools/make_video.py --scenes playlist/unsolved-ep1/short/scenes.json --out video/unsolved-ep1/saraswati-short-hindi.mp4`
+## Render — ONE video (no separate animation/image versions)
+`python tools/make_cinematic.py --scenes playlist/unsolved-ep1/short-cinematic/scenes.json --out video/unsolved-ep1/saraswati-short.mp4`
+
+The AI artwork stays on screen the entire time; continuous effects — never-static
+Ken Burns drift, floating dust, drifting fog, light sweep, water shimmer, film
+grain — keep every second visually alive. No static frame, no separate "animated"
+and "image" videos.
 
 ## Gate
-- [x] MP4 exists (both versions)
-- [x] Storyboard sums to runtime (71.8s animated / 67.4s Ken Burns)
-- [x] Multi-voice audio preview (8 clips, 3 voices) + combined MP3
+- [x] ONE MP4 exists (images + continuous cinematic animation; no duplicate animated/image versions)
+- [x] Storyboard sums to runtime (~68s)
+- [x] True multi-voice audio preview (8 clips, 3 different speaker models) + combined MP3
+- [x] Continuous motion verified: 65x more frame-to-frame change than the old static render
 - [x] Share copy written
 
 ## Share copy (draft)

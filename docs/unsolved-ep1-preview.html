@@ -37,38 +37,29 @@
   <h2 class="section-title">▶ Full video — 16:9</h2>
   <div class="card">
     <h2>सरस्वती नदी का रहस्य — वेदों की महान नदी कहाँ गायब हुई?</h2>
-    <div class="meta"><span class="pill">FULL</span> 1920×1080 · 5:38 · 3-voice Hindi narration + tanpura bed</div>
+    <div class="meta"><span class="pill">FULL</span> 1920×1080 · 3 distinct voices + continuous cinematic FX</div>
     <video controls preload="metadata" poster="../brag-output-unsolved-full/brag.jpg">
-      <source src="../video/unsolved-ep1/saraswati-full-hindi.mp4" type="video/mp4">
+      <source src="../video/unsolved-ep1/saraswati-full.mp4" type="video/mp4">
     </video>
     <div class="meta" style="margin-top:10px">Chapters: <a href="../playlist/unsolved-ep1/full/script.md">script</a> ·
       <a href="../playlist/unsolved-ep1/full/storyboard.md">storyboard</a> ·
       <a href="../brag-output-unsolved-full/brag-plan.md">brag plan</a></div>
   </div>
 
-  <h2 class="section-title">▶ Short — 9:16 (animated + Ken Burns)</h2>
-  <div class="grid">
-    <div class="card">
-      <h2>जो नदी वेदों में थी… वो आज नक्शे से गायब कैसे?</h2>
-      <div class="meta"><span class="pill">ANIMATED</span> 1080×1920 · 71.8s · procedural 2D motion</div>
-      <video class="vertical" controls preload="metadata">
-        <source src="../video/unsolved-ep1/saraswati-short-animated.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="card">
-      <h2>जो नदी वेदों में थी… वो आज नक्शे से गायब कैसे?</h2>
-      <div class="meta"><span class="pill">KEN BURNS</span> 1080×1920 · 71.8s · AI stills + zoom/pan</div>
-      <video class="vertical" controls preload="metadata" poster="../brag-output-unsolved-short/brag.jpg">
-        <source src="../video/unsolved-ep1/saraswati-short-hindi.mp4" type="video/mp4">
-      </video>
-    </div>
+  <h2 class="section-title">▶ Short — 9:16</h2>
+  <div class="card">
+    <h2>जो नदी वेदों में थी… वो आज नक्शे से गायब कैसे?</h2>
+    <div class="meta"><span class="pill">SHORT</span> 1080×1920 · AI images with continuous animation: slow zoom/pan, floating dust, drifting fog, light sweeps, water shimmer, film grain</div>
+    <video class="vertical" controls preload="metadata" poster="../brag-output-unsolved-short/brag.jpg">
+      <source src="../video/unsolved-ep1/saraswati-short.mp4" type="video/mp4">
+    </video>
   </div>
 
   <h2 class="section-title">🎧 Audio previews — multi-voice storytelling</h2>
   <div class="grid">
     <div class="card">
       <h2>Short — combined voice preview</h2>
-      <div class="meta">NARRATOR (voice-00) · HISTORIAN (voice-01) · SAGE (voice-02)</div>
+      <div class="meta">NARRATOR (Rohan) · HISTORIAN (Priyamvada) · SAGE (Amit) — 3 different people, not tone variants</div>
       <audio controls preload="metadata" src="../audio/preview/unsolved-ep1-short-preview.mp3"></audio>
       <div class="meta" style="margin-top:10px">8 clips · <a href="../playlist/unsolved-ep1/short/voice-script.txt">voice-script</a></div>
     </div>
@@ -89,12 +80,15 @@
   </div>
 
   <p class="note">
-    Production notes: voices in this preview are Arena TTS (natural, 3 voices).
-    Re-generate production masters with <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a>
-    or <a href="https://github.com/debpalash/voicestudio">VoiceStudio</a> using
-    <code>tools/generate_voice_omnivoice.py</code> (SAGE preset included).
-    An offline fallback (<code>tools/generate_voice_local.py</code>, espeak-ng) and
-    the full <a href="../tools/README.md">pipeline</a> are documented in-repo.
+    Production notes: the three voices are three different neural speakers
+    (Rohan, Priyamvada, Amit) generated offline by
+    <code>tools/generate_voice_multivoice.py</code> — not pitch/tone variants
+    of one voice. Re-generate higher-quality masters with
+    <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a> or
+    <a href="https://github.com/debpalash/voicestudio">VoiceStudio</a> using
+    <code>tools/generate_voice_omnivoice.py</code> (same 3 characters). One Short +
+    one Full video; both keep the AI images on screen with continuous cinematic
+    animation. Full <a href="../tools/README.md">pipeline</a> documented in-repo.
     Facts vs tradition vs debate are explicitly separated in the
     <a href="../playlist/unsolved-ep1/full/script.md">script</a>.
   </p>

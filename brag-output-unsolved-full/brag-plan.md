@@ -3,9 +3,9 @@
 **Product:** YouTube playlist "Unsolved Mysteries of India" — Episode 1, full-length
 **Tone:** premium mystery-documentary, museum-exhibit gravity, curious not sensational
 **Format:** landscape 1920×1080 @30fps · ~5:32 narrated master (9 chapters; script written for ~8 min pacing)
-**Voice:** 3 storytelling voices — NARRATOR (voice-00), HISTORIAN (voice-01), SAGE (voice-02)
+**Voice:** 3 distinct neural speakers — NARRATOR Rohan (male), HISTORIAN Priyamvada (female), SAGE Amit (male); not pitch variants
 **Music:** procedural tanpura drone, ducked under narration (`audio/music/tanpura-drone.wav`)
-**Voice pipeline:** Arena TTS previews → production via OmniVoice or VoiceStudio; offline fallback `tools/generate_voice_local.py`
+**Voice pipeline:** `tools/generate_voice_multivoice.py` (offline, 3 different people) → production via OmniVoice or VoiceStudio
 
 ## Angle
 The honest version of a famous mystery: what the Rigveda actually says, what
@@ -44,11 +44,11 @@ A sage's triad over a river at dawn, then the narrator: "आज उसका न
 - No fabricated quotes; SAGE lines are original contemplative writing, not scripture
 
 ## Render
-`python tools/make_video.py --scenes playlist/unsolved-ep1/full/scenes.json --out video/unsolved-ep1/saraswati-full-hindi.mp4`
+`python tools/make_cinematic.py --scenes playlist/unsolved-ep1/full-cinematic/scenes.json --out video/unsolved-ep1/saraswati-full.mp4` (single video, continuous FX)
 
 ## Gate
-- [x] MP4 exists (1920×1080, 9 chapters, 3 voices)
-- [x] Audio master + per-scene clips audited (clipping/DC/dead-air)
+- [x] ONE MP4 exists (1920×1080, 9 chapters, 3 distinct voices, continuous cinematic FX)
+- [x] Audio master + per-scene clips audited (clipping/DC/dead-air) — 245 assets, 0 issues
 - [x] Share copy written
 
 ## Share copy (draft)

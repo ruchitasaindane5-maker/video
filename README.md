@@ -11,10 +11,9 @@ multi-voice narration, images, procedural animation, and rendered MP4s.
 
 | | File |
 |---|---|
-| Full (16:9, 5:38) | `video/unsolved-ep1/saraswati-full-hindi.mp4` |
-| Short — animated (9:16, 71.8s) | `video/unsolved-ep1/saraswati-short-animated.mp4` |
-| Short — Ken Burns (9:16, 71.8s) | `video/unsolved-ep1/saraswati-short-hindi.mp4` |
-| Audio previews | `audio/preview/unsolved-ep1-short-preview.mp3`, `audio/preview/unsolved-ep1-full-preview.mp3` |
+| Full (16:9) | `video/unsolved-ep1/saraswati-full.mp4` |
+| Short (9:16) | `video/unsolved-ep1/saraswati-short.mp4` |
+| Audio previews (3 distinct voices) | `audio/preview/unsolved-ep1-short-preview.mp3`, `audio/preview/unsolved-ep1-full-preview.mp3` |
 | Preview room | `docs/unsolved-ep1-preview.html` |
 | Playlist index | `playlist/Unsolved_Mysteries_of_India.md` |
 | Upload pack | `docs/unsolved-ep1-upload-pack.md` |
@@ -32,12 +31,15 @@ Daily fact shorts — see `docs/fact-shorts-calendar.md`.
 
 - **Video plan/composition:** [brag](https://github.com/latent-spaces/brag)
   (`brag-output-*/brag-plan.md`, headless renderer `tools/make_video.py`).
-- **Natural voices:** [OmniVoice](https://github.com/k2-fsa/OmniVoice) via
+- **Natural voices:** `tools/generate_voice_multivoice.py` — three genuinely
+  different neural speakers (Rohan, Priyamvada, Amit), offline. Production:
+  [OmniVoice](https://github.com/k2-fsa/OmniVoice) via
   `tools/generate_voice_omnivoice.py`, or
   [VoiceStudio](https://github.com/debpalash/voicestudio) GUI.
-- **Offline fallback TTS:** `tools/generate_voice_local.py` (espeak-ng).
+- **Video:** `tools/make_cinematic.py` — AI images with continuous animation
+  (Ken Burns drift, particles, fog, light sweep, water shimmer, grain). One
+  Short + one Full video, no duplicate formats.
 - **Music:** `tools/make_music.py` (procedural royalty-free tanpura/mystery beds).
-- **Animation:** `tools/make_mystery_anim.py` (procedural 2D, no GPU).
 - **Audit:** `tools/audit_media.py` → `docs/unsolved-ep1-audit-report.md`
   (246 assets, 0 issues).
 

@@ -5,6 +5,10 @@
     1080
   ],
   "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/tanpura-drone.wav",
+  "music_volume": 0.13,
   "scenes": [
     {
       "image": "assets/unsolved-ep1-full/01-hook-river.jpg",
@@ -13,7 +17,16 @@
         "audio/unsolved-ep1-full/02-narrator.wav"
       ],
       "text": "जो नदी वेदों में थी…",
-      "hold": 0.8
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.1,
+        "drift": 0.022,
+        "shimmer": 0.7,
+        "fog": 0.55,
+        "sweep": 0.55,
+        "particles": "dust",
+        "particle_count": 46
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/02-rigveda.jpg",
@@ -22,7 +35,16 @@
         "audio/unsolved-ep1-full/04-sage.wav"
       ],
       "text": "नदीतमा… अंबितमे… देवितमे",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.12,
+        "drift": 0.02,
+        "shimmer": 0.5,
+        "fog": 0.45,
+        "sweep": 0.6,
+        "particles": "dust",
+        "particle_count": 40
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/03-scripture-shift.jpg",
@@ -30,7 +52,16 @@
         "audio/unsolved-ep1-full/05-narrator.wav"
       ],
       "text": "पाठ देता है, नक्शा नहीं",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.11,
+        "drift": 0.025,
+        "shimmer": 0.3,
+        "fog": 0.5,
+        "sweep": 0.55,
+        "particles": "dust",
+        "particle_count": 38
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/04-ghaggar-map.jpg",
@@ -40,7 +71,16 @@
         "audio/unsolved-ep1-full/08-narrator.wav"
       ],
       "text": "घग्गर-हाकड़ा: प्रस्तावित पहचान",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.15,
+        "drift": 0.02,
+        "shimmer": 0.3,
+        "fog": 0.3,
+        "sweep": 0.85,
+        "particles": "dust",
+        "particle_count": 34
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/05-satellite-paleo.jpg",
@@ -49,7 +89,16 @@
         "audio/unsolved-ep1-full/10-narrator.wav"
       ],
       "text": "सबूत वास्तविक, व्याख्या बहस में",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.16,
+        "drift": 0.018,
+        "shimmer": 0.35,
+        "fog": 0.25,
+        "sweep": 0.9,
+        "particles": "dust",
+        "particle_count": 30
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/06-harappan-cities.jpg",
@@ -58,7 +107,16 @@
         "audio/unsolved-ep1-full/12-historian.wav"
       ],
       "text": "शहरों की किस्मत, जल से जुड़ी",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.12,
+        "drift": 0.024,
+        "shimmer": 0.4,
+        "fog": 0.45,
+        "sweep": 0.55,
+        "particles": "dust",
+        "particle_count": 44
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/07-theories.jpg",
@@ -67,7 +125,16 @@
         "audio/unsolved-ep1-full/14-narrator.wav"
       ],
       "text": "एक नदी, कई संभावनाएँ",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.13,
+        "drift": 0.02,
+        "shimmer": 0.5,
+        "fog": 0.4,
+        "sweep": 0.6,
+        "particles": "embers",
+        "particle_count": 36
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/08-reflection.jpg",
@@ -76,7 +143,16 @@
         "audio/unsolved-ep1-full/16-sage.wav"
       ],
       "text": "रहस्य अभी बाकी है",
-      "hold": 0.6
+      "hold": 0.6,
+      "fx": {
+        "zoom": 0.1,
+        "drift": 0.018,
+        "shimmer": 0.8,
+        "fog": 0.55,
+        "sweep": 0.5,
+        "particles": "dust",
+        "particle_count": 34
+      }
     },
     {
       "image": "assets/unsolved-ep1-full/09-outro-kailasa.jpg",
@@ -85,9 +161,16 @@
         "audio/unsolved-ep1-full/18-sage.wav"
       ],
       "text": "अगला रहस्य: कैलाश मंदिर",
-      "hold": 1.5
+      "hold": 1.5,
+      "fx": {
+        "zoom": 0.14,
+        "drift": 0.02,
+        "shimmer": 0.4,
+        "fog": 0.5,
+        "sweep": 0.7,
+        "particles": "embers",
+        "particle_count": 44
+      }
     }
-  ],
-  "music": "audio/music/tanpura-drone.wav",
-  "music_volume": 0.13
+  ]
 }
