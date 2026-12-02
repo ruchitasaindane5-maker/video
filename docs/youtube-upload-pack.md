@@ -545,3 +545,74 @@ Harsha, Harshavardhana, Harshvardhan, Thanesar, Thaneshwar, Pushyabhuti, Kanauj,
 ## Settings
 - Vertical 9:16, #shorts in title, playlist linked, Altered/synthetic content: **Yes (AI)**
 - Playlist position: Ep 5 Short
+
+---
+
+# YouTube Upload Package — EP 6 (Full) — त्रिपक्षीय जंग / Tripartite Struggle
+
+## Title (Hindi) — 78 chars
+हर्ष के बाद — कन्नौज की त्रिपक्षीय जंग | प्रतिहार · पाल · राष्ट्रकूट (पूरा सच)
+
+(English: "After Harsha: The 250-Year Struggle for Kannauj | The Untold Story of Samudragupta" — 82 chars)
+(Short: "हर्ष के बाद भारत का मालिक कौन? 3 वंश, 1 सिंहासन #shorts")
+
+## Description (English) — compact
+647 CE — Harsha died, no heir, no emperor. What followed was matsyanyaya — the law of the fishes, where big fish eat the small. Three dynasties fought for 250 years over one throne: Kannauj — the city everyone said "whoever rules Kannauj rules half of India."
+
+Pratiharas of Malwa (Nagabhata I held the Arabs at bay after 712; Mihira Bhoja, title Adivarah, at the peak, c. 836–885 — the Arab traveller Sulayman wrote in 851 that no king had horses like his), the Palas of Bengal (gopala, the "elected king" per Taranatha; Dharmapala took Kannauj, built Vikramshila), and the Rashtrakutas of the Deccan (Dhruva, Govind III, and Krishna I who carved the Kailasa temple at Ellora from a single rock). Kannauj changed hands again and again — and Mahmud of Ghazni plundered it in 1018, but the empire had died long before. Nobody truly won — yet the same centuries gave Nalanda and Vikramshila back to the world.
+
+═══════════════════════
+⏱️ Chapters
+═══════════════════════
+0:00 — Hook: the empty throne
+0:32 — 647: matsyanyaya — the law of the fishes
+0:55 — Nagabhata I & the Arabs
+1:31 — The Kannauj throne: three claimants
+2:08 — Nagabhata II & Govind III — the throne changes hands
+2:31 — Mihira Bhoja — the peak (Adivarah)
+3:02 — Who actually won?
+3:29 — Closing: the full playlist, Ep 1 to 6
+
+═══════════════════════
+📜 In this video
+═══════════════════════
+• The Gwalior inscription on Nagabhata I's destruction of the "mlechchha" army — with the historian's debate flagged
+• Taranatha's account of Gopala as an elected king (c. 750)
+• Sulayman the merchant (851 CE) on Mihira Bhoja — "no king has horses like his"
+• Vikramshila founded by Dharmapala — Nalanda reborn
+• Krishna I's Kailasa temple at Ellora — carved from a single rock
+• Why no one won: 250 years of exhaustion, then Mahmud of Ghazni (1018)
+
+═══════════════════════
+🔗 Playlist
+═══════════════════════
+Playlist: The Untold Story of Samudragupta — पूरा गुप्त-हर्ष गाथा, एपिसोड 1 से 6।
+
+Sources: Gwalior prashasti, Taranatha's History of Buddhism, Sulayman's Akhbar as-Sin wal-Hind, Aihole/Elloran inscriptions, Arab chronicles. Contested claims are labeled as debated.
+
+🎵 Music: tanpura drone / royalty-free (add before upload)
+🤖 Voice and images are AI-generated (single female narrator — voice-02) — sources listed above.
+
+#Kannauj #TripartiteStruggle #Pratihara #Pala #Rashtrakuta #MihiraBhoja #IndianHistory #IndianHistoryUntold
+
+## Tags (copy-paste)
+Kannauj, Tripartite Struggle, Pratihara, Pala, Rashtrakuta, Nagabhata, Mihira Bhoja, Adivarah, Gopala, Dharmapala, Dhruva, Govind III, Vikramshila, Kailasa Ellora, Mahmud of Ghazni, Indian history, The Untold Story of Samudragupta
+
+## Upload settings
+- Playlist: **The Untold Story of Samudragupta** · Audience: **Not made for kids** · Category: **Education**
+- Language: English (bilingual title; Hindi narration) · **Altered/synthetic content: YES — AI-generated voice & visuals**
+- Playlist position: Ep 6 · End screen: subscribe + playlist replay
+
+---
+
+# YouTube Upload Package — EP 6 (Short)
+
+## Title
+हर्ष के बाद भारत का मालिक कौन बना? 3 वंश, 1 सिंहासन #shorts
+
+## Description
+हर्ष के निधन (647 CE) के बाद कन्नौज पर 250 साल का त्रिपक्षीय युद्ध — पाल, प्रतिहार, राष्ट्रकूट। गोपाल निर्वाचित राजा, नागभट्ट ने अरब रोके, मिहिर भोज शिखर पर — पर कोई नहीं जीता। पूरी playlist चैनल पर 👇\nPlaylist: The Untold Story of Samudragupta\n\n#Kannauj #TripartiteStruggle #Pratihara #Pala #Rashtrakuta #Shorts
+
+## Settings
+- Vertical 9:16, #shorts in title, playlist linked, Altered/synthetic content: **Yes (AI)**
+- Playlist position: Ep 6 Short
