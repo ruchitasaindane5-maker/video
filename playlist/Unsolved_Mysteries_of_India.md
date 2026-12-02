@@ -100,12 +100,15 @@ playlist/unsolved-ep2/
   short/script.md, voice-script.txt      ← 6 scenes, ~68s
   full/script.md, voice-script.txt       ← 9 narration blocks, ~5:20
   short-cinematic/scenes.json            ← dark mystery FX map
-  full-cinematic/scenes.json             ← in progress
+  full-cinematic/scenes.json             ← 10-scene dark mystery map
 assets/unsolved-ep2-short/  ← 6 vertical images
-assets/unsolved-ep2-full/   ← 10 landscape images (4 done, 6 next batch)
+assets/unsolved-ep2-full/   ← 10 landscape images
 audio/unsolved-ep2-short/   ← 6 clips + master, SAME narrator voice as Ep 1
 audio/music/cavern-bed.wav  ← new minor-key stone-temple bed (make_music --variant cavern)
 video/unsolved-ep2/kailasa-short.mp4  ← 1080×1920, 67.6s, 26 MB, −15.8 LUFS ✅
+video/unsolved-ep2/kailasa-full.mp4   ← 1920×1080, 191.1s, 46 MB, −15.7 LUFS ✅
+docs/unsolved-ep2-preview.html        ← Ep 2 watch page
+docs/unsolved-ep2-upload-pack.md      ← Ep 2 titles / description / chapters
 ```
 
 **Mystery FX added to `tools/make_cinematic.py`** (opt-in per scene):
