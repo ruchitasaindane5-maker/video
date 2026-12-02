@@ -7,7 +7,7 @@
 
 > New playlist, separate from *The Untold Story of Samudragupta* and *Bharat ke Ankahe Facts*.
 > Production pack: scripts + storyboards + voice-scripts + images + animation +
-> multi-voice audio previews + rendered videos + brag plans.
+> single-narrator audio + rendered videos + brag plans.
 >
 > Pipeline: [brag](https://github.com/latent-spaces/brag) (video plan/composition),
 > [OmniVoice](https://github.com/k2-fsa/OmniVoice) + [VoiceStudio](https://github.com/debpalash/voicestudio) (natural human voices).
@@ -31,18 +31,18 @@
 playlist/unsolved-ep1/
   short/script.md           ← 60-sec Shorts script (6 scenes)
   short/storyboard.md       ← shot list + on-screen text + timing
-  short/voice-script.txt    ← [SAGE]/[NARRATOR]/[HISTORIAN] multi-voice script
+  short/voice-script.txt    ← Short narration (single voice)
   short-cinematic/scenes.json ← Short render map (AI images + continuous FX)
   full/script.md            ← full script (9 chapters)
   full/storyboard.md        ← chapter shot list + B-roll + timing
-  full/voice-script.txt     ← 18 lines, 3 distinct voices
+  full/voice-script.txt     ← full narration (same single voice)
   full-cinematic/scenes.json ← Full render map (AI images + continuous FX)
 assets/unsolved-ep1-short/  ← 6 vertical AI images (9:16)
 assets/unsolved-ep1-full/   ← 9 landscape images (16:9, AI + procedural stills)
-audio/unsolved-ep1-short/   ← 8 voice clips, 3 distinct speakers (Rohan/Priyamvada/Amit)
-audio/unsolved-ep1-full/    ← 18 voice clips, 3 distinct speakers
+audio/unsolved-ep1-short/   ← 6 scene clips + master, ONE narrator voice
+audio/unsolved-ep1-full/    ← scene clips + master, SAME narrator voice
 audio/music/                ← procedural tanpura / mystery beds (royalty-free)
-audio/preview/unsolved-ep1-*.mp3 ← combined multi-voice audio previews
+audio/preview/unsolved-ep1-short-preview.mp3 ← Short voice preview
 video/unsolved-ep1/         ← saraswati-short.mp4 (9:16) + saraswati-full.mp4 (16:9); images + continuous FX
 brag-output-unsolved-*/     ← brag plans + share copy + posters
 ```
@@ -50,21 +50,15 @@ brag-output-unsolved-*/     ← brag plans + share copy + posters
 ### Quick Start — render the videos
 
 ```bash
-# 1) TRUE multi-voice TTS (3 different people, offline neural)
-pip install piper-tts soundfile numpy scipy
-python tools/generate_voice_multivoice.py \
-  --script playlist/unsolved-ep1/short/voice-script.txt --out audio/unsolved-ep1-short
-python tools/generate_voice_multivoice.py \
-  --script playlist/unsolved-ep1/full/voice-script.txt  --out audio/unsolved-ep1-full
-
-#    Production masters: OmniVoice (tools/generate_voice_omnivoice.py)
-#    or VoiceStudio GUI — same 3 characters, higher quality.
+# 1) Narration — ONE voice, the one the user picked in Arena TTS
+#    (Arena speech cap = 10 clips/turn, so clips are generated in batches;
+#     the chosen voice_id is fixed for the whole episode.)
 
 # 2) Music beds (royalty-free, generated)
 python tools/make_music.py --out audio/music/tanpura-drone.wav --seconds 48
 python tools/make_music.py --out audio/music/mystery-bed.wav --seconds 48 --root 98
 
-# 3) ONE video per format — AI images + CONTINUOUS animation (no slideshow,
+# 2) ONE video per format — AI images + CONTINUOUS animation (no slideshow,
 #    no separate animation-vs-image duplicates)
 python tools/make_cinematic.py \
   --scenes playlist/unsolved-ep1/short-cinematic/scenes.json \
@@ -74,17 +68,12 @@ python tools/make_cinematic.py \
   --out video/unsolved-ep1/saraswati-full.mp4
 ```
 
-### Voice casting (storytelling)
+### Voice (single narrator)
 
-| Speaker | Offline voice model | Role | OmniVoice instruct (production) |
-|---|---|---|---|
-| NARRATOR | Rohan (hi_IN) | warm cinematic lead | male, middle-aged, low pitch, warm, gentle, Indian accent, storytelling |
-| HISTORIAN | Priyamvada (hi_IN) | measured researcher | female, middle-aged, clear, articulate, measured, Indian accent, historian |
-| SAGE | Amit (hi_IN) | ancient contemplative | male, elderly, low pitch, deep, slow, contemplative, Indian accent, ancient sage |
-
-**Three genuinely different speakers** — not one voice with tone/pitch changes.
-`tools/generate_voice_multivoice.py` downloads the models once to
-`~/.cache/unsolved-voices/` (outside the repo) and synthesizes offline.
+One voice for the whole episode — the voice the user auditioned and selected
+(`voice-03`, Hindi). No speaker changes, no tone variants. Clips are
+Arena-TTS generated per scene (`audio/unsolved-ep1-*/scene-NN.wav`) and
+concatenated into `master.wav` by the renderer.
 
 ### Upload settings
 - Playlist: **Unsolved Mysteries of India**
@@ -104,4 +93,4 @@ python tools/make_cinematic.py \
 | 4 | Roopkund | रूपकुंड Skeleton Lake — 800 कंकालों का राज़ | बर्फ़ीली झील में सैकड़ों कंकाल कैसे? #shorts |
 | 5 | Underground Temples | भारत के भूमिगत मंदिर — चट्टान के नीचे छिपा इतिहास | ज़मीन के नीचे छिपा है पूरा मंदिर शहर? #shorts |
 
-**Status:** Episode 1 COMPLETE (scripts, images, 3 distinct voices, continuous cinematic animation, audio previews, one Short + one Full). Episodes 2–5 planned.
+**Status:** Episode 1 — scripts and images final; Short re-rendered in the single user-selected voice (63.7s). Full is being re-recorded in that same voice (Arena speech cap: 10 clips/turn, 4/9 clips done) and re-rendered next. Episodes 2–5 planned.

@@ -58,29 +58,13 @@ Replace with OmniVoice output for the production master.
 
 ## Unsolved Mysteries of India — Episode 1 (Saraswati) pipeline
 
-3 genuinely different storytelling voices (not one voice with tone changes):
-
-| Speaker | Voice model | Who |
-|---|---|---|
-| NARRATOR | Rohan (hi_IN) | male, warm storyteller |
-| HISTORIAN | Priyamvada (hi_IN) | female, clear researcher |
-| SAGE | Amit (hi_IN) | male, deep ancient sage |
+**Single narrator voice** for the whole episode — chosen by the user from an
+A/B audition (no cast of speakers, no tone variants). Clips live at
+`audio/unsolved-ep1-*/scene-NN.wav` and are generated 10 per turn (Arena TTS
+cap), then concatenated to `master.wav`.
 
 ```bash
-# TRUE multi-voice TTS (offline neural, distinct speakers, ~250MB one-time)
-pip install piper-tts soundfile numpy scipy
-python tools/generate_voice_multivoice.py \
-  --script playlist/unsolved-ep1/short/voice-script.txt --out audio/unsolved-ep1-short
-python tools/generate_voice_multivoice.py \
-  --script playlist/unsolved-ep1/full/voice-script.txt --out audio/unsolved-ep1-full
-
-# Production masters (same 3 characters, higher quality)
-python tools/generate_voice_omnivoice.py \
-  --script playlist/unsolved-ep1/short/voice-script.txt --out audio/unsolved-ep1-short
-python tools/generate_voice_omnivoice.py \
-  --script playlist/unsolved-ep1/full/voice-script.txt  --out audio/unsolved-ep1-full
-
-# Procedural royalty-free music beds
+# Music beds (procedural, royalty-free)
 python tools/make_music.py --out audio/music/tanpura-drone.wav --seconds 48
 python tools/make_music.py --out audio/music/mystery-bed.wav --seconds 48 --root 98
 

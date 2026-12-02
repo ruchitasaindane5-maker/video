@@ -37,7 +37,7 @@
   <h2 class="section-title">▶ Full video — 16:9</h2>
   <div class="card">
     <h2>सरस्वती नदी का रहस्य — वेदों की महान नदी कहाँ गायब हुई?</h2>
-    <div class="meta"><span class="pill">FULL</span> 1920×1080 · 3 distinct voices + continuous cinematic FX</div>
+    <div class="meta"><span class="pill">FULL</span> 1920×1080 · single narrator voice + continuous cinematic FX — being re-rendered</div>
     <video controls preload="metadata" poster="../brag-output-unsolved-full/brag.jpg">
       <source src="../video/unsolved-ep1/saraswati-full.mp4" type="video/mp4">
     </video>
@@ -55,18 +55,17 @@
     </video>
   </div>
 
-  <h2 class="section-title">🎧 Audio previews — multi-voice storytelling</h2>
+  <h2 class="section-title">🎧 Audio preview — single narrator voice</h2>
   <div class="grid">
     <div class="card">
       <h2>Short — combined voice preview</h2>
-      <div class="meta">NARRATOR (Rohan) · HISTORIAN (Priyamvada) · SAGE (Amit) — 3 different people, not tone variants</div>
+      <div class="meta">One voice for the whole episode — the Hindi voice you selected in the audition</div>
       <audio controls preload="metadata" src="../audio/preview/unsolved-ep1-short-preview.mp3"></audio>
-      <div class="meta" style="margin-top:10px">8 clips · <a href="../playlist/unsolved-ep1/short/voice-script.txt">voice-script</a></div>
+      <div class="meta" style="margin-top:10px">6 scene clips · 56.9s · <a href="../playlist/unsolved-ep1/short/voice-script.txt">voice-script</a></div>
     </div>
     <div class="card">
-      <h2>Full — combined voice preview</h2>
-      <div class="meta">18 clips · ~5:32 master (music mixed in video)</div>
-      <audio controls preload="metadata" src="../audio/preview/unsolved-ep1-full-preview.mp3"></audio>
+      <h2>Full — same voice</h2>
+      <div class="meta">Narration for the Full is being re-recorded in the same selected voice; video follows as soon as the audio batch completes.</div>
       <div class="meta" style="margin-top:10px"><a href="../playlist/unsolved-ep1/full/voice-script.txt">voice-script</a></div>
     </div>
   </div>
@@ -80,13 +79,9 @@
   </div>
 
   <p class="note">
-    Production notes: the three voices are three different neural speakers
-    (Rohan, Priyamvada, Amit) generated offline by
-    <code>tools/generate_voice_multivoice.py</code> — not pitch/tone variants
-    of one voice. Re-generate higher-quality masters with
-    <a href="https://github.com/k2-fsa/OmniVoice">OmniVoice</a> or
-    <a href="https://github.com/debpalash/voicestudio">VoiceStudio</a> using
-    <code>tools/generate_voice_omnivoice.py</code> (same 3 characters). One Short +
+    Production notes: one narrator voice for the entire episode, chosen by the
+    user from an A/B audition (no multi-speaker cast, no tone variants).
+    One Short +
     one Full video; both keep the AI images on screen with continuous cinematic
     animation. Full <a href="../tools/README.md">pipeline</a> documented in-repo.
     Facts vs tradition vs debate are explicitly separated in the

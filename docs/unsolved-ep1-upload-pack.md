@@ -31,7 +31,7 @@
 शांत, तथ्य-आधारित पड़ताल। Subscribe + bell icon.
 
 🎵 Music: procedural tanpura drone (royalty-free, generated in-repo).
-🤖 Voice और images AI-generated हैं (3 distinct neural speakers — Rohan, Priyamvada, Amit) —
+🤖 Voice और images AI-generated हैं (एक ही AI narrator आवाज़ पूरे एपिसोड में) —
 स्रोत: ऋग्वेद/महाभारत-कालीन पाठ-परंपरा, पुरातात्विक सर्वेक्षण,
 उपग्रह/भूगर्भ अध्ययन। पहचान और कारणों पर विद्वानों में बहस है।
 
