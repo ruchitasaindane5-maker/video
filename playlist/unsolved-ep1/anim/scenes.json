@@ -1,0 +1,63 @@
+{
+  "vertical": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "music": "audio/music/mystery-bed.wav",
+  "music_volume": 0.14,
+  "scenes": [
+    {
+      "anim": "river_of_light",
+      "audio": [
+        "audio/unsolved-ep1-short/01-sage.wav",
+        "audio/unsolved-ep1-short/02-narrator.wav"
+      ],
+      "text": "जो नदी वेदों में थी…",
+      "hold": 0.6
+    },
+    {
+      "anim": "rigveda",
+      "audio": [
+        "audio/unsolved-ep1-short/03-narrator.wav"
+      ],
+      "text": "नदीतमा… अंबितमे… देवितमे",
+      "hold": 0.6
+    },
+    {
+      "anim": "drying",
+      "audio": [
+        "audio/unsolved-ep1-short/04-narrator.wav"
+      ],
+      "text": "फिर धारा सूखने लगी",
+      "hold": 0.6
+    },
+    {
+      "anim": "satellite",
+      "audio": [
+        "audio/unsolved-ep1-short/05-narrator.wav"
+      ],
+      "text": "पुरानी नदी-पथ की निशानी",
+      "hold": 0.6
+    },
+    {
+      "anim": "harappan",
+      "audio": [
+        "audio/unsolved-ep1-short/06-historian.wav"
+      ],
+      "text": "हड़प्पा के शहर, उसी पट्टी पर",
+      "hold": 0.6
+    },
+    {
+      "anim": "outro_confluence",
+      "audio": [
+        "audio/unsolved-ep1-short/07-narrator.wav",
+        "audio/unsolved-ep1-short/08-sage.wav"
+      ],
+      "text": "जल सूखा… स्मृति नहीं",
+      "hold": 1.4
+    }
+  ],
+  "render_scale": 0.6
+}

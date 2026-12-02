@@ -95,6 +95,38 @@ def run(cmd):
     return res
 
 
+def probe_duration(path: Path) -> float:
+    """Seconds, parsed from ffmpeg's banner (no ffprobe needed)."""
+    res = subprocess.run([FFMPEG, "-i", str(path)], capture_output=True, text=True)
+    import re
+    m = re.search(r"Duration: (\d+):(\d+):(\d+\.\d+)", res.stderr)
+    if not m:
+        return 0.0
+    h, mnt, s = int(m.group(1)), int(m.group(2)), float(m.group(3))
+    return h * 3600 + mnt * 60 + s
+
+
+def mix_music_bed(video: Path, music: Path, volume: float = 0.16) -> Path:
+    """Loop `music` under the finished video, ducked, faded, same duration."""
+    dur = probe_duration(video)
+    fade_out = max(0.0, dur - 2.0)
+    out = video.with_suffix(".mixed.mp4")
+    run([
+        FFMPEG, "-y",
+        "-i", str(video),
+        "-stream_loop", "-1", "-i", str(music),
+        "-filter_complex",
+        f"[1:a]volume={volume},afade=t=in:st=0:d=1.5,"
+        f"afade=t=out:st={fade_out:.2f}:d=2.0[m];"
+        f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=2[a]",
+        "-map", "0:v", "-map", "[a]",
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+        "-shortest", str(out),
+    ])
+    out.replace(video)
+    return video
+
+
 def render_scene(idx, scene, W, H, fps, workdir: Path):
     image = Path(scene["image"])
     audio_files = [Path(f) for f in scene["audio"]]
@@ -120,7 +152,8 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
 
     # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
     caption_path = workdir / f"caption-{idx:02d}.txt"
-    caption_path.write_text(scene.get("text", "").replace("·", "—"), encoding="utf-8")
+    caption_text = scene.get("text", "")
+    caption_path.write_text(caption_text.replace("·", "—"), encoding="utf-8")
     vertical = H > W
     bar_h = int(H * (0.14 if vertical else 0.17))
     bar_top = H - bar_h
@@ -129,7 +162,6 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     _max_fs = int((W * 0.88) / (_est * 0.60))
     fontsize = min(fontsize, max(28, _max_fs))
     cap_y = bar_top + (bar_h - fontsize) // 2
-    caption_text = scene.get("text", "")
     has_deva = any("\u0900" <= ch <= "\u097f" for ch in caption_text)
     noto_bold = Path(__file__).parent / "fonts" / "NotoSansDevanagari-Bold.ttf"
     if has_deva and noto_bold.exists():
@@ -189,6 +221,12 @@ def main():
         concat.write_text("".join(f"file '{p}'\n" for p in scene_files))
         run([FFMPEG, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
              "-c", "copy", str(args.out)])
+    music = cfg.get("music")
+    if music:
+        if not Path(music).exists():
+            sys.exit(f"Missing music bed: {music}")
+        print(f"Mixing music bed: {music} (volume {cfg.get('music_volume', 0.16)})")
+        mix_music_bed(args.out, Path(music), float(cfg.get("music_volume", 0.16)))
     print(f"\nWrote {args.out}  ({total:.1f}s, {W}x{H}@{fps})")
 
 

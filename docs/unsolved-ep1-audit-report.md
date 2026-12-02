@@ -1,0 +1,257 @@
+# Audit report — The Untold Story of Samudragupta (Ep 1)
+
+## Checked 246 assets — 0 issue(s)
+
+## Issues
+
+_None detected._
+
+
+## Passed
+
+- ok [AUDIO] `audio/ep1-full/01-narrator.wav` — 28.0s, sr=24000, peak=0.66, RMS=-19.2dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep1-full/02-narrator.wav` — 24.9s, sr=24000, peak=0.68, RMS=-18.8dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep1-full/03-narrator.wav` — 7.1s, sr=24000, peak=0.52, RMS=-19.2dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-full/04-narrator.wav` — 21.4s, sr=24000, peak=0.57, RMS=-19.1dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep1-full/05-narrator.wav` — 37.4s, sr=24000, peak=0.60, RMS=-19.0dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep1-full/06-narrator.wav` — 10.6s, sr=24000, peak=0.49, RMS=-18.5dBFS, dc=+0.0004
+- ok [AUDIO] `audio/ep1-full/07-narrator.wav` — 40.0s, sr=24000, peak=0.55, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-full/08-narrator.wav` — 10.0s, sr=24000, peak=0.63, RMS=-18.7dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep1-full/09-narrator.wav` — 10.2s, sr=24000, peak=0.55, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-full/10-narrator.wav` — 50.9s, sr=24000, peak=0.56, RMS=-18.9dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-full/11-narrator.wav` — 43.9s, sr=24000, peak=0.56, RMS=-18.9dBFS, dc=+0.0004
+- ok [AUDIO] `audio/ep1-full/12-narrator.wav` — 13.6s, sr=24000, peak=0.52, RMS=-18.6dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep1-full/13-narrator.wav` — 10.7s, sr=24000, peak=0.69, RMS=-18.5dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-full/14-narrator.wav` — 48.7s, sr=24000, peak=0.59, RMS=-18.9dBFS, dc=+0.0010
+- ok [AUDIO] `audio/ep1-full/15-narrator.wav` — 44.2s, sr=24000, peak=0.61, RMS=-19.3dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep1-short/01-narrator.wav` — 6.2s, sr=24000, peak=0.61, RMS=-19.0dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep1-short/02-narrator.wav` — 9.7s, sr=24000, peak=0.62, RMS=-19.2dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep1-short/03-narrator.wav` — 9.2s, sr=24000, peak=0.56, RMS=-18.7dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep1-short/04-narrator.wav` — 15.8s, sr=24000, peak=0.66, RMS=-18.5dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep1-short/05-narrator.wav` — 8.8s, sr=24000, peak=0.52, RMS=-19.6dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep1-short/06-narrator.wav` — 9.4s, sr=24000, peak=0.51, RMS=-18.9dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep2-full/01-narrator.wav` — 23.2s, sr=24000, peak=0.55, RMS=-19.4dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-full/02-narrator.wav` — 28.7s, sr=24000, peak=0.58, RMS=-19.1dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-full/03-narrator.wav` — 44.3s, sr=24000, peak=0.70, RMS=-18.8dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep2-full/04-narrator.wav` — 35.4s, sr=24000, peak=0.76, RMS=-19.0dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep2-full/05-narrator.wav` — 36.0s, sr=24000, peak=0.65, RMS=-19.0dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep2-full/06-narrator.wav` — 54.4s, sr=24000, peak=0.73, RMS=-19.2dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-full/07-narrator.wav` — 44.4s, sr=24000, peak=0.62, RMS=-19.3dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-full/08-narrator.wav` — 46.0s, sr=24000, peak=0.72, RMS=-18.7dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep2-short/01-narrator.wav` — 11.2s, sr=24000, peak=0.55, RMS=-18.8dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-short/02-narrator.wav` — 11.0s, sr=24000, peak=0.61, RMS=-19.2dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep2-short/03-narrator.wav` — 14.5s, sr=24000, peak=0.59, RMS=-18.8dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep2-short/04-narrator.wav` — 10.3s, sr=24000, peak=0.54, RMS=-18.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep2-short/05-narrator.wav` — 9.8s, sr=24000, peak=0.60, RMS=-19.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep2-short/06-narrator.wav` — 11.0s, sr=24000, peak=0.62, RMS=-19.3dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep3-full/01-narrator.wav` — 24.6s, sr=24000, peak=0.51, RMS=-18.8dBFS, dc=+0.0006
+- ok [AUDIO] `audio/ep3-full/02-narrator.wav` — 40.6s, sr=24000, peak=0.74, RMS=-19.4dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep3-full/03-narrator.wav` — 31.2s, sr=24000, peak=0.60, RMS=-18.8dBFS, dc=+0.0004
+- ok [AUDIO] `audio/ep3-full/04-narrator.wav` — 25.7s, sr=24000, peak=0.58, RMS=-18.9dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep3-full/05-narrator.wav` — 32.8s, sr=24000, peak=0.65, RMS=-18.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep3-full/06-narrator.wav` — 36.2s, sr=24000, peak=0.54, RMS=-19.3dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep3-full/07-narrator.wav` — 29.2s, sr=24000, peak=0.60, RMS=-19.2dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep3-full/08-narrator.wav` — 31.2s, sr=24000, peak=0.63, RMS=-18.9dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep3-short/01-narrator.wav` — 11.2s, sr=24000, peak=0.67, RMS=-18.7dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep3-short/02-narrator.wav` — 11.4s, sr=24000, peak=0.61, RMS=-19.6dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep3-short/03-narrator.wav` — 8.6s, sr=24000, peak=0.55, RMS=-18.9dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep3-short/04-narrator.wav` — 9.8s, sr=24000, peak=0.61, RMS=-18.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep3-short/05-narrator.wav` — 11.2s, sr=24000, peak=0.52, RMS=-19.0dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep3-short/06-narrator.wav` — 8.5s, sr=24000, peak=0.60, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep4-full/01-narrator.wav` — 21.8s, sr=24000, peak=0.68, RMS=-19.6dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep4-full/02-narrator.wav` — 25.5s, sr=24000, peak=0.62, RMS=-19.2dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep4-full/03-narrator.wav` — 24.3s, sr=24000, peak=0.48, RMS=-19.0dBFS, dc=+0.0004
+- ok [AUDIO] `audio/ep4-full/04-narrator.wav` — 26.2s, sr=24000, peak=0.60, RMS=-18.9dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep4-full/05-narrator.wav` — 27.9s, sr=24000, peak=0.49, RMS=-18.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep4-full/06-narrator.wav` — 24.0s, sr=24000, peak=0.76, RMS=-19.2dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep4-full/07-narrator.wav` — 28.8s, sr=24000, peak=0.61, RMS=-19.1dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep4-full/08-narrator.wav` — 36.3s, sr=24000, peak=0.64, RMS=-19.1dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep4-short/01-narrator.wav` — 6.9s, sr=24000, peak=0.61, RMS=-19.0dBFS, dc=-0.0003
+- ok [AUDIO] `audio/ep4-short/02-narrator.wav` — 10.6s, sr=24000, peak=0.57, RMS=-19.1dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep4-short/03-narrator.wav` — 10.4s, sr=24000, peak=0.50, RMS=-19.0dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep4-short/04-narrator.wav` — 11.6s, sr=24000, peak=0.46, RMS=-18.6dBFS, dc=+0.0004
+- ok [AUDIO] `audio/ep4-short/05-narrator.wav` — 8.1s, sr=24000, peak=0.60, RMS=-18.9dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep4-short/06-narrator.wav` — 9.0s, sr=24000, peak=0.61, RMS=-18.8dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep5-full/01-narrator.wav` — 27.8s, sr=24000, peak=0.63, RMS=-19.2dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep5-full/02-narrator.wav` — 39.5s, sr=24000, peak=0.60, RMS=-18.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep5-full/03-narrator.wav` — 37.3s, sr=24000, peak=0.64, RMS=-18.9dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep5-full/04-narrator.wav` — 34.3s, sr=24000, peak=0.73, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep5-full/05-narrator.wav` — 41.3s, sr=24000, peak=0.65, RMS=-19.2dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep5-full/06-narrator.wav` — 39.5s, sr=24000, peak=0.59, RMS=-18.9dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep5-full/07-narrator.wav` — 34.1s, sr=24000, peak=0.48, RMS=-19.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep5-full/08-narrator.wav` — 29.8s, sr=24000, peak=0.71, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep5-short/01-narrator.wav` — 8.4s, sr=24000, peak=0.54, RMS=-18.9dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep5-short/02-narrator.wav` — 9.6s, sr=24000, peak=0.57, RMS=-18.8dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep5-short/03-narrator.wav` — 8.0s, sr=24000, peak=0.69, RMS=-18.4dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep5-short/04-narrator.wav` — 9.4s, sr=24000, peak=0.56, RMS=-18.8dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep5-short/05-narrator.wav` — 11.2s, sr=24000, peak=0.55, RMS=-18.9dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep5-short/06-narrator.wav` — 11.5s, sr=24000, peak=0.62, RMS=-19.1dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep6-full/01-narrator.wav` — 32.0s, sr=24000, peak=0.61, RMS=-19.1dBFS, dc=-0.0002
+- ok [AUDIO] `audio/ep6-full/02-narrator.wav` — 23.8s, sr=24000, peak=0.62, RMS=-19.0dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep6-full/03-narrator.wav` — 35.4s, sr=24000, peak=0.54, RMS=-18.8dBFS, dc=+0.0006
+- ok [AUDIO] `audio/ep6-full/04-narrator.wav` — 36.8s, sr=24000, peak=0.65, RMS=-19.0dBFS, dc=+0.0002
+- ok [AUDIO] `audio/ep6-full/05-narrator.wav` — 23.0s, sr=24000, peak=0.54, RMS=-18.7dBFS, dc=-0.0003
+- ok [AUDIO] `audio/ep6-full/06-narrator.wav` — 31.7s, sr=24000, peak=0.60, RMS=-19.4dBFS, dc=-0.0003
+- ok [AUDIO] `audio/ep6-full/07-narrator.wav` — 26.6s, sr=24000, peak=0.65, RMS=-19.2dBFS, dc=+0.0003
+- ok [AUDIO] `audio/ep6-full/08-narrator.wav` — 20.5s, sr=24000, peak=0.81, RMS=-18.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/ep6-short/01-narrator.wav` — 13.4s, sr=24000, peak=0.66, RMS=-18.7dBFS, dc=+0.0001
+- ok [AUDIO] `audio/ep6-short/02-narrator.wav` — 11.9s, sr=24000, peak=0.49, RMS=-19.2dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep6-short/03-narrator.wav` — 13.3s, sr=24000, peak=0.53, RMS=-19.0dBFS, dc=+0.0000
+- ok [AUDIO] `audio/ep6-short/04-narrator.wav` — 14.4s, sr=24000, peak=0.55, RMS=-18.8dBFS, dc=-0.0003
+- ok [AUDIO] `audio/ep6-short/05-narrator.wav` — 11.7s, sr=24000, peak=0.57, RMS=-19.3dBFS, dc=-0.0001
+- ok [AUDIO] `audio/ep6-short/06-narrator.wav` — 13.5s, sr=24000, peak=0.57, RMS=-19.2dBFS, dc=+0.0004
+- ok [AUDIO] `audio/facts-001/01-narrator.wav` — 14.3s, sr=24000, peak=0.73, RMS=-19.0dBFS, dc=+0.0002
+- ok [AUDIO] `audio/facts-001/02-narrator.wav` — 8.3s, sr=24000, peak=0.64, RMS=-18.8dBFS, dc=+0.0000
+- ok [AUDIO] `audio/facts-001/03-narrator.wav` — 10.9s, sr=24000, peak=0.62, RMS=-19.2dBFS, dc=+0.0001
+- ok [AUDIO] `audio/facts-001/04-narrator.wav` — 12.3s, sr=24000, peak=0.65, RMS=-18.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/facts-001/05-narrator.wav` — 10.3s, sr=24000, peak=0.54, RMS=-18.7dBFS, dc=-0.0001
+- ok [AUDIO] `audio/facts-001/06-narrator.wav` — 11.1s, sr=24000, peak=0.60, RMS=-18.5dBFS, dc=+0.0001
+- ok [AUDIO] `audio/facts-001/07-narrator.wav` — 10.0s, sr=24000, peak=0.59, RMS=-18.6dBFS, dc=-0.0002
+- ok [AUDIO] `audio/facts-001/08-narrator.wav` — 9.1s, sr=24000, peak=0.56, RMS=-19.1dBFS, dc=-0.0003
+- ok [AUDIO] `audio/facts-002/01-narrator.wav` — 14.4s, sr=24000, peak=0.61, RMS=-19.4dBFS, dc=+0.0001
+- ok [AUDIO] `audio/facts-002/02-narrator.wav` — 19.6s, sr=24000, peak=0.59, RMS=-18.9dBFS, dc=+0.0001
+- ok [AUDIO] `audio/facts-002/03-narrator.wav` — 18.3s, sr=24000, peak=0.63, RMS=-18.8dBFS, dc=+0.0001
+- ok [AUDIO] `audio/facts-002/04-narrator.wav` — 13.5s, sr=24000, peak=0.65, RMS=-19.1dBFS, dc=-0.0001
+- ok [AUDIO] `audio/facts-002/05-narrator.wav` — 12.2s, sr=24000, peak=0.59, RMS=-19.2dBFS, dc=+0.0003
+- ok [AUDIO] `audio/facts-002/06-narrator.wav` — 7.0s, sr=24000, peak=0.65, RMS=-19.3dBFS, dc=+0.0002
+- ok [AUDIO] `audio/music/mystery-bed.wav` — 48.0s, sr=44100, peak=0.51, RMS=-16.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/music/tanpura-drone.wav` — 48.0s, sr=44100, peak=0.51, RMS=-18.0dBFS, dc=-0.0003
+- ok [AUDIO] `audio/preview/ep2-full-hook.wav` — 23.2s, sr=24000, peak=0.55, RMS=-19.4dBFS, dc=+0.0001
+- ok [AUDIO] `audio/preview/ep2-full-navratna.wav` — 24.2s, sr=24000, peak=0.63, RMS=-18.8dBFS, dc=+0.0001
+- ok [AUDIO] `audio/preview/ep2-short-01.wav` — 11.2s, sr=24000, peak=0.55, RMS=-18.8dBFS, dc=+0.0001
+- ok [AUDIO] `audio/preview/ep2-short-02.wav` — 11.0s, sr=24000, peak=0.61, RMS=-19.2dBFS, dc=+0.0001
+- ok [AUDIO] `audio/preview/ep2-short-03.wav` — 14.5s, sr=24000, peak=0.59, RMS=-18.8dBFS, dc=+0.0002
+- ok [AUDIO] `audio/preview/ep2-short-04.wav` — 10.3s, sr=24000, peak=0.54, RMS=-18.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/preview/ep2-short-05.wav` — 9.8s, sr=24000, peak=0.60, RMS=-19.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/preview/ep2-short-06.wav` — 11.0s, sr=24000, peak=0.62, RMS=-19.3dBFS, dc=+0.0001
+- ok [AUDIO] `audio/preview/unsolved-ep1-full-master.wav` — 332.0s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/preview/unsolved-ep1-short-master.wav` — 67.4s, sr=44100, peak=0.84, RMS=-19.1dBFS, dc=-0.0005
+- ok [AUDIO] `audio/unsolved-ep1-full/01-sage.wav` — 8.8s, sr=44100, peak=0.72, RMS=-22.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/02-narrator.wav` — 31.4s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/03-narrator.wav` — 17.8s, sr=44100, peak=0.72, RMS=-22.1dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/04-sage.wav` — 5.8s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/05-narrator.wav` — 15.1s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/06-narrator.wav` — 33.6s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/07-historian.wav` — 18.4s, sr=44100, peak=0.72, RMS=-22.0dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/08-narrator.wav` — 16.9s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/09-historian.wav` — 29.0s, sr=44100, peak=0.72, RMS=-22.0dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/10-narrator.wav` — 3.6s, sr=44100, peak=0.72, RMS=-20.7dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/11-narrator.wav` — 18.4s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/12-historian.wav` — 21.5s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/13-historian.wav` — 20.3s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/14-narrator.wav` — 16.4s, sr=44100, peak=0.72, RMS=-21.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/15-narrator.wav` — 28.2s, sr=44100, peak=0.72, RMS=-21.9dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/16-sage.wav` — 8.2s, sr=44100, peak=0.72, RMS=-21.3dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/17-narrator.wav` — 29.3s, sr=44100, peak=0.72, RMS=-21.4dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/18-sage.wav` — 2.2s, sr=44100, peak=0.72, RMS=-22.5dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-full/master.wav` — 332.9s, sr=44100, peak=0.72, RMS=-21.8dBFS, dc=-0.0000
+- ok [AUDIO] `audio/unsolved-ep1-short/01-sage.wav` — 7.9s, sr=24000, peak=0.59, RMS=-20.2dBFS, dc=-0.0005
+- ok [AUDIO] `audio/unsolved-ep1-short/02-narrator.wav` — 3.2s, sr=44100, peak=0.84, RMS=-19.2dBFS, dc=-0.0007
+- ok [AUDIO] `audio/unsolved-ep1-short/03-narrator.wav` — 10.3s, sr=44100, peak=0.84, RMS=-18.5dBFS, dc=-0.0008
+- ok [AUDIO] `audio/unsolved-ep1-short/04-narrator.wav` — 12.1s, sr=44100, peak=0.78, RMS=-18.7dBFS, dc=-0.0007
+- ok [AUDIO] `audio/unsolved-ep1-short/05-narrator.wav` — 11.0s, sr=44100, peak=0.82, RMS=-18.2dBFS, dc=-0.0007
+- ok [AUDIO] `audio/unsolved-ep1-short/06-historian.wav` — 9.9s, sr=44100, peak=0.84, RMS=-19.1dBFS, dc=-0.0002
+- ok [AUDIO] `audio/unsolved-ep1-short/07-narrator.wav` — 6.6s, sr=44100, peak=0.81, RMS=-19.4dBFS, dc=-0.0007
+- ok [AUDIO] `audio/unsolved-ep1-short/08-sage.wav` — 3.2s, sr=24000, peak=0.58, RMS=-19.3dBFS, dc=+0.0007
+- ok [IMAGE] `assets/ep2-full/01-empire-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/02-succession.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/03-dhruvadevi-legend.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/04-saka-war.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/05-navratna-court.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/06-golden-age.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/07-coins-pillar.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-full/08-outtro.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep2-short/01-saka-court.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep2-short/02-two-brothers.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep2-short/03-night-camp.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep2-short/04-ujjain-conquest.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep2-short/05-navratna-court.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep2-short/06-outro-sun.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-full/01-huna-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/02-kumaragupta.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/03-battle.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/04-bhitari-pillar.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/05-sudarshana-lake.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/06-decline-coins.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-full/07-outro.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep3-short/01-huna-map.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-short/02-kumaragupta.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-short/03-battle.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-short/04-bhitari-pillar.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-short/05-decline-coins.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep3-short/06-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-full/01-huna-return-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/02-purugupta-court.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/03-toramana.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/04-mihirakula.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/05-sondani.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/06-fragmented-empire.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-full/07-outro.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep4-short/01-huna-return.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-short/02-purugupta-court.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-short/03-toramana.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-short/04-sondani-battle.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-short/05-fragmented-map.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep4-short/06-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-full/01-harsha-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/02-young-harsh-throne.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/03-kannauj-court.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/04-narmada-limit.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/05-hsien-tsang.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/06-death-dispersion.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-full/07-outro.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep5-short/01-harsha-map.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-short/02-young-harsh-throne.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-short/03-kannauj-court.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-short/04-narmada-limit.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-short/05-hsien-tsang.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep5-short/06-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-full/01-kannauj-vacuum.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/02-tripartite-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/03-arab-frontier.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/04-tripartite-battle.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/05-govinda.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/06-bhoja-court.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-full/07-vikramashila.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/ep6-short/01-three-crowns.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-short/02-vacuum.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-short/03-arab-frontier.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-short/04-tripartite.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-short/05-bhoja.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/ep6-short/06-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/01-taj-sunrise.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/02-makrana.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/03-construction.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/04-black-taj.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/05-artisans.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/06-burhanpur.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/07-unesco.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/facts-001/08-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/full/01-hook-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/full/02-chosen-prince.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/full/03-digvijaya-army.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/full/04-poet-king-veena.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/full/05-restored-thrones.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/full/06-vikramaditya-sun.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/full/07-allahabad-pillar.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/short/01-hook-map.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/short/02-samudragupta-coin.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/short/03-allahabad-pillar.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/short/04-restored-thrones.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/short/05-gold-coins.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/short/06-outro.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-full/01-hook-river.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/unsolved-ep1-full/02-rigveda.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/unsolved-ep1-full/03-scripture-shift.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/unsolved-ep1-full/04-ghaggar-map.jpg` — 1376x768, ratio 1.79
+- ok [IMAGE] `assets/unsolved-ep1-full/05-satellite-paleo.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/unsolved-ep1-full/06-harappan-cities.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/unsolved-ep1-full/07-theories.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/unsolved-ep1-full/08-reflection.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/unsolved-ep1-full/09-outro-kailasa.jpg` — 1920x1080, ratio 1.78
+- ok [IMAGE] `assets/unsolved-ep1-short/01-rigveda-river.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-short/02-mighty-river.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-short/03-dry-riverbed.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-short/04-satellite-paleo.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-short/05-harappan-sites.jpg` — 768x1376, ratio 0.56
+- ok [IMAGE] `assets/unsolved-ep1-short/06-outro-triveni.jpg` — 768x1376, ratio 0.56
