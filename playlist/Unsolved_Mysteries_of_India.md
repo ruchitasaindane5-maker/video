@@ -130,12 +130,15 @@ FACTS_BRAND="UNSOLVED MYSTERIES OF INDIA" python tools/make_cinematic.py \
 ```
 playlist/unsolved-ep3/
   short/script.md, voice-script.txt      ← 6 scenes, ~67s
-  full/script.md (TBD), voice-script.txt ← 10 narration blocks, ~5:30 target
+  full/script.md, voice-script.txt       ← 10 narration blocks, 3:30
   short-cinematic/scenes.json            ← ash/brick/ember mystery map
 assets/unsolved-ep3-short/  ← 6 vertical images
-assets/unsolved-ep3-full/   ← 4 of 10 landscape images (rest next batch)
+assets/unsolved-ep3-full/   ← 10 landscape images
 audio/unsolved-ep3-short/   ← 6 clips + master, SAME narrator voice as Ep 1–2
 video/unsolved-ep3/nalanda-short.mp4  ← 1080×1920, 67.4s, 28 MB, −16.7 LUFS ✅
+video/unsolved-ep3/nalanda-full.mp4   ← 1920×1080, 210.1s, 53 MB, −16.7 LUFS ✅
+docs/unsolved-ep3-preview.html        ← Ep 3 watch page
+docs/unsolved-ep3-upload-pack.md      ← Ep 3 titles / description / chapters
 ```
 
 **Mood:** ash, red brick, dusk and firelight. Ember drift, god-rays through broken walls,
