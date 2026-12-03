@@ -1,0 +1,53 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.13,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep4-short/01-lake-high-altitude.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-01.wav"],
+      "text": "16,000 फीट ऊपर… एक झील",
+      "hold": 1.2,
+      "fx": {"zoom": 0.2, "drift": 0.026, "fog": 0.9, "sweep": 0.3, "shafts": 0.6, "shaft_count": 2, "flicker": 0.6, "darkness": 0.9, "particles": "dust", "particle_count": 65, "grain": 3.0}
+    },
+    {
+      "image": "assets/unsolved-ep4-short/02-skulls-in-ice.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-02.wav"],
+      "text": "साल में कुछ दिन… कंकाल दिखते हैं",
+      "hold": 0.8,
+      "fx": {"zoom": 0.22, "push": 1.0, "drift": 0.014, "fog": 0.6, "sweep": 0.35, "shafts": 0.5, "flicker": 1.2, "darkness": 1.1, "particles": "dust", "particle_count": 42, "grain": 3.4}
+    },
+    {
+      "image": "assets/unsolved-ep4-short/03-laboratory-analysis.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-03.wav"],
+      "text": "हड्डियों की उम्र… जवाब चौंकाने वाला",
+      "hold": 0.8,
+      "fx": {"zoom": 0.15, "drift": 0.02, "fog": 0.3, "sweep": 0.5, "shafts": 0.4, "flicker": 1.6, "darkness": 1.2, "letters": 0.8, "letter_count": 7, "particles": "dust", "particle_count": 36, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep4-short/05-hailstorm-mountain.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-04.wav"],
+      "text": "एक घटना नहीं… कई सदियाँ",
+      "hold": 0.8,
+      "fx": {"zoom": 0.18, "drift": 0.03, "fog": 0.7, "sweep": 0.25, "shafts": 0.35, "flicker": 2.2, "darkness": 1.0, "particles": "dust", "particle_count": 80, "grain": 3.6}
+    },
+    {
+      "image": "assets/unsolved-ep4-short/04-royal-procession.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-05.wav"],
+      "text": "कथा: रानी अन्योधा का काफिला",
+      "hold": 0.8,
+      "fx": {"zoom": 0.16, "drift": 0.022, "fog": 0.85, "sweep": 0.3, "shafts": 0.5, "shaft_count": 2, "flicker": 1.8, "darkness": 0.95, "letters": 1.1, "letter_count": 8, "particles": "embers", "particle_count": 40, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep4-short/02-skulls-in-ice.jpg",
+      "audio": ["audio/unsolved-ep4-short/scene-06.wav"],
+      "text": "सिर पर ओलों के गड्ढे",
+      "hold": 1.6,
+      "fx": {"zoom": 0.24, "push": 1.0, "drift": 0.012, "fog": 0.4, "sweep": 0.4, "shafts": 0.5, "flicker": 1.4, "darkness": 1.2, "particles": "dust", "particle_count": 34, "grain": 3.5}
+    }
+  ]
+}
