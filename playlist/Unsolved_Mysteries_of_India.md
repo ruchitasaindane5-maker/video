@@ -89,7 +89,7 @@ concatenated into `master.wav` by the renderer.
 | # | Topic | Full title | Short title |
 |---|---|---|---|
 | 2 ✅ | Kailasa Temple | कैलाश मंदिर — जो बना नहीं, पहाड़ में से खोदा गया | ये मंदिर बना नहीं… खोदा गया है #shorts |
-| 3 | Nalanda | नालंदा विश्वविद्यालय — जलाया किसने, और क्यों? | नालंदा के 90 लाख ग्रंथ कहाँ गए? #shorts |
+| 3 ✅ | Nalanda | नालंदा — जलाया किसने, और क्या बचा? | दुनिया का सबसे पुराना विश्वविद्यालय… जो जल गया #shorts |
 | 4 | Roopkund | रूपकुंड Skeleton Lake — 800 कंकालों का राज़ | बर्फ़ीली झील में सैकड़ों कंकाल कैसे? #shorts |
 | 5 | Underground Temples | भारत के भूमिगत मंदिर — चट्टान के नीचे छिपा इतिहास | ज़मीन के नीचे छिपा है पूरा मंदिर शहर? #shorts |
 
@@ -124,3 +124,25 @@ FACTS_BRAND="UNSOLVED MYSTERIES OF INDIA" python tools/make_cinematic.py \
 ```
 
 **Status:** Episode 1 COMPLETE — one narrator voice (user-selected), single video per format: Short 63.7s (1080×1920) + Full 5:01 (1920×1080), both loudness-normalized to −15.7 LUFS. Episodes 2–5 planned.
+
+## Episode 3 — Nalanda (महाविहार)
+
+```
+playlist/unsolved-ep3/
+  short/script.md, voice-script.txt      ← 6 scenes, ~67s
+  full/script.md (TBD), voice-script.txt ← 10 narration blocks, ~5:30 target
+  short-cinematic/scenes.json            ← ash/brick/ember mystery map
+assets/unsolved-ep3-short/  ← 6 vertical images
+assets/unsolved-ep3-full/   ← 4 of 10 landscape images (rest next batch)
+audio/unsolved-ep3-short/   ← 6 clips + master, SAME narrator voice as Ep 1–2
+video/unsolved-ep3/nalanda-short.mp4  ← 1080×1920, 67.4s, 28 MB, −16.7 LUFS ✅
+```
+
+**Mood:** ash, red brick, dusk and firelight. Ember drift, god-rays through broken walls,
+drifting Devanagari glyphs on the library/library-loss beats, torch flicker on the fire scene.
+
+**Accuracy framing:** student/teacher counts from Xuanzang & Yijing; Dharmaganja's three
+buildings and the nine-storey Ratnodadhi are tradition; the 90-lakh manuscript figure is
+tradition, explicitly flagged in the narration; the c.1190s attack is recorded by Minhaj-i-Siraj,
+while "burned for months" is later legend; decline is presented as gradual (patronage, trade
+routes, political shifts), with the fire as the ending and not the cause.
