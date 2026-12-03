@@ -1,0 +1,81 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep4-full/01-roopkund-terrain.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-01.wav"],
+      "text": "16,000 फीट पर एक झील… जो कुछ नहीं बताती",
+      "hold": 1.2,
+      "fx": {"zoom": 0.14, "drift": 0.024, "fog": 0.85, "sweep": 0.3, "shafts": 0.6, "shaft_count": 2, "flicker": 0.5, "darkness": 0.9, "particles": "dust", "particle_count": 72, "grain": 3.0}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/02-bones-shoreline.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-02.wav"],
+      "text": "पिघलती बर्फ़… और सदियों पुराने अवशेष",
+      "hold": 0.9,
+      "fx": {"zoom": 0.2, "push": 1.0, "drift": 0.014, "fog": 0.55, "sweep": 0.35, "shafts": 0.5, "flicker": 0.9, "darkness": 1.0, "particles": "dust", "particle_count": 48, "grain": 3.3}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/03-anayoda-legend.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-03.wav"],
+      "text": "कथा: रानी अन्योधा का काफिला",
+      "hold": 0.9,
+      "fx": {"zoom": 0.16, "drift": 0.024, "fog": 0.9, "sweep": 0.28, "shafts": 0.45, "shaft_count": 2, "flicker": 1.9, "darkness": 0.95, "letters": 0.9, "letter_count": 7, "particles": "embers", "particle_count": 44, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/04-dna-laboratory.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-04.wav"],
+      "text": "डीएनए और उम्र… कहानी बदलने लगी",
+      "hold": 0.9,
+      "fx": {"zoom": 0.15, "drift": 0.018, "fog": 0.3, "sweep": 0.5, "shafts": 0.35, "flicker": 1.4, "darkness": 1.15, "particles": "dust", "particle_count": 38, "grain": 3.1}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/07-meltwater-reveal.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-05.wav"],
+      "text": "एक घटना नहीं… कई सदियाँ",
+      "hold": 0.9,
+      "fx": {"zoom": 0.18, "drift": 0.022, "fog": 0.65, "sweep": 0.35, "shafts": 0.55, "flicker": 0.8, "darkness": 0.9, "letters": 0.7, "letter_count": 6, "particles": "dust", "particle_count": 58, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/05-pilgrim-route.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-06.wav"],
+      "text": "वे वहाँ क्यों आ रहे थे?",
+      "hold": 0.9,
+      "fx": {"zoom": 0.2, "drift": 0.02, "fog": 0.7, "sweep": 0.4, "shafts": 0.9, "shaft_count": 2, "flicker": 0.7, "darkness": 0.85, "particles": "dust", "particle_count": 64, "grain": 3.0}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/08-shrine-nanda-devi.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-07.wav"],
+      "text": "तीर्थ-यात्री? सैनिक? या अलग-अलग समूह?",
+      "hold": 0.9,
+      "fx": {"zoom": 0.16, "drift": 0.02, "fog": 0.75, "sweep": 0.3, "shafts": 0.7, "shaft_count": 2, "flicker": 1.5, "darkness": 0.95, "letters": 0.8, "letter_count": 7, "particles": "embers", "particle_count": 40, "grain": 3.1}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/06-hail-trauma-detail.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-08.wav"],
+      "text": "गोल गड्ढे… ओलों के आकार के",
+      "hold": 0.9,
+      "fx": {"zoom": 0.24, "push": 1.0, "drift": 0.012, "fog": 0.25, "sweep": 0.45, "shafts": 0.3, "flicker": 1.2, "darkness": 1.2, "particles": "dust", "particle_count": 34, "grain": 3.4}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/09-warning-storm.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-09.wav"],
+      "text": "ओले, या हथियार? बहस जारी है",
+      "hold": 0.9,
+      "fx": {"zoom": 0.18, "drift": 0.028, "fog": 0.8, "sweep": 0.25, "shafts": 0.4, "flicker": 2.1, "darkness": 1.0, "particles": "dust", "particle_count": 78, "grain": 3.5}
+    },
+    {
+      "image": "assets/unsolved-ep4-full/10-outro-underground.jpg",
+      "audio": ["audio/unsolved-ep4-full/scene-10.wav"],
+      "text": "अगला रहस्य: पहाड़ के नीचे छिपा शहर",
+      "hold": 2.0,
+      "fx": {"zoom": 0.2, "push": 1.0, "drift": 0.016, "fog": 0.6, "sweep": 0.4, "shafts": 0.8, "shaft_count": 2, "flicker": 1.3, "darkness": 1.1, "particles": "embers", "particle_count": 48, "grain": 3.3}
+    }
+  ]
+}
