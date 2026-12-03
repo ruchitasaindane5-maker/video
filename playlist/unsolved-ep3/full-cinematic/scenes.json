@@ -1,0 +1,81 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep3-full/01-nalanda-aerial.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-01.wav"],
+      "text": "दुनिया का सबसे बड़ा ज्ञान-केंद्र… आज खामोश",
+      "hold": 1.2,
+      "fx": {"zoom": 0.14, "drift": 0.024, "fog": 0.8, "sweep": 0.3, "shafts": 0.8, "shaft_count": 2, "flicker": 0.6, "darkness": 0.8, "particles": "dust", "particle_count": 70, "grain": 2.9}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/02-xuanzang-arrival.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-02.wav"],
+      "text": "ह्वेनसांग: सौ में से सात-आठ को दाखिला",
+      "hold": 0.9,
+      "fx": {"zoom": 0.17, "drift": 0.02, "fog": 0.5, "sweep": 0.6, "shafts": 1.5, "shaft_count": 3, "flicker": 1.3, "darkness": 0.5, "particles": "dust", "particle_count": 52, "grain": 2.8}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/03-lecture-hall-wide.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-03.wav"],
+      "text": "सैकड़ों साल, पीढ़ियों का संरक्षण",
+      "hold": 0.9,
+      "fx": {"zoom": 0.16, "drift": 0.022, "fog": 0.45, "sweep": 0.55, "shafts": 1.7, "shaft_count": 3, "flicker": 1.0, "darkness": 0.55, "particles": "dust", "particle_count": 60, "grain": 2.8}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/04-debate-court.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-04.wav"],
+      "text": "ज्ञान मानने की नहीं… जाँचने की चीज़",
+      "hold": 0.9,
+      "fx": {"zoom": 0.15, "drift": 0.02, "fog": 0.6, "sweep": 0.35, "shafts": 0.7, "flicker": 2.0, "darkness": 1.0, "letters": 0.8, "letter_count": 7, "particles": "embers", "particle_count": 42, "grain": 3.1}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/05-dharmaganja-library.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-05.wav"],
+      "text": "धर्मगंज: रत्नसागर, रत्नोदधि, रत्नरंजक",
+      "hold": 0.9,
+      "fx": {"zoom": 0.24, "push": 1.0, "drift": 0.014, "fog": 0.55, "sweep": 0.5, "shafts": 1.4, "shaft_count": 3, "flicker": 0.8, "darkness": 0.7, "letters": 1.5, "letter_count": 10, "particles": "dust", "particle_count": 54, "grain": 3.0}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/06-manuscripts-rows.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-06.wav"],
+      "text": "हाथ से लिखी पांडुलिपियाँ… सदियों की मेहनत",
+      "hold": 0.9,
+      "fx": {"zoom": 0.2, "push": 1.0, "drift": 0.013, "fog": 0.35, "sweep": 0.45, "shafts": 0.8, "flicker": 1.5, "darkness": 1.1, "letters": 1.0, "letter_count": 9, "particles": "dust", "particle_count": 46, "grain": 3.3}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/07-attack-night.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-07.wav"],
+      "text": "आग अंत थी… कारण नहीं",
+      "hold": 0.9,
+      "fx": {"zoom": 0.18, "drift": 0.024, "fog": 0.5, "sweep": 0.3, "shafts": 0.5, "flicker": 2.6, "darkness": 1.15, "particles": "sparks", "particle_count": 66, "grain": 3.5}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/08-ash-and-bricks.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-08.wav"],
+      "text": "राख के बाद… पूरा सच नहीं मिला",
+      "hold": 0.9,
+      "fx": {"zoom": 0.16, "drift": 0.02, "fog": 0.7, "sweep": 0.25, "shafts": 0.6, "flicker": 1.0, "darkness": 0.95, "particles": "dust", "particle_count": 60, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/09-tibet-manuscript.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-09.wav"],
+      "text": "कुछ पांडुलिपियाँ… दूर के मठों में बचीं",
+      "hold": 0.9,
+      "fx": {"zoom": 0.22, "push": 1.0, "drift": 0.015, "fog": 0.45, "sweep": 0.5, "shafts": 1.1, "shaft_count": 2, "flicker": 1.6, "darkness": 0.85, "letters": 1.3, "letter_count": 8, "particles": "embers", "particle_count": 38, "grain": 3.1}
+    },
+    {
+      "image": "assets/unsolved-ep3-full/10-outro-roopkund.jpg",
+      "audio": ["audio/unsolved-ep3-full/scene-10.wav"],
+      "text": "अगला रहस्य: रूपकुंड",
+      "hold": 2.0,
+      "fx": {"zoom": 0.18, "drift": 0.02, "fog": 0.9, "sweep": 0.3, "shafts": 0.7, "shaft_count": 2, "flicker": 0.8, "darkness": 1.0, "letters": 0.5, "letter_count": 5, "particles": "dust", "particle_count": 55, "grain": 3.2}
+    }
+  ]
+}

@@ -22,6 +22,7 @@ Speaker -> OmniVoice instruct (voice design):
     NARRATOR  : male, middle-aged, low pitch, warm, Indian accent
     HARISENA  : male, elderly, low pitch, deep, regal, Indian accent
     HISTORIAN : female, middle-aged, clear, articulate, Indian accent
+    SAGE      : male, elderly, low pitch, deep, slow, contemplative, Indian accent
 
 NOTE: First run downloads the k2-fsa/OmniVoice weights from the
 Hugging Face Hub (~several GB). If your network blocks huggingface.co,
@@ -38,6 +39,7 @@ SPEAKER_INSTRUCTS = {
     "NARRATOR":  "male, middle-aged, low pitch, warm, gentle, Indian accent, storytelling",
     "HARISENA":  "male, elderly, low pitch, deep, regal, slow, Indian accent, ancient orator",
     "HISTORIAN": "female, middle-aged, clear, articulate, measured, Indian accent, historian",
+    "SAGE":      "male, elderly, low pitch, deep, slow, contemplative, Indian accent, ancient sage",
 }
 DEFAULT_INSTRUCT = "male, middle-aged, warm, Indian accent"
 SR_FALLBACK = 24000

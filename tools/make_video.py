@@ -83,8 +83,10 @@ def make_caption_overlay(W: int, H: int) -> Image.Image:
     d.rectangle([0, y0, W, y0 + accent], fill=(212, 175, 55, 255))
     tag_font = get_font(int(H * 0.020))
     brand = os.environ.get("FACTS_BRAND", "BHARAT KE ANKAHE FACTS")
-    d.text((int(W * 0.045), int(H * 0.028)), brand,
-            font=tag_font, fill=(212, 175, 55, 220))
+    # soft shadow behind the brand tag so it stays legible over bright skies
+    bx, by = int(W * 0.045), int(H * 0.028)
+    d.text((bx + 2, by + 2), brand, font=tag_font, fill=(0, 0, 0, 130))
+    d.text((bx, by), brand, font=tag_font, fill=(212, 175, 55, 235))
     return img
 
 
@@ -93,6 +95,38 @@ def run(cmd):
     if res.returncode != 0:
         sys.exit(f"ffmpeg failed:\n{res.stderr[-3000:]}")
     return res
+
+
+def probe_duration(path: Path) -> float:
+    """Seconds, parsed from ffmpeg's banner (no ffprobe needed)."""
+    res = subprocess.run([FFMPEG, "-i", str(path)], capture_output=True, text=True)
+    import re
+    m = re.search(r"Duration: (\d+):(\d+):(\d+\.\d+)", res.stderr)
+    if not m:
+        return 0.0
+    h, mnt, s = int(m.group(1)), int(m.group(2)), float(m.group(3))
+    return h * 3600 + mnt * 60 + s
+
+
+def mix_music_bed(video: Path, music: Path, volume: float = 0.16) -> Path:
+    """Loop `music` under the finished video, ducked, faded, same duration."""
+    dur = probe_duration(video)
+    fade_out = max(0.0, dur - 2.0)
+    out = video.with_suffix(".mixed.mp4")
+    run([
+        FFMPEG, "-y",
+        "-i", str(video),
+        "-stream_loop", "-1", "-i", str(music),
+        "-filter_complex",
+        f"[1:a]volume={volume},afade=t=in:st=0:d=1.5,"
+        f"afade=t=out:st={fade_out:.2f}:d=2.0[m];"
+        f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=2[a]",
+        "-map", "0:v", "-map", "[a]",
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+        "-shortest", str(out),
+    ])
+    out.replace(video)
+    return video
 
 
 def render_scene(idx, scene, W, H, fps, workdir: Path):
@@ -120,7 +154,8 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
 
     # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
     caption_path = workdir / f"caption-{idx:02d}.txt"
-    caption_path.write_text(scene.get("text", "").replace("·", "—"), encoding="utf-8")
+    caption_text = scene.get("text", "")
+    caption_path.write_text(caption_text.replace("·", "—"), encoding="utf-8")
     vertical = H > W
     bar_h = int(H * (0.14 if vertical else 0.17))
     bar_top = H - bar_h
@@ -129,7 +164,6 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     _max_fs = int((W * 0.88) / (_est * 0.60))
     fontsize = min(fontsize, max(28, _max_fs))
     cap_y = bar_top + (bar_h - fontsize) // 2
-    caption_text = scene.get("text", "")
     has_deva = any("\u0900" <= ch <= "\u097f" for ch in caption_text)
     noto_bold = Path(__file__).parent / "fonts" / "NotoSansDevanagari-Bold.ttf"
     if has_deva and noto_bold.exists():
@@ -189,6 +223,12 @@ def main():
         concat.write_text("".join(f"file '{p}'\n" for p in scene_files))
         run([FFMPEG, "-y", "-f", "concat", "-safe", "0", "-i", str(concat),
              "-c", "copy", str(args.out)])
+    music = cfg.get("music")
+    if music:
+        if not Path(music).exists():
+            sys.exit(f"Missing music bed: {music}")
+        print(f"Mixing music bed: {music} (volume {cfg.get('music_volume', 0.16)})")
+        mix_music_bed(args.out, Path(music), float(cfg.get("music_volume", 0.16)))
     print(f"\nWrote {args.out}  ({total:.1f}s, {W}x{H}@{fps})")
 
 

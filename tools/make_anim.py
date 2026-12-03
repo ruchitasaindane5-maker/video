@@ -49,14 +49,21 @@ def base_frame() -> Image.Image:
 
 
 def glow_disc(img: Image.Image, cx: int, cy: int, r: int, color: tuple, peak_alpha: int = 170):
-    g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(g)
-    steps = 22
-    for i in range(steps, 0, -1):
-        rr = int(r * i / steps)
-        a = int(peak_alpha * (1 - i / steps) ** 2.2)
-        d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=color + (a,))
-    img.paste(g, (0, 0), g)
+    """Radial glow via numpy falloff, alpha-composited over a cropped patch."""
+    r = max(2, int(r))
+    x0, y0 = max(0, cx - r), max(0, cy - r)
+    x1, y1 = min(img.width, cx + r + 1), min(img.height, cy + r + 1)
+    if x1 <= x0 or y1 <= y0:
+        return
+    yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+    dist = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / r
+    fall = np.clip(1.0 - dist, 0.0, 1.0) ** 2.2
+    alpha = (fall * peak_alpha).astype(np.uint8)
+    patch = np.zeros((y1 - y0, x1 - x0, 4), dtype=np.uint8)
+    patch[..., 0], patch[..., 1], patch[..., 2] = color
+    patch[..., 3] = alpha
+    g = Image.fromarray(patch, "RGBA")
+    img.paste(g, (x0, y0), g)
 
 
 def stars(d: ImageDraw.Draw, p: float, y_max: int, n: int = 90, salt: float = 1.0):

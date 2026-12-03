@@ -53,3 +53,38 @@ python tools/make_video.py --scenes playlist/full/scenes.json \
 `audio/preview/` holds the Arena TTS Hinglish previews played for review
 (short: 6 scenes + combined preview MP3; full: hook + HARISENA + HISTORIAN sample).
 Replace with OmniVoice output for the production master.
+
+---
+
+## Unsolved Mysteries of India — Episode 1 (Saraswati) pipeline
+
+**Single narrator voice** for the whole episode — chosen by the user from an
+A/B audition (no cast of speakers, no tone variants). Clips live at
+`audio/unsolved-ep1-*/scene-NN.wav` and are generated 10 per turn (Arena TTS
+cap), then concatenated to `master.wav`.
+
+```bash
+# Music beds (procedural, royalty-free)
+python tools/make_music.py --out audio/music/tanpura-drone.wav --seconds 48
+python tools/make_music.py --out audio/music/mystery-bed.wav --seconds 48 --root 98
+
+# ONE video per format — AI images with CONTINUOUS animation
+# (Ken Burns drift + particles + fog + light sweep + water shimmer + grain)
+python tools/make_cinematic.py \
+  --scenes playlist/unsolved-ep1/short-cinematic/scenes.json \
+  --out video/unsolved-ep1/saraswati-short.mp4
+python tools/make_cinematic.py \
+  --scenes playlist/unsolved-ep1/full-cinematic/scenes.json \
+  --out video/unsolved-ep1/saraswati-full.mp4
+```
+
+`make_cinematic.py` replaces both the old static slideshow and the separate
+procedural animation: your AI artwork stays on screen the whole time while
+never-static effects (slow zoom/pan, floating dust/embers, drifting fog,
+light sweeps, water shimmer, film grain) run continuously. One Short, one
+Full video — no duplicate "animated vs images" outputs.
+
+Legacy tools (still used by earlier playlists): `make_video.py` (Ken Burns +
+music, with a fixed caption-text ordering bug and `music` key support),
+`make_mystery_anim.py` (procedural scenes + `--still` renderer used for the
+full-video chapter images), `generate_voice_local.py` (espeak fallback).

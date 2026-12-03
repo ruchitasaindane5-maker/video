@@ -1,0 +1,146 @@
+{
+  "vertical": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.20,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep2-short/01-hill-aerial-mystery.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-01.wav"
+      ],
+      "text": "ये मंदिर बना नहीं… खोदा गया है",
+      "hold": 1.2,
+      "fx": {
+        "zoom": 0.20,
+        "drift": 0.03,
+        "shimmer": 0.0,
+        "fog": 0.75,
+        "sweep": 0.35,
+        "shafts": 0.9,
+        "shaft_count": 2,
+        "flicker": 0.8,
+        "darkness": 0.6,
+        "particles": "dust",
+        "particle_count": 60,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/unsolved-ep2-short/02-monolith-facade.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-02.wav"
+      ],
+      "text": "एक ही चट्टान… सब कुछ निकाला गया",
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.24,
+        "push": 1.0,
+        "drift": 0.014,
+        "fog": 0.4,
+        "sweep": 0.45,
+        "shafts": 0.7,
+        "flicker": 1.6,
+        "darkness": 0.8,
+        "particles": "embers",
+        "particle_count": 34,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/unsolved-ep2-short/03-stone-sculptor-dark.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-03.wav"
+      ],
+      "text": "दो लाख टन पत्थर… ऊपर से नीचे",
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.16,
+        "drift": 0.026,
+        "fog": 0.55,
+        "sweep": 0.30,
+        "shafts": 0.55,
+        "flicker": 2.2,
+        "darkness": 1.0,
+        "particles": "sparks",
+        "particle_count": 52,
+        "grain": 3.4
+      }
+    },
+    {
+      "image": "assets/unsolved-ep2-short/04-remove-stone.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-04.wav"
+      ],
+      "text": "पहली छेनी से पहले… पूरा मंदिर दिखना था",
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.22,
+        "drift": 0.018,
+        "fog": 0.35,
+        "sweep": 0.8,
+        "shafts": 1.5,
+        "shaft_count": 3,
+        "flicker": 0.9,
+        "darkness": 0.5,
+        "letters": 1.6,
+        "letter_count": 10,
+        "particles": "dust",
+        "particle_count": 44,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/unsolved-ep2-short/05-night-legend.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-05.wav"
+      ],
+      "text": "एक रात में? या कई पीढ़ियों में?",
+      "hold": 1.0,
+      "fx": {
+        "zoom": 0.15,
+        "drift": 0.022,
+        "fog": 0.85,
+        "sweep": 0.25,
+        "shafts": 1.2,
+        "shaft_count": 2,
+        "flicker": 0.7,
+        "darkness": 0.9,
+        "letters": 0.9,
+        "letter_count": 7,
+        "particles": "dust",
+        "particle_count": 56,
+        "grain": 3.2
+      }
+    },
+    {
+      "image": "assets/unsolved-ep2-short/06-scarred-idol.jpg",
+      "audio": [
+        "audio/unsolved-ep2-short/scene-06.wav"
+      ],
+      "text": "मंदिर नहीं गिरा… सिर्फ़ निशान बचे",
+      "hold": 1.8,
+      "fx": {
+        "zoom": 0.26,
+        "push": 1.0,
+        "drift": 0.012,
+        "fog": 0.30,
+        "sweep": 0.55,
+        "shafts": 0.4,
+        "flicker": 1.4,
+        "darkness": 1.1,
+        "letters": 0.5,
+        "letter_count": 5,
+        "particles": "dust",
+        "particle_count": 32,
+        "grain": 3.6
+      }
+    }
+  ]
+}
