@@ -22,22 +22,41 @@ import soundfile as sf
 SR = 44100
 
 
+def _smooth_lowpass(x, cutoff, sr=SR, roll=0.6):
+    """Zero-phase FFT lowpass with a raised-cosine rolloff (offline bed only)."""
+    n = len(x)
+    spec = np.fft.rfft(x)
+    f = np.fft.rfftfreq(n, 1 / sr)
+    lo, hi = cutoff * (1 - roll), cutoff
+    g = np.ones_like(f)
+    g[f >= hi] = 0.0
+    sel = (f > lo) & (f < hi)
+    g[sel] = 0.5 * (1 + np.cos(np.pi * (f[sel] - lo) / (hi - lo)))
+    return np.fft.irfft(spec * g, n)
+
+
 def karplus_string(freq, dur, sr=SR, decay=0.996, brightness=0.5, seed=0):
-    """Cheap plucked-string (Karplus-Strong) for tanpura jivari shimmer."""
-    rng = np.random.default_rng(seed)
+    """Plucked-string (Karplus-Strong) for tanpura jivari shimmer.
+
+    Vectorised PER PERIOD: the old per-sample Python loop re-filtered the delay
+    line every sample and produced a broadband click storm (~800 jumps/sec),
+    which is the harsh "kirrrrr" heard under the narration.
+    """
     n = int(dur * sr)
     period = max(2, int(round(sr / freq)))
+    rng = np.random.default_rng(seed)
     buf = rng.uniform(-1, 1, period).astype(np.float64)
-    # lowpass the excitation a touch for warmth
     buf = np.convolve(buf, np.ones(3) / 3, mode="same")
-    out = np.zeros(n, dtype=np.float64)
-    idx = 0
-    for i in range(n):
-        out[i] = buf[idx]
-        nxt = (idx + 1) % period
-        buf[idx] = decay * ((1 - brightness) * buf[idx] + brightness * buf[nxt])
-        idx = nxt
-    # normalize
+    cycles = (n + period - 1) // period + 1
+    out = np.empty(cycles * period, dtype=np.float64)
+    b = buf
+    for c in range(cycles):
+        out[c * period:(c + 1) * period] = b
+        # one-pole averaging filter over the delay line, per period
+        nb = decay * ((1 - brightness) * b + brightness * np.roll(b, -1))
+        b = np.clip(nb, -1.5, 1.5)
+    out = out[:n]
+    out = _smooth_lowpass(out, 1200.0, sr)   # no fizzy harmonics
     m = np.max(np.abs(out)) or 1.0
     return (out / m).astype(np.float32)
 
@@ -79,6 +98,7 @@ def cavern(seconds, root=82.0):
     fade = int(2.0 * SR)
     out[:fade] *= np.linspace(0, 1, fade)
     out[-fade:] *= np.linspace(1, 0, fade)
+    out = _smooth_lowpass(out, 1200.0, SR)   # deep cave only — no hiss, no whistle
     out = np.tanh(out * 1.15) * 0.8
     delay = int(0.017 * SR)
     right = np.roll(out, delay); right[:delay] = 0
@@ -155,6 +175,7 @@ def drone(seconds, root=110.0, variant="tanpura"):
     fade = int(1.6 * SR)
     out[:fade] *= np.linspace(0, 1, fade)
     out[-fade:] *= np.linspace(1, 0, fade)
+    out = _smooth_lowpass(out, 1500.0, SR)   # keep the bed under the voice
     out = np.tanh(out * 1.1) * 0.72
     # slight stereo spread from delayed right channel (Haas)
     delay = int(0.013 * SR)

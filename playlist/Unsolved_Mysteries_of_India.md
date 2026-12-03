@@ -41,7 +41,7 @@ assets/unsolved-ep1-short/  ← 6 vertical AI images (9:16)
 assets/unsolved-ep1-full/   ← 9 landscape images (16:9, AI + procedural stills)
 audio/unsolved-ep1-short/   ← 6 scene clips + master, ONE narrator voice
 audio/unsolved-ep1-full/    ← scene clips + master, SAME narrator voice
-audio/music/                ← procedural tanpura / mystery beds (royalty-free)
+audio/music/                ← procedural tanpura / mystery / cavern beds (band-limited; see docs/audio-click-fix.md)
 audio/preview/unsolved-ep1-short-preview.mp3 ← Short voice preview
 video/unsolved-ep1/         ← saraswati-short.mp4 (9:16) + saraswati-full.mp4 (16:9); images + continuous FX
 brag-output-unsolved-*/     ← brag plans + share copy + posters
