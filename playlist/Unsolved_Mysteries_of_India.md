@@ -149,3 +149,24 @@ buildings and the nine-storey Ratnodadhi are tradition; the 90-lakh manuscript f
 tradition, explicitly flagged in the narration; the c.1190s attack is recorded by Minhaj-i-Siraj,
 while "burned for months" is later legend; decline is presented as gradual (patronage, trade
 routes, political shifts), with the fire as the ending and not the cause.
+
+## Episode 4 — Roopkund (स्केलेटन लेक)
+
+```
+playlist/unsolved-ep4/
+  short/script.md, voice-script.txt      ← 6 scenes, 1:10
+  full/voice-script.txt                  ← 10 narration blocks, 3:15
+  short-cinematic/scenes.json            ← ice/bone/lab mystery map
+  full-cinematic/scenes.json             ← 10-scene map
+assets/unsolved-ep4-short/  ← 6 vertical images
+assets/unsolved-ep4-full/   ← 10 landscape images
+audio/unsolved-ep4-short/   ← 6 clips + master, SAME narrator voice as Ep 1–3
+audio/unsolved-ep4-full/    ← 10 clips + master (180.4s)
+video/unsolved-ep4/roopkund-short.mp4  ← 1080×1920, 70.1s, 28 MB, −16.7 LUFS ✅
+video/unsolved-ep4/roopkund-full.mp4   ← 1920×1080, 194.8s, 49 MB, −16.4 LUFS ✅
+docs/unsolved-ep4-upload-pack.md       ← titles / chapters / guardrails
+```
+
+**Accuracy framing:** 2004 radiocarbon + 2019 ancient-DNA work = multiple deposition events
+(9th c. and 16th–17th c.). Anayoda is legend. Hailstone trauma is the leading hypothesis of one
+study, with weapon trauma competing — both are presented as interpretations.
