@@ -170,3 +170,17 @@ docs/unsolved-ep4-upload-pack.md       ← titles / chapters / guardrails
 **Accuracy framing:** 2004 radiocarbon + 2019 ancient-DNA work = multiple deposition events
 (9th c. and 16th–17th c.). Anayoda is legend. Hailstone trauma is the leading hypothesis of one
 study, with weapon trauma competing — both are presented as interpretations.
+
+## Episode 5 — The Temples That Were Dug Downward
+Rock-cut / monolithic architecture: why Indian builders cut *down* into the mountain instead of building up.
+
+| Format | File | Length | Size |
+|---|---|---|---|
+| Short (9:16) | `video/unsolved-ep5/underground-short.mp4` | 1:01.7 | 25 MB |
+| Full (16:9) | `video/unsolved-ep5/underground-full.mp4` | 3:20.2 | 47 MB |
+
+**Sites:** Ellora (Kailasa, Cave 16), Ajanta, Badami, Udayagiri Varaha cave, Mamallapuram Pancha Rathas.
+**Open questions:** how a top-down excavation was planned with no room for correction; why the Pancha
+Rathas were abandoned mid-carving; no surviving plan, drawing or specification for any of it.
+**Audio:** −16.5 LUFS, 0 clipped, clean cavern bed.
+**Pack:** `docs/unsolved-ep5-upload-pack.md`
