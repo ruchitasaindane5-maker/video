@@ -1,0 +1,246 @@
+{
+  "vertical": false,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "render_scale": 0.55,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep5-full/01-ellora-cliff.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-01.wav"
+      ],
+      "text": "हम भारत में मंदिरों को ऊपर उठते देखते हैं",
+      "hold": 0.9,
+      "fx": {
+        "zoom": 0.2,
+        "drift": 0.018,
+        "fog": 0.65,
+        "sweep": 0.3,
+        "shafts": 0.9,
+        "shaft_count": 2,
+        "flicker": 1.4,
+        "darkness": 1.15,
+        "particles": "dust",
+        "particle_count": 52,
+        "grain": 2.6
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/05-kailasa-courtyard.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-02.wav"
+      ],
+      "text": "एक ही चट्टान, ऊपर से नीचे",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.22,
+        "push": 0.6,
+        "drift": 0.016,
+        "fog": 0.5,
+        "sweep": 0.45,
+        "shafts": 1.4,
+        "shaft_count": 3,
+        "flicker": 1.0,
+        "darkness": 1.05,
+        "particles": "dust",
+        "particle_count": 58,
+        "grain": 2.5
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/02-ajanta-caves.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-03.wav"
+      ],
+      "text": "अजंता, बादामी, उदयगिरि",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.18,
+        "drift": 0.024,
+        "fog": 0.55,
+        "sweep": 0.35,
+        "shafts": 1.1,
+        "flicker": 1.8,
+        "darkness": 1.2,
+        "particles": "sparks",
+        "particle_count": 40,
+        "grain": 2.7
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/03-panch-ratha-wide.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-04.wav"
+      ],
+      "text": "महाबलीपुरम के पंच रथ",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.2,
+        "drift": 0.02,
+        "fog": 0.4,
+        "sweep": 0.3,
+        "shafts": 0.7,
+        "flicker": 0.6,
+        "darkness": 0.95,
+        "particles": "dust",
+        "particle_count": 44,
+        "grain": 2.4
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/04-unfinished-cutting.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-05.wav"
+      ],
+      "text": "काम बीच में रुक गया",
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.24,
+        "drift": 0.015,
+        "fog": 0.45,
+        "sweep": 0.25,
+        "shafts": 0.6,
+        "flicker": 1.2,
+        "darkness": 1.15,
+        "letters": 0.9,
+        "letter_count": 7,
+        "particles": "dust",
+        "particle_count": 46,
+        "grain": 2.8
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/08-shaft-looking-up.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-06.wav"
+      ],
+      "text": "सुधारने का मौका नहीं",
+      "hold": 0.8,
+      "fx": {
+        "zoom": 0.26,
+        "push": 1.0,
+        "drift": 0.012,
+        "fog": 0.6,
+        "sweep": 0.2,
+        "shafts": 2.0,
+        "shaft_count": 1,
+        "flicker": 1.0,
+        "darkness": 1.3,
+        "particles": "dust",
+        "particle_count": 64,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/09-abandoned-workshop.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-07.wav"
+      ],
+      "text": "कोई नक्शा नहीं मिला",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.18,
+        "drift": 0.026,
+        "fog": 0.5,
+        "sweep": 0.4,
+        "shafts": 0.8,
+        "flicker": 2.4,
+        "darkness": 1.1,
+        "particles": "sparks",
+        "particle_count": 36,
+        "grain": 2.9
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/06-chisel-marks.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-08.wav"
+      ],
+      "text": "सिर्फ़ छेनी के निशान",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.16,
+        "drift": 0.03,
+        "fog": 0.35,
+        "sweep": 0.55,
+        "shafts": 0.5,
+        "flicker": 1.6,
+        "darkness": 1.0,
+        "particles": "dust",
+        "particle_count": 38,
+        "grain": 3.1
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/07-mamallapuram-shore.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-09.wav"
+      ],
+      "text": "एक गलत कट… और सब बैठ सकता है",
+      "hold": 0.7,
+      "fx": {
+        "zoom": 0.22,
+        "drift": 0.018,
+        "fog": 0.45,
+        "sweep": 0.28,
+        "shafts": 0.6,
+        "flicker": 0.5,
+        "darkness": 1.0,
+        "particles": "dust",
+        "particle_count": 42,
+        "grain": 2.5
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/01-ellora-cliff.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-10.wav"
+      ],
+      "text": "योजना कैसे बनी… पता नहीं",
+      "hold": 0.9,
+      "fx": {
+        "zoom": 0.2,
+        "drift": 0.016,
+        "fog": 0.7,
+        "sweep": 0.25,
+        "shafts": 0.8,
+        "shaft_count": 2,
+        "flicker": 1.2,
+        "darkness": 1.25,
+        "letters": 0.7,
+        "letter_count": 6,
+        "particles": "dust",
+        "particle_count": 50,
+        "grain": 2.7
+      }
+    },
+    {
+      "image": "assets/unsolved-ep5-full/10-sunken-outro.jpg",
+      "audio": [
+        "audio/unsolved-ep5-full/scene-11.wav"
+      ],
+      "text": "अगली बार… डूबा हुआ शहर",
+      "hold": 1.4,
+      "fx": {
+        "zoom": 0.24,
+        "push": 0.8,
+        "drift": 0.014,
+        "fog": 0.6,
+        "sweep": 0.3,
+        "shafts": 1.6,
+        "shaft_count": 2,
+        "flicker": 0.6,
+        "darkness": 1.15,
+        "particles": "dust",
+        "particle_count": 70,
+        "grain": 2.6
+      }
+    }
+  ]
+}
