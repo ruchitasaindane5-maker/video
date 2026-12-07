@@ -1,0 +1,53 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.13,
+  "scenes": [
+    {
+      "image": "assets/unsolved-ep5-short/01-descent-stairs.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-01.wav"],
+      "text": "कुछ मंदिर… ज़मीन के नीचे हैं",
+      "hold": 1.2,
+      "fx": {"zoom": 0.22, "push": 1.0, "drift": 0.016, "fog": 0.75, "sweep": 0.25, "shafts": 0.7, "shaft_count": 2, "flicker": 1.6, "darkness": 1.25, "particles": "dust", "particle_count": 48, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep5-short/02-monolith-interior.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-02.wav"],
+      "text": "बनाए नहीं… खोदे गए",
+      "hold": 0.8,
+      "fx": {"zoom": 0.18, "drift": 0.02, "fog": 0.5, "sweep": 0.5, "shafts": 1.6, "shaft_count": 3, "flicker": 1.2, "darkness": 1.1, "particles": "dust", "particle_count": 56, "grain": 3.0}
+    },
+    {
+      "image": "assets/unsolved-ep5-short/03-carvers-below.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-03.wav"],
+      "text": "एलोरा, अजंता, बादामी, उदयगिरि",
+      "hold": 0.8,
+      "fx": {"zoom": 0.16, "drift": 0.026, "fog": 0.6, "sweep": 0.35, "shafts": 1.1, "flicker": 2.2, "darkness": 1.15, "particles": "sparks", "particle_count": 44, "grain": 3.4}
+    },
+    {
+      "image": "assets/unsolved-ep5-short/01-descent-stairs.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-04.wav"],
+      "text": "काम उल्टा क्यों? ऊपर से नीचे",
+      "hold": 0.8,
+      "fx": {"zoom": 0.2, "drift": 0.022, "fog": 0.7, "sweep": 0.3, "shafts": 0.8, "flicker": 1.4, "darkness": 1.2, "letters": 1.0, "letter_count": 8, "particles": "dust", "particle_count": 50, "grain": 3.2}
+    },
+    {
+      "image": "assets/unsolved-ep5-short/05-no-blueprint.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-05.wav"],
+      "text": "पहली छेनी से पहले… पूरा मंदिर मन में",
+      "hold": 0.8,
+      "fx": {"zoom": 0.24, "push": 1.0, "drift": 0.012, "fog": 0.35, "sweep": 0.45, "shafts": 0.5, "flicker": 2.0, "darkness": 1.2, "letters": 1.7, "letter_count": 11, "particles": "dust", "particle_count": 38, "grain": 3.4}
+    },
+    {
+      "image": "assets/unsolved-ep5-short/04-panch-ratha.jpg",
+      "audio": ["audio/unsolved-ep5-short/scene-06.wav"],
+      "text": "काम अधूरा… क्यों, पता नहीं",
+      "hold": 1.8,
+      "fx": {"zoom": 0.2, "drift": 0.02, "fog": 0.55, "sweep": 0.4, "shafts": 0.9, "shaft_count": 2, "flicker": 1.0, "darkness": 0.9, "particles": "dust", "particle_count": 44, "grain": 3.1}
+    }
+  ]
+}
