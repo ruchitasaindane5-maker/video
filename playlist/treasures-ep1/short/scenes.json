@@ -1,0 +1,13 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep1-short/01-hook-vault.jpg", "audio": ["audio/treasures-ep1-short/01-narrator.wav"], "text": "4 साम्राज्य… 1 हीरा", "hold": 0.5 },
+    { "image": "assets/treasures-ep1-short/02-mine-origin.jpg", "audio": ["audio/treasures-ep1-short/02-narrator.wav", "audio/treasures-ep1-short/03-listener.wav"], "text": "जन्म: गोलकोंडा की खदान", "hold": 0.4 },
+    { "image": "assets/treasures-ep1-short/03-nadir-theft.jpg", "audio": ["audio/treasures-ep1-short/04-narrator.wav"], "text": "1739 — लूट… नाम मिला", "hold": 0.4 },
+    { "image": "assets/treasures-ep1-short/04-boy-king.jpg", "audio": ["audio/treasures-ep1-short/05-narrator.wav"], "text": "10 साल का महाराजा", "hold": 0.4 },
+    { "image": "assets/treasures-ep1-short/05-curse.jpg", "audio": ["audio/treasures-ep1-short/06-historian.wav"], "text": "श्राप… या सिर्फ़ लालच?", "hold": 0.4 },
+    { "image": "assets/treasures-ep1-short/06-cta-next.jpg", "audio": ["audio/treasures-ep1-short/07-narrator.wav"], "text": "अगला: पद्मनाभस्वामी", "hold": 1.0 }
+  ]
+}

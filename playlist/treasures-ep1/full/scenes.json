@@ -1,0 +1,14 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep1-full/01-tower-vault.jpg", "audio": ["audio/treasures-ep1-full/sfx/boom.wav", "audio/treasures-ep1-full/01-narrator.wav"], "text": "कोहिनूर — रोशनी का पहाड़", "hold": 0.8 },
+    { "image": "assets/treasures-ep1-full/02-golconda-mine.jpg", "audio": ["audio/treasures-ep1-full/sfx/whoosh.wav", "audio/treasures-ep1-full/02-narrator.wav", "audio/treasures-ep1-full/03-listener.wav"], "text": "खदान से तख़्त तक", "hold": 0.6 },
+    { "image": "assets/treasures-ep1-full/03-nadir-shah-raid.jpg", "audio": ["audio/treasures-ep1-full/sfx/whoosh.wav", "audio/treasures-ep1-full/04-narrator.wav"], "text": "दिल्ली लूटी… नाम मिला", "hold": 0.6 },
+    { "image": "assets/treasures-ep1-full/04-ranjit-singh-court.jpg", "audio": ["audio/treasures-ep1-full/sfx/whoosh.wav", "audio/treasures-ep1-full/05-narrator.wav"], "text": "जीता नहीं — सँभाला", "hold": 0.6 },
+    { "image": "assets/treasures-ep1-full/05-duleep-handover.jpg", "audio": ["audio/treasures-ep1-full/sfx/whoosh.wav", "audio/treasures-ep1-full/06-narrator.wav", "audio/treasures-ep1-full/07-listener.wav"], "text": "10 साल का राजा, एक हीरा", "hold": 0.6 },
+    { "image": "assets/treasures-ep1-full/06-curse-montage.jpg", "audio": ["audio/treasures-ep1-full/sfx/rumble.wav", "audio/treasures-ep1-full/08-narrator.wav", "audio/treasures-ep1-full/09-historian.wav"], "text": "1851 के बाद — सिर्फ़ रानियाँ", "hold": 0.6 },
+    { "image": "assets/treasures-ep1-full/07-claims-map.jpg", "audio": ["audio/treasures-ep1-full/sfx/shimmer.wav", "audio/treasures-ep1-full/10-narrator.wav"], "text": "लौटाएँ या नहीं?", "hold": 1.5 }
+  ]
+}
