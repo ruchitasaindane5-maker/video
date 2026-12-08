@@ -1,0 +1,23 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep2-full/01-vault-door.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-full/sfx/boom.wav", "audio/treasures-ep2-full/01-narrator.wav"], "text": "6 तहख़ाने… 1 रहस्य", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/02-temple-wide.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/02-narrator.wav"], "text": "अनंतशयन विष्णु", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/03-six-vaults.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/03-narrator.wav"], "text": "A से F तक", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/04-committee-2011.jpg", "camera": "push_in", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/04-narrator.wav"], "text": "2011 — दरवाज़े खुले", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/05-coins-chain.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep2-full/sfx/shimmer.wav", "audio/treasures-ep2-full/05-narrator.wav"], "text": "18 फ़ुट की चेन", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/06-idols-crowns.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep2-full/sfx/shimmer.wav", "audio/treasures-ep2-full/06-narrator.wav"], "text": "नारियल के खोल भी!", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/07-value-22b.jpg", "camera": "push_in", "audio": ["audio/treasures-ep2-full/sfx/boom.wav", "audio/treasures-ep2-full/07-narrator.wav"], "text": "दुनिया का सबसे अमीर मंदिर", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/08-vault-b-sealed.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-full/sfx/rumble.wav", "audio/treasures-ep2-full/08-narrator.wav"], "text": "नागबंधम — सर्प-ताला", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/09-curse-legend.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep2-full/sfx/rumble.wav", "audio/treasures-ep2-full/09-narrator.wav"], "text": "खोला तो…?", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/10-historian-explain.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/10-narrator.wav"], "text": "डर नहीं — क़ानून व सुरक्षा", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/11-ownership-dispute.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/11-narrator.wav"], "text": "किसका ख़ज़ाना?", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/12-pandava-legend.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/12-narrator.wav"], "text": "सदियों का जमा सोना", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/13-security-vault.jpg", "camera": "push_in", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/13-narrator.wav"], "text": "निगरानी में ख़ज़ाना", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/14-question-open.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/14-narrator.wav"], "text": "सवाल वहीं है…", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/15-cta-comment.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep2-full/sfx/whoosh.wav", "audio/treasures-ep2-full/15-narrator.wav"], "text": "खोलें या नहीं?", "hold": 1.8 },
+    { "image": "assets/treasures-ep2-full/16-next-atlantis.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-full/sfx/shimmer.wav", "audio/treasures-ep2-full/16-narrator.wav"], "text": "अगला: अटलांटिस", "hold": 2.2 }
+  ]
+}

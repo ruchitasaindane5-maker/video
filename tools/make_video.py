@@ -138,12 +138,31 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
         font_arg = FONT_CANDIDATES[0]
 
     out = workdir / f"scene-{idx:02d}.mp4"
+    # per-scene camera move (scenes.json "camera"):
+    #   zoom_in | zoom_out | push_in | pan_right | pan_left   (default zoom_in)
+    cam = scene.get("camera", "zoom_in")
+    n = max(frames - 1, 1)
+    center = "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+    if cam == "zoom_out":
+        r = 0.14 / max(frames, 1)
+        zp = f"z='max(1.14-{r:.6f}*on,1.0)':d={frames}:{center}"
+    elif cam == "push_in":
+        r = 0.30 / max(frames, 1)
+        zp = f"z='min(1.0+{r:.6f}*on,1.30)':d={frames}:{center}"
+    elif cam == "pan_right":
+        zp = (f"z='1.12':d={frames}:"
+              f"x='(iw-iw/zoom)*(on/{n})':y='ih/2-(ih/zoom/2)'")
+    elif cam == "pan_left":
+        zp = (f"z='1.12':d={frames}:"
+              f"x='(iw-iw/zoom)*(1-on/{n})':y='ih/2-(ih/zoom/2)'")
+    else:  # zoom_in
+        r = 0.14 / max(frames, 1)
+        zp = f"z='min(1.0+{r:.6f}*on,1.14)':d={frames}:{center}"
     vf = (
         f"scale={W}:{H}:force_original_aspect_ratio=increase,"
         f"crop={W}:{H},"
         f"scale={W*2}:{H*2},"
-        f"zoompan=z='min(zoom+0.0011,1.12)':d={frames}:"
-        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={fps},"
+        f"zoompan={zp}:s={W}x{H}:fps={fps},"
         f"fade=t=in:st=0:d=0.35,fade=t=out:st={max(0.0, dur-0.45):.3f}:d=0.45,"
         f"format=yuv420p"
     )

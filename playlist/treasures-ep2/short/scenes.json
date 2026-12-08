@@ -1,0 +1,14 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep2-short/01-hook-vault.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-short/01-narrator.wav"], "text": "6 तहख़ाने… 1 रहस्य", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/02-temple-vaults.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep2-short/02-narrator.wav"], "text": "A से F — B बंद", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/03-found-treasure.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep2-short/03-narrator.wav"], "text": "सोना, चेन, मूर्तियाँ", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/04-value.jpg", "camera": "push_in", "audio": ["audio/treasures-ep2-short/04-narrator.wav"], "text": "$22 अरब!", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/05-vault-b.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-short/05-narrator.wav"], "text": "वॉल्ट B — सर्प-ताला", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/06-curse-storm.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep2-short/06-narrator.wav"], "text": "खोला तो तबाही?", "hold": 0.4 },
+    { "image": "assets/treasures-ep2-short/07-cta-next.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep2-short/07-narrator.wav"], "text": "अगला: अटलांटिस", "hold": 1.0 }
+  ]
+}
