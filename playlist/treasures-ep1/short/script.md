@@ -2,7 +2,7 @@
 
 **Title:** यह हीरा 4 साम्राज्यों को निगल गया 😱 #shorts
 **Playlist:** 💎 खोए हुए ख़ज़ाने दुनिया के (Lost Treasures of the World)
-**Voice:** 3 आवाज़ें — NARRATOR (आरव) · HISTORIAN (डॉ. मीरा) · LISTENER (कबीर), हिन्दी
+**Voice:** SINGLE VOICE — voice-05 (पूरे एपिसोड में एक ही आवाज़), हिन्दी
 **On-screen text language:** हिन्दी (Devanagari) · फ़ॉर्मेट: 1080×1920
 
 ## Scene list

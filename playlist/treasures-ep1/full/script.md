@@ -2,13 +2,14 @@
 
 **Title:** कोहिनूर: रोशनी का पहाड़ — गोलकोंडा से लंदन तक की सच्ची कहानी
 **Playlist:** 💎 खोए हुए ख़ज़ाने दुनिया के (Lost Treasures of the World)
-**Voice:** 3 आवाज़ें — NARRATOR (आरव) · HISTORIAN (डॉ. मीरा) · LISTENER (कबीर), हिन्दी
+**Voice:** SINGLE VOICE — voice-05 (पूरे एपिसोड में एक ही आवाज़), हिन्दी
 **On-screen text language:** हिन्दी (Devanagari)
 
 ## Voice casting
-**Voiceover language: शुद्ध हिन्दी (Devanagari).** तीन आवाज़ें —
-`NARRATOR` = आरव (मुख्य कहानी वाचक), `HISTORIAN` = डॉ. मीरा (विशेषज्ञ),
-`LISTENER` = कबीर (जिज्ञासु श्रोता)। भावनात्मक उतार-चढ़ाव, high-retention pacing।
+**Voiceover language: शुद्ध हिन्दी (Devanagari).** **SINGLE VOICE — voice-05** पूरे
+एपिसोड में (नरेटर, इतिहासकार और श्रोता — सब एक ही आवाज़ में)। भावनात्मक उतार-चढ़ाव,
+high-retention pacing। voice-script.txt के [NARRATOR]/[HISTORIAN]/[LISTENER] टैग
+केवल लाइन-संरचना के लिए हैं — सभी voice-05 से सिंथेसाइज़ होती हैं।
 
 ## Chapters
 
