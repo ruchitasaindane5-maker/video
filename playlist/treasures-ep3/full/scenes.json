@@ -1,0 +1,23 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep3-full/01-sunken-city.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-full/sfx/boom.wav", "audio/treasures-ep3-full/01-hook.wav"], "text": "समंदर के नीचे अटलांटिस", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/02-plato-writing.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/02-plato.wav"], "text": "प्लेटो की किताब", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/03-atlantis-rings.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep3-full/sfx/shimmer.wav", "audio/treasures-ep3-full/03-rings.wav"], "text": "तीन गोलाकार बेल्टें", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/04-myth-or-history.jpg", "camera": "push_in", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/04-history.wav"], "text": "सच या कल्पना?", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/05-thera-eruption.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-full/sfx/boom.wav", "audio/treasures-ep3-full/05-thera.wav"], "text": "थेरा का महाविस्फोट", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/06-minoan-palace.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep3-full/sfx/rumble.wav", "audio/treasures-ep3-full/06-minoan.wav"], "text": "मिनोआन सभ्यता नष्ट", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/07-candidates-map.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/07-candidates.wav"], "text": "कहाँ-कहाँ खोजा?", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/08-donnelly-book.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/08-donnelly.wav"], "text": "डोनेली की किताब — 1882", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/09-bimini-road.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/09-bimini.wav"], "text": "बिमिनी रोड", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/10-satellite-search.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/10-search.wav"], "text": "सैटेलाइट व सोनार खोज", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/11-eye-sahara.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/11-eye-sahara.wav"], "text": "आई ऑफ़ द सहारा", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/12-verdict.jpg", "camera": "push_in", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/12-verdict.wav"], "text": "सबूत नहीं… रहस्य हाँ", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/13-athens-vs-atlantis.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep3-full/sfx/boom.wav", "audio/treasures-ep3-full/13-athens.wav"], "text": "एथेंस बनाम अटलांटिस", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/14-found-cities.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-full/sfx/shimmer.wav", "audio/treasures-ep3-full/14-found.wav"], "text": "समुद्र से मिले शहर", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/15-cta-comment.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep3-full/sfx/whoosh.wav", "audio/treasures-ep3-full/15-cta.wav"], "text": "क्या अटलांटिस सच था? कमेंट करें", "hold": 0.5 },
+    { "image": "assets/treasures-ep3-full/16-teaser-oak-island.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-full/sfx/shimmer.wav", "audio/treasures-ep3-full/16-teaser.wav"], "text": "अगला: ओक आइलैंड", "hold": 1.0 }
+  ]
+}

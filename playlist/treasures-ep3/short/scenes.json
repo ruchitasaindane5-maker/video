@@ -1,0 +1,14 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep3-short/01-sunken-city.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-short/01-hook.wav"], "text": "समंदर में डूबा शहर", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/02-plato.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep3-short/02-plato.wav"], "text": "प्लेटो की बात", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/03-collapse.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-short/03-collapse.wav"], "text": "रातोंरात तबाही", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/04-santorini.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep3-short/04-santorini.wav"], "text": "सैंटोरिनी के नीचे", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/05-candidates.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep3-short/05-candidates.wav"], "text": "हर जगह खोजा… सबूत नहीं", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/06-search-on.jpg", "camera": "push_in", "audio": ["audio/treasures-ep3-short/06-search.wav"], "text": "खोज जारी है", "hold": 0.4 },
+    { "image": "assets/treasures-ep3-short/07-cta-oak.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep3-short/07-cta.wav"], "text": "कमेंट करें · अगला: ओक आइलैंड", "hold": 1.0 }
+  ]
+}
