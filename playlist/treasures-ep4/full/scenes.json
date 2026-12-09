@@ -1,0 +1,23 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep4-full/01-money-pit-hook.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-full/sfx/boom.wav", "audio/treasures-ep4-full/01-hook.wav"], "text": "200 साल… खज़ाना नहीं मिला", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/02-oak-island-map.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/02-island.wav"], "text": "ओक आइलैंड, कनाडा", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/03-boys-1795.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/03-boys.wav"], "text": "1795 — तीन लड़कों ने शुरू की खुदाई", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/04-wood-layers.jpg", "camera": "push_in", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/04-wood.wav"], "text": "3 फ़ुट पर — लकड़ी की परत", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/05-money-pit-deep.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-full/sfx/rumble.wav", "audio/treasures-ep4-full/05-pit.wav"], "text": "90 फ़ुट पर संकेत-पत्थर", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/06-flood-tunnels.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep4-full/sfx/boom.wav", "audio/treasures-ep4-full/06-flood.wav"], "text": "अचानक — पानी घुसा!", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/07-artifacts.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/07-artifacts.wav"], "text": "कपड़ा, हड्डियाँ, सिक्के", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/08-three-theories.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep4-full/sfx/shimmer.wav", "audio/treasures-ep4-full/08-theories.wav"], "text": "किड का सोना? शेक्सपियर? टेम्प्लर?", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/09-10x-hole.jpg", "camera": "push_in", "audio": ["audio/treasures-ep4-full/sfx/rumble.wav", "audio/treasures-ep4-full/09-10x.wav"], "text": "10X होल — सिर्फ़ पानी", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/10-hundred-million.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep4-full/sfx/boom.wav", "audio/treasures-ep4-full/10-cost.wav"], "text": "$100M+ खर्च… कुछ नहीं!", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/11-brothers-dig.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/11-brothers.wav"], "text": "खोज जारी — रिक व मार्टी", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/12-flood-defense.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep4-full/sfx/rumble.wav", "audio/treasures-ep4-full/12-defense.wav"], "text": "हर बार पानी… क्यों?", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/13-90-percent.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/13-status.wav"], "text": "90% खुदाई — फिर भी खाली", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/14-cta-comment.jpg", "camera": "push_in", "audio": ["audio/treasures-ep4-full/sfx/whoosh.wav", "audio/treasures-ep4-full/14-cta.wav"], "text": "कुछ है या सिर्फ़ कहानी? कमेंट करें", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/15-teaser-mughal.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep4-full/sfx/shimmer.wav", "audio/treasures-ep4-full/15-teaser.wav"], "text": "अगला: मुग़ल खज़ाना", "hold": 0.5 },
+    { "image": "assets/treasures-ep4-full/16-subscribe.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-full/sfx/shimmer.wav", "audio/treasures-ep4-full/16-subscribe.wav"], "text": "लाइक · सब्सक्राइब · बेल", "hold": 1.0 }
+  ]
+}

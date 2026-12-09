@@ -120,7 +120,7 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
 
     # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
     caption_path = workdir / f"caption-{idx:02d}.txt"
-    caption_path.write_text(scene.get("text", "").replace("·", "—"), encoding="utf-8")
+    caption_path.write_text(scene.get("text", "").replace("·", "—").replace("%", "\\%"), encoding="utf-8")
     vertical = H > W
     bar_h = int(H * (0.14 if vertical else 0.17))
     bar_top = H - bar_h

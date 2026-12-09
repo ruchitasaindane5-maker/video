@@ -1,0 +1,14 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep4-short/01-money-pit.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-short/01-hook.wav"], "text": "200 साल… खज़ाना नहीं", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/02-boys-1795.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep4-short/02-boys.wav"], "text": "1795 — शुरुआत", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/03-flood.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-short/03-flood.wav"], "text": "पानी का जाल", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/04-artifacts.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep4-short/04-artifacts.wav"], "text": "सुराग मिले… खज़ाना नहीं", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/05-theories.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep4-short/05-theories.wav"], "text": "किड? शेक्सपियर? टेम्प्लर?", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/06-dig-continues.jpg", "camera": "push_in", "audio": ["audio/treasures-ep4-short/06-cost.wav"], "text": "$100M+ खर्च — खोज जारी", "hold": 0.4 },
+    { "image": "assets/treasures-ep4-short/07-cta-mughal.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep4-short/07-cta.wav"], "text": "कमेंट करें · अगला: मुग़ल खज़ाना", "hold": 1.0 }
+  ]
+}
