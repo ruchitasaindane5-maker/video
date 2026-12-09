@@ -1,0 +1,14 @@
+{
+  "vertical": true,
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep5-short/01-buried-chest.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-short/01-hook.wav"], "text": "ज़मीन के नीचे मुग़ल खज़ाना", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/02-aurangzeb.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep5-short/02-aurangzeb.wav"], "text": "सबसे अमीर शासक… ग़ायब", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/03-1857.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-short/03-1857.wav"], "text": "1857 — दिल्ली लूटी गई", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/04-tunnels.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep5-short/04-tunnels.wav"], "text": "तुगलकाबाद की सुरंगें", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/05-night-legends.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep5-short/05-legends.wav"], "text": "रात की अजीब आवाज़ें", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/06-map-pins.jpg", "camera": "push_in", "audio": ["audio/treasures-ep5-short/06-where.wav"], "text": "कहाँ है खज़ाना?", "hold": 0.4 },
+    { "image": "assets/treasures-ep5-short/07-cta-playlist.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-short/07-cta.wav"], "text": "कमेंट करें · पूरी प्लेलिस्ट देखें", "hold": 1.0 }
+  ]
+}

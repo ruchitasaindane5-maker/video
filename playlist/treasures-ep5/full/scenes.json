@@ -1,0 +1,23 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/treasures-ep5-full/01-buried-treasure-hook.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-full/sfx/boom.wav", "audio/treasures-ep5-full/01-hook.wav"], "text": "ज़मीन के नीचे दबी मुग़ल दौलत", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/02-mughal-wealth.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep5-full/sfx/shimmer.wav", "audio/treasures-ep5-full/02-empire.wav"], "text": "दुनिया का एक चौथाई सोना", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/03-aurangzeb.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep5-full/sfx/shimmer.wav", "audio/treasures-ep5-full/03-aurangzeb.wav"], "text": "औरंगज़ेब — सबसे अमीर शासक", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/04-shahjahanabad.jpg", "camera": "push_in", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/04-delhi.wav"], "text": "पुरानी दिल्ली के तहख़ाने", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/05-1857-loot.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep5-full/sfx/boom.wav", "audio/treasures-ep5-full/05-1857.wav"], "text": "1857 — अंग्रेज़ों ने लूटी दिल्ली", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/06-tughlaqabad-tunnels.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-full/sfx/rumble.wav", "audio/treasures-ep5-full/06-tughlaqabad.wav"], "text": "तुगलकाबाद की सुरंगें", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/07-tunnel-legends.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep5-full/sfx/rumble.wav", "audio/treasures-ep5-full/07-legends.wav"], "text": "रात की अजीब आवाज़ें…", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/08-three-places.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/08-places.wav"], "text": "लाल किला? औरंगाबाद? राजस्थान?", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/09-taj-secret.jpg", "camera": "push_in", "audio": ["audio/treasures-ep5-full/sfx/shimmer.wav", "audio/treasures-ep5-full/09-taj.wav"], "text": "ताजमहल के बंद कमरे?", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/10-missing-records.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/10-records.wav"], "text": "ग़ायब हो गए रिकॉर्ड", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/11-modern-search.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/11-search.wav"], "text": "आज भी खोज जारी", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/12-hidden-smart.jpg", "camera": "pan_right", "audio": ["audio/treasures-ep5-full/sfx/rumble.wav", "audio/treasures-ep5-full/12-hidden.wav"], "text": "इतनी चतुराई से छिपाया…", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/13-verdict.jpg", "camera": "zoom_out", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/13-verdict.wav"], "text": "कहानी या सच?", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/14-cta-comment.jpg", "camera": "push_in", "audio": ["audio/treasures-ep5-full/sfx/whoosh.wav", "audio/treasures-ep5-full/14-cta.wav"], "text": "सबसे पसंदीदा एपिसोड? कमेंट करें", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/15-series-wrap.jpg", "camera": "pan_left", "audio": ["audio/treasures-ep5-full/sfx/shimmer.wav", "audio/treasures-ep5-full/15-wrap.wav"], "text": "पूरी प्लेलिस्ट देखें — 5 एपिसोड", "hold": 0.5 },
+    { "image": "assets/treasures-ep5-full/16-thankyou-subscribe.jpg", "camera": "zoom_in", "audio": ["audio/treasures-ep5-full/sfx/shimmer.wav", "audio/treasures-ep5-full/16-thanks.wav"], "text": "शुक्रिया · लाइक · सब्सक्राइब", "hold": 1.0 }
+  ]
+}
