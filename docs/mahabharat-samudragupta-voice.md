@@ -38,7 +38,14 @@ to keep the narrator consistent across the playlist.
 The existing `video/mahabharat/ep01-short-hindi.mp4` is the previous selected-
 voice render; it is **not** the Samudragupta-voice clone.
 
+A one-command wrapper is also included:
+
+```bash
+bash tools/render_mahabharat_ep01_short_clone.sh
+```
+
 The current Arena render sandbox cannot download the OmniVoice checkpoint from
-Hugging Face, so exact cloning must run on a computer with model access. Do not
-substitute the previous selected voice if an exact Samudragupta narrator match
-is required.
+Hugging Face, so the wrapper must run on a computer with OmniVoice/PyTorch and
+model access. It writes the cloned-voice MP4 to
+`video/mahabharat/ep01-short-hindi-samudragupta-voice.mp4`. Do not substitute the
+previous selected voice if an exact Samudragupta narrator match is required.
