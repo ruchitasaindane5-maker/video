@@ -1,0 +1,90 @@
+{
+  "series": "Time Travel Adventures",
+  "episode": 1,
+  "format": "short",
+  "vertical": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "characters": [
+    "assets/timetravel/characters/aarav-v2.png",
+    "assets/timetravel/characters/anaya-v2.png",
+    "assets/timetravel/characters/tiko.png"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "camera": "close-up push-in",
+      "action": "Aarav eyes open, dust motes",
+      "audio": [
+        "audio/timetravel/ep01-short/01-narrator.mp3"
+      ],
+      "text": "आँख खुली… और साल है 1026!"
+    },
+    {
+      "id": "road",
+      "camera": "wide tracking",
+      "action": "Aarav walks dusty road, bullock cart passes, villagers walk",
+      "audio": [
+        "audio/timetravel/ep01-short/02-aarav.mp3"
+      ],
+      "text": "अरे… ये कहाँ हूँ मैं?"
+    },
+    {
+      "id": "anaya",
+      "camera": "over-the-shoulder",
+      "action": "Anaya warns Aarav, villagers stare",
+      "audio": [
+        "audio/timetravel/ep01-short/03-anaya.mp3"
+      ],
+      "text": "आरव, संभल के!"
+    },
+    {
+      "id": "tiko",
+      "camera": "close-up",
+      "action": "Tiko floats, sparks, worried eyes",
+      "audio": [
+        "audio/timetravel/ep01-short/04-tiko.mp3"
+      ],
+      "text": "हम फँस गए हैं… एक हज़ार साल पीछे!"
+    },
+    {
+      "id": "villager",
+      "camera": "medium two-shot",
+      "action": "Villager approaches, both speak",
+      "audio": [
+        "audio/timetravel/ep01-short/05-villager.mp3"
+      ],
+      "text": "कौन हो तुम?"
+    },
+    {
+      "id": "fact",
+      "camera": "wide",
+      "action": "Temple and village; historical fact and fictional time travel distinguished",
+      "audio": [
+        "audio/timetravel/ep01-short/08-narrator.mp3"
+      ],
+      "text": "इतिहास: चोल साम्राज्य | टाइम ट्रैवल: कल्पना"
+    },
+    {
+      "id": "temple",
+      "camera": "wide tilt-up",
+      "action": "Aarav looks up at gopuram, end card",
+      "audio": [
+        "audio/timetravel/ep01-short/06-aarav.mp3"
+      ],
+      "text": "ये मंदिर मैंने किताबों में देखा था!"
+    },
+    {
+      "id": "outro",
+      "camera": "wide",
+      "action": "Temple and village, closing narration",
+      "audio": [
+        "audio/timetravel/ep01-short/07-narrator.mp3"
+      ],
+      "text": "क्या आरव बच पाएगा?"
+    }
+  ]
+}
