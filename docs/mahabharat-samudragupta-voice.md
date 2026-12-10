@@ -35,8 +35,10 @@ portrait compositions and full-duration camera motion.
 Reuse the same `--ref-audio` and `--ref-text` pair for later Mahabharat scripts
 to keep the narrator consistent across the playlist.
 
-The existing `video/mahabharat/ep01-short-hindi.mp4` is the previous selected-
-voice render; it is **not** the Samudragupta-voice clone.
+The current `video/mahabharat/ep01-short-hindi.mp4` uses the selected feminine
+voice as an approximation; it is **not** an exact Samudragupta-voice clone. The
+one-command wrapper below the clone steps generates the exact-reference version
+when run on a machine with OmniVoice model access.
 
 A one-command wrapper is also included:
 

@@ -3,7 +3,7 @@
 **Title:** 🌊 The Untold Story of King Shantanu and Ganga #shorts
 **Playlist:** Mahabharat Ke Ankahe Facts
 **Framing:** Mahabharat ki katha; not presented as independently verified history.
-**Voice target:** One narrator throughout, to be cloned from the Samudragupta Ep02 sample (`audio/ep2-short/01-narrator.wav`); render pending OmniVoice access.
+**Voice:** One selected feminine narrator throughout, used as an approximation to the Samudragupta reference. Exact cloning requires OmniVoice model access.
 **Visuals:** Seven purpose-composed portrait scenes; every shot has continuous zoom, pan, or drift.
 
 ## Scene list

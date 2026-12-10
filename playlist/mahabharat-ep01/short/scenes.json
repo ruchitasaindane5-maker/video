@@ -9,7 +9,7 @@
     {
       "image": "assets/mahabharat-ep01-short/01-ganga-descent.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/01-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/01-narrator.wav"
       ],
       "text": "शांतनु और गंगा",
       "motion": "zoom_out",
@@ -18,7 +18,7 @@
     {
       "image": "assets/mahabharat-ep01-short/02-shantanu-hunt.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/02-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/02-narrator.wav"
       ],
       "text": "गंगा तट पर कौन थी वह?",
       "motion": "reveal",
@@ -27,7 +27,7 @@
     {
       "image": "assets/mahabharat-ep01-short/03-ganga-revealed.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/03-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/03-narrator.wav"
       ],
       "text": "गंगा — नदी से स्त्री",
       "motion": "zoom_in",
@@ -36,7 +36,7 @@
     {
       "image": "assets/mahabharat-ep01-short/04-the-promise.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/04-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/04-narrator.wav"
       ],
       "text": "एक शर्त…",
       "motion": "drift",
@@ -45,7 +45,7 @@
     {
       "image": "assets/mahabharat-ep01-short/05-seven-sons.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/05-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/05-narrator.wav"
       ],
       "text": "सात बेटे…",
       "motion": "pan_up",
@@ -54,7 +54,7 @@
     {
       "image": "assets/mahabharat-ep01-short/06-eight-son.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/06-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/06-narrator.wav"
       ],
       "text": "आठवाँ बेटा — देवव्रत",
       "motion": "zoom_in",
@@ -63,7 +63,7 @@
     {
       "image": "assets/mahabharat-ep01-short/07-outro.jpg",
       "audio": [
-        "audio/mahabharat-ep01-short-samudragupta/07-narrator.wav"
+        "audio/mahabharat-ep01-short-narrator/07-narrator.wav"
       ],
       "text": "अगला: देवव्रत का जन्म",
       "motion": "zoom_out",
