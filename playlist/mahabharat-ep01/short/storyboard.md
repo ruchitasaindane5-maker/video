@@ -1,13 +1,13 @@
-# Storyboard — Mahabharat Ep01 SHORT (9:16, ~70s) — continuous motion, multi-voice
+# Storyboard — Mahabharat Ep01 SHORT (9:16, ~80s) — continuous motion, single narrator
 
 | # | Time | Image | Motion (continuous) | On-screen text | Voice |
 |---|---|---|---|---|---|
 | 1 | 0:00–0:12 | `01-ganga-descent.jpg` | zoom_out (pull-back) | शांतनु और गंगा | NARRATOR |
-| 2 | 0:12–0:24 | `02-shantanu-hunt.jpg` | reveal (continuous 10% pull-back) | गंगा तट पर कौन थी वह? | NARRATOR, SHANTANU |
-| 3 | 0:24–0:36 | `03-ganga-revealed.jpg` | zoom_in | गंगा — नदी से स्त्री | NARRATOR, GANGA |
-| 4 | 0:36–0:48 | `04-the-promise.jpg` | drift (diagonal) | एक शर्त… | GANGA, SHANTANU |
+| 2 | 0:12–0:24 | `02-shantanu-hunt.jpg` | reveal (continuous 10% pull-back) | गंगा तट पर कौन थी वह? | NARRATOR |
+| 3 | 0:24–0:36 | `03-ganga-revealed.jpg` | zoom_in | गंगा — नदी से स्त्री | NARRATOR |
+| 4 | 0:36–0:48 | `04-the-promise.jpg` | drift (diagonal) | एक शर्त… | NARRATOR |
 | 5 | 0:48–1:00 | `05-seven-sons.jpg` | pan_up | सात बेटे… | NARRATOR |
-| 6 | 1:00–1:12 | `06-eight-son.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR, GANGA |
+| 6 | 1:00–1:12 | `06-eight-son.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR |
 | 7 | 1:12–1:20 | `07-outro.jpg` | zoom_out | अगला: देवव्रत का जन्म | NARRATOR |
 
 **Motion rule:** Har shot mein zoom/pan/drift poori scene duration tak chalta hai—zoom modes no longer hit a cap and freeze. Captions use a gold rule and large Devanagari text, like the Samudragupta reference short.

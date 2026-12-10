@@ -19,10 +19,27 @@ Speaker → `instruct` (voice design):
 | HARISENA | male, elderly, low pitch, deep, regal, slow, Indian accent, ancient orator |
 | HISTORIAN | female, middle-aged, clear, articulate, measured, Indian accent, historian |
 
-Language: `Hindi` (`--language`) — the scripts are Hinglish (Devanagari + Latin English),
-Hindi is the base language. **Note:** first run downloads the `k2-fsa/OmniVoice` weights
-from the Hugging Face Hub. If your network blocks huggingface.co, run on a machine with
-Hub access, or use VoiceStudio.
+Language: `Hindi` (`--language`) — Hindi is the base language. **Note:** first run downloads
+`k2-fsa/OmniVoice` weights from the Hugging Face Hub. Run on a machine with Hub access.
+
+### Clone a reference narrator
+
+All tagged lines can use one reference voice by passing a reference WAV and its exact
+transcript. Example: the Samudragupta Episode 2 narrator sample is
+`audio/ep2-short/01-narrator.wav`:
+
+```bash
+python tools/generate_voice_omnivoice.py \
+  --script playlist/mahabharat-ep01/short/voice-script.txt \
+  --out audio/mahabharat-ep01-short-samudragupta \
+  --language Hindi \
+  --ref-audio audio/ep2-short/01-narrator.wav \
+  --ref-text 'हज़ार साल पुराने foreign rulers — Sakas — को भारत से उखाड़ फेंका एक नौजवान राजकुमार ने। उसका नाम था… चन्द्रगुप्त द्वितीय।'
+```
+
+This synthesizes fresh Mahabharat dialogue in the Samudragupta narrator's voice; it does
+not reuse the old Samudragupta words. Voice cloning needs the model weights, which are not
+available inside the Arena render sandbox.
 
 ## VoiceStudio (GUI alternative — also OmniVoice under the hood)
 https://github.com/debpalash/voicestudio — desktop app (Win/macOS/Linux).
@@ -46,8 +63,9 @@ python tools/make_video.py --scenes playlist/full/scenes.json \
   --out video/full/samudragupta-full-hinglish.mp4
 ```
 
-`scenes.json` maps images → audio clips (multiple files are concatenated with 0.4 s gaps)
-+ on-screen caption text. Duration comes from the audio; `hold` adds a silent tail.
+`scenes.json` maps images to audio clips and on-screen captions. Multiple audio lines in
+one scene get a brief 0.18 s turn gap. Duration comes from the audio; `hold` adds a short
+tail, and every camera-motion mode interpolates across the full scene duration.
 
 ## Audio previews
 `audio/preview/` holds the Arena TTS Hinglish previews played for review
