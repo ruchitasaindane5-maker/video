@@ -4,19 +4,19 @@
 **Playlist:** Mahabharat Ke Ankahe Facts
 **Voice:** MULTI-VOICE — NARRATOR + SHANTANU + GANGA (OmniVoice / VoiceStudio)
 **Visuals:** 7 images, continuous motion (zoom/pan — never paused)
-**Status:** ✅ Script + scenes ready — images in `assets/mahabharat-ep01/`, voice + render on PC
+**Status:** ✅ Rendered — purpose-built vertical scenes, selected voices, continuous Ken Burns motion, and reference-style gold captions.
 
 ## Scene list
 
 | # | Time | Image | Motion | On-screen text | Voice |
 |---|---|---|---|---|---|
-| 1 | 0:00–0:12 | `assets/mahabharat-ep01/01-ganga-descend.jpg` | zoom_out | शांतनु और गंगा | NARRATOR |
-| 2 | 0:12–0:24 | `assets/mahabharat-ep01/02-shantanu-hunt-motion.jpg` | reveal (continuous 10% pull-back) | गंगा तट पर कौन थी वह? | NARRATOR, SHANTANU |
-| 3 | 0:24–0:36 | `assets/mahabharat-ep01/03-ganga-woman.jpg` | zoom_in | गंगा — नदी से स्त्री | NARRATOR, GANGA |
-| 4 | 0:36–0:48 | `assets/mahabharat-ep01/04-promise.jpg` | drift | एक शर्त… | GANGA, SHANTANU |
-| 5 | 0:48–1:00 | `assets/mahabharat-ep01/05-seven-sons.jpg` | pan_up | सात बेटे… | NARRATOR |
-| 6 | 1:00–1:12 | `assets/mahabharat-ep01/06-bhishma-birth.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR, GANGA |
-| 7 | 1:12–1:20 | `assets/mahabharat-ep01/07-outro.jpg` | zoom_out | अगला: देवव्रत का जन्म | NARRATOR |
+| 1 | 0:00–0:12 | `assets/mahabharat-ep01-short/01-ganga-descent.jpg` | zoom_out | शांतनु और गंगा | NARRATOR |
+| 2 | 0:12–0:24 | `assets/mahabharat-ep01-short/02-shantanu-hunt.jpg` | reveal (continuous 10% pull-back) | गंगा तट पर कौन थी वह? | NARRATOR, SHANTANU |
+| 3 | 0:24–0:36 | `assets/mahabharat-ep01-short/03-ganga-revealed.jpg` | zoom_in | गंगा — नदी से स्त्री | NARRATOR, GANGA |
+| 4 | 0:36–0:48 | `assets/mahabharat-ep01-short/04-the-promise.jpg` | drift | एक शर्त… | GANGA, SHANTANU |
+| 5 | 0:48–1:00 | `assets/mahabharat-ep01-short/05-seven-sons.jpg` | pan_up | सात बेटे… | NARRATOR |
+| 6 | 1:00–1:12 | `assets/mahabharat-ep01-short/06-eight-son.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR, GANGA |
+| 7 | 1:12–1:20 | `assets/mahabharat-ep01-short/07-outro.jpg` | zoom_out | अगला: देवव्रत का जन्म | NARRATOR |
 
 ## Script (multi-voice, Hindi)
 
