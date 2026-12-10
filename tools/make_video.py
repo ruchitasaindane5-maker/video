@@ -2,11 +2,25 @@
 """
 Render a scenes.json (see playlist/<ep>/scenes.json) to an MP4 —
 the /brag "composition" step for headless environments.
+(brag: https://github.com/latent-spaces/brag — "Turn the project you
+just created into a short, shareable launch video with one command."
+This script is the headless equivalent: story + visuals + voice + mix.)
 
-Each scene: Ken Burns zoom on the still image + a PIL-rendered caption
-bar (Cinzel-style gold-on-dark) + the scene's Hinglish audio
-(NARRATOR/HARISENA/HISTORIAN from OmniVoice or previews), fades, then
-concat of all scenes.
+Each scene: CONTINUOUS Ken Burns motion on the still image (never a
+paused still — every frame moves) + a PIL-rendered caption bar
+(Cinzel-style gold-on-dark) + the scene's Hinglish audio
+(multi-voice OmniVoice: NARRATOR / SHANTANU / GANGA / BHISHMA /
+KRISHNA / ... or VoiceStudio exports), short fades, then concat.
+
+Per-scene "motion" (continuous, no pause):
+    zoom_in   (default) — slow push-in, centre
+    zoom_out  — slow pull-back from 1.12 to 1.0
+    pan_left  — drift left-to-right across the frame
+    pan_right — drift right-to-left
+    pan_up    — drift bottom-to-top (great for rivers / palaces)
+    pan_down  — drift top-to-bottom
+    drift     — gentle diagonal drift (zoom + pan combined)
+    static    — legacy: tiny zoom only (avoid for Mahabharat series)
 
 Usage:
     python tools/make_video.py --scenes playlist/short/scenes.json \
@@ -119,8 +133,9 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     overlay.save(overlay_path)
 
     # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
+    caption_text = scene.get("text", "")
     caption_path = workdir / f"caption-{idx:02d}.txt"
-    caption_path.write_text(scene.get("text", "").replace("·", "—"), encoding="utf-8")
+    caption_path.write_text(caption_text.replace("·", "—"), encoding="utf-8")
     vertical = H > W
     bar_h = int(H * (0.14 if vertical else 0.17))
     bar_top = H - bar_h
@@ -129,7 +144,6 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     _max_fs = int((W * 0.88) / (_est * 0.60))
     fontsize = min(fontsize, max(28, _max_fs))
     cap_y = bar_top + (bar_h - fontsize) // 2
-    caption_text = scene.get("text", "")
     has_deva = any("\u0900" <= ch <= "\u097f" for ch in caption_text)
     noto_bold = Path(__file__).parent / "fonts" / "NotoSansDevanagari-Bold.ttf"
     if has_deva and noto_bold.exists():
@@ -138,13 +152,36 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
         font_arg = FONT_CANDIDATES[0]
 
     out = workdir / f"scene-{idx:02d}.mp4"
+    # --- Continuous Ken Burns motion (never a paused still) ---
+    # zoompan expressions per motion type. All motions run for the full
+    # scene duration (audio + hold), so the image keeps moving.
+    motion = str(scene.get("motion", "zoom_in")).lower()
+    cx = "iw/2-(iw/zoom/2)"
+    cy = "ih/2-(ih/zoom/2)"
+    if motion == "zoom_out":
+        # start zoomed in, pull back continuously
+        zp = f"z='if(eq(on,1),1.12,max(zoom-0.0011,1.0))':d={frames}:x='{cx}':y='{cy}'"
+    elif motion == "pan_left":
+        zp = f"z='1.15':d={frames}:x='(iw-iw/zoom)*(1-on/{frames})':y='{cy}'"
+    elif motion == "pan_right":
+        zp = f"z='1.15':d={frames}:x='(iw-iw/zoom)*(on/{frames})':y='{cy}'"
+    elif motion == "pan_up":
+        zp = f"z='1.15':d={frames}:x='{cx}':y='(ih-ih/zoom)*(1-on/{frames})'"
+    elif motion == "pan_down":
+        zp = f"z='1.15':d={frames}:x='{cx}':y='(ih-ih/zoom)*(on/{frames})'"
+    elif motion == "drift":
+        zp = (f"z='min(zoom+0.0007,1.10)':d={frames}:"
+              f"x='(iw-iw/zoom)*(on/{frames})':y='(ih-ih/zoom)*(on/{frames})'")
+    elif motion == "static":
+        zp = f"z='min(zoom+0.0004,1.06)':d={frames}:x='{cx}':y='{cy}'"
+    else:  # zoom_in (default)
+        zp = f"z='min(zoom+0.0011,1.12)':d={frames}:x='{cx}':y='{cy}'"
     vf = (
         f"scale={W}:{H}:force_original_aspect_ratio=increase,"
         f"crop={W}:{H},"
         f"scale={W*2}:{H*2},"
-        f"zoompan=z='min(zoom+0.0011,1.12)':d={frames}:"
-        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={fps},"
-        f"fade=t=in:st=0:d=0.35,fade=t=out:st={max(0.0, dur-0.45):.3f}:d=0.45,"
+        f"zoompan={zp}:s={W}x{H}:fps={fps},"
+        f"fade=t=in:st=0:d=0.25,fade=t=out:st={max(0.0, dur-0.35):.3f}:d=0.35,"
         f"format=yuv420p"
     )
     run([

@@ -23,6 +23,19 @@ Speaker -> OmniVoice instruct (voice design):
     HARISENA  : male, elderly, low pitch, deep, regal, Indian accent
     HISTORIAN : female, middle-aged, clear, articulate, Indian accent
 
+    --- Mahabharat storytelling cast (multi-voice) ---
+    SHANTANU  : male, elderly, deep, calm, regal, slow, Indian accent, king
+    GANGA     : female, young, soft, melodic, gentle, Indian accent, goddess
+    BHISHMA   : male, elderly, deep, solemn, slow, Indian accent, sage-like
+    KRISHNA   : male, young, calm, divine, warm, measured, Indian accent
+    DRAUPADI  : female, young, strong, emotional, clear, Indian accent
+    ARJUNA    : male, young, brave, energetic, Indian accent, warrior
+    KARNA     : male, middle-aged, deep, tragic, slow, Indian accent
+    YUDHISTHIRA: male, middle-aged, calm, righteous, slow, Indian accent
+    BHIMA     : male, middle-aged, loud, powerful, energetic, Indian accent
+    VIDURA    : male, elderly, wise, measured, slow, Indian accent
+    GANDHARI  : female, elderly, sorrowful, soft, Indian accent
+
 NOTE: First run downloads the k2-fsa/OmniVoice weights from the
 Hugging Face Hub (~several GB). If your network blocks huggingface.co,
 run this on a machine with Hub access, or use VoiceStudio (which also
@@ -38,6 +51,18 @@ SPEAKER_INSTRUCTS = {
     "NARRATOR":  "male, middle-aged, low pitch, warm, gentle, Indian accent, storytelling",
     "HARISENA":  "male, elderly, low pitch, deep, regal, slow, Indian accent, ancient orator",
     "HISTORIAN": "female, middle-aged, clear, articulate, measured, Indian accent, historian",
+    # --- Mahabharat multi-voice storytelling cast ---
+    "SHANTANU":  "male, elderly, deep, calm, regal, slow, Indian accent, king",
+    "GANGA":     "female, young, soft, melodic, gentle, Indian accent, goddess",
+    "BHISHMA":   "male, elderly, deep, solemn, slow, Indian accent, sage-like",
+    "KRISHNA":   "male, young, calm, divine, warm, measured, Indian accent",
+    "DRAUPADI":  "female, young, strong, emotional, clear, Indian accent",
+    "ARJUNA":    "male, young, brave, energetic, Indian accent, warrior",
+    "KARNA":     "male, middle-aged, deep, tragic, slow, Indian accent",
+    "YUDHISTHIRA": "male, middle-aged, calm, righteous, slow, Indian accent",
+    "BHIMA":     "male, middle-aged, loud, powerful, energetic, Indian accent",
+    "VIDURA":    "male, elderly, wise, measured, slow, Indian accent",
+    "GANDHARI":  "female, elderly, sorrowful, soft, Indian accent",
 }
 DEFAULT_INSTRUCT = "male, middle-aged, warm, Indian accent"
 SR_FALLBACK = 24000

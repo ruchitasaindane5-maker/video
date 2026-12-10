@@ -1,0 +1,15 @@
+{
+  "vertical": false,
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "scenes": [
+    { "image": "assets/mahabharat-ep01/01-ganga-descend.jpg", "audio": ["audio/mahabharat-ep01-full/01-narrator.wav"], "text": "नदी से विवाह", "motion": "zoom_out", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/02-shantanu-hunt.jpg", "audio": ["audio/mahabharat-ep01-full/02-narrator.wav", "audio/mahabharat-ep01-full/03-shantanu.wav"], "text": "हस्तिनापुर के राजा", "motion": "pan_right", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/03-ganga-woman.jpg", "audio": ["audio/mahabharat-ep01-full/04-narrator.wav", "audio/mahabharat-ep01-full/05-ganga.wav"], "text": "गंगा का दर्शन", "motion": "zoom_in", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/04-promise.jpg", "audio": ["audio/mahabharat-ep01-full/06-ganga.wav", "audio/mahabharat-ep01-full/07-shantanu.wav", "audio/mahabharat-ep01-full/08-narrator.wav"], "text": "एक शर्त…", "motion": "drift", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/05-seven-sons.jpg", "audio": ["audio/mahabharat-ep01-full/09-narrator.wav"], "text": "सात बेटे…", "motion": "pan_up", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/06-bhishma-birth.jpg", "audio": ["audio/mahabharat-ep01-full/10-narrator.wav", "audio/mahabharat-ep01-full/11-shantanu.wav", "audio/mahabharat-ep01-full/12-ganga.wav"], "text": "आठवाँ बेटा — देवव्रत", "motion": "zoom_in", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/07-outro.jpg", "audio": ["audio/mahabharat-ep01-full/13-ganga.wav", "audio/mahabharat-ep01-full/14-bhishma.wav"], "text": "गंगा की विदाई", "motion": "pan_left", "hold": 0.4 },
+    { "image": "assets/mahabharat-ep01/08-hastinapur.jpg", "audio": ["audio/mahabharat-ep01-full/15-narrator.wav"], "text": "अगला: देवव्रत का जन्म", "motion": "zoom_out", "hold": 1.0 }
+  ]
+}
