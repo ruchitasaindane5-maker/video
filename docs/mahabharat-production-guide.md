@@ -1,6 +1,6 @@
 # Mahabharat Production Guide — brag + OmniVoice + VoiceStudio
 
-**Ep01 Short + Full rendered:** `video/mahabharat/ep01-{short,full}-hindi.mp4` (single selected feminine narrator approximation; exact Samudragupta voice clone remains optional).
+**Rendered:** Ep01 Short + Full and Ep02 Full are available in `video/mahabharat/` (single selected feminine narrator approximations; exact Samudragupta voice clone remains optional). Ep02 Short script and scene plan are updated; narration/render are pending.
 **Playlist:** `docs/mahabharat-playlist-30.md` (all 30 episodes, 5 seasons)
 
 ---
