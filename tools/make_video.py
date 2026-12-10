@@ -161,6 +161,12 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     if motion == "zoom_out":
         # start zoomed in, pull back continuously
         zp = f"z='if(eq(on,1),1.12,max(zoom-0.0011,1.0))':d={frames}:x='{cx}':y='{cy}'"
+    elif motion == "reveal":
+        # Gentle continuous pull-back: preserve a full-body portrait while
+        # revealing a little more of the surrounding scene over its duration.
+        # Bottom-anchor the camera so the king's feet stay in frame while
+        # a clearly visible 10% pull-back reveals the mysterious river scene.
+        zp = f"z='1.10-0.10*on/{frames}':d={frames}:x='{cx}':y='ih-ih/zoom'"
     elif motion == "pan_left":
         zp = f"z='1.15':d={frames}:x='(iw-iw/zoom)*(1-on/{frames})':y='{cy}'"
     elif motion == "pan_right":
