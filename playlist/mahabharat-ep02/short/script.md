@@ -1,41 +1,29 @@
-# Mahabharat Ep02 — SHORT (9:16, ~70s) — शुद्ध Hindi, multi-voice
+# Mahabharat Ep02 — SHORT (9:16, 60–95s)
 
-**Title:** 👑 The Birth of Devavrata: The Great Bhishma #shorts
-**Playlist:** Mahabharat Ke Ankahe Facts
-**Voice:** MULTI-VOICE — NARRATOR + GANGA + BHISHMA (OmniVoice / VoiceStudio)
-**Visuals:** 7 images, continuous motion (zoom/pan — never paused)
-**Status:** ✅ Script + scenes ready — images in `assets/mahabharat-ep02/`
+**Title:** देवव्रत की कथा: गंगा का पुत्र #shorts
+**Playlist:** Mahabharat Ke Ankahe Facts; also Ancient playlist
+**Voice:** एक चयनित स्त्री-वाचक, पूरे वीडियो में एक ही आवाज़।
+**Framing:** महाभारत के आदिपर्व की कथा; स्वतंत्र रूप से प्रमाणित इतिहास के रूप में प्रस्तुत नहीं।
+**Structure:** Hook → six story beats → CTA.
+**Production status:** Script/storyboard/scenes are ready; narration and Short render are pending.
 
 ## Scene list
 
-| # | Time | Image | Motion | On-screen text | Voice |
-|---|---|---|---|---|---|
-| 1 | 0:00–0:12 | `assets/mahabharat-ep02/01-himalaya-ashram.jpg` | zoom_out | देवव्रत — गंगा का बेटा | NARRATOR |
-| 2 | 0:12–0:24 | `assets/mahabharat-ep02/02-archery.jpg` | pan_right | हिमालय में शिखा | NARRATOR, BHISHMA |
-| 3 | 0:24–0:36 | `assets/mahabharat-ep02/03-vedas.jpg` | zoom_in | वेद और शस्त्र | NARRATOR, GANGA |
-| 4 | 0:36–0:48 | `assets/mahabharat-ep02/04-parashurama.jpg` | drift | परशुराम से शिखा | NARRATOR |
-| 5 | 0:48–1:00 | `assets/mahabharat-ep02/05-return.jpg` | pan_left | हस्तिनापुर वापसी | NARRATOR, GANGA |
-| 6 | 1:00–1:12 | `assets/mahabharat-ep02/06-yuvraj.jpg` | zoom_in | युवराज देवव्रत | NARRATOR, BHISHMA |
-| 7 | 1:12–1:20 | `assets/mahabharat-ep02/07-outro.jpg` | zoom_out | अगला: भीष्म की प्रतिज्ञा | NARRATOR |
+| # | Beat | On-screen text |
+|---|---|---|
+| 1 | Hook | गंगा का बेटा |
+| 2 | कथा का संदर्भ | गंगा का पालन |
+| 3 | शिक्षा | शिक्षा और नीति |
+| 4 | गुरु-प्रसंग | परशुराम से शिक्षा |
+| 5 | पुनर्मिलन | पिता से पुनर्मिलन |
+| 6 | युवराज | युवराज देवव्रत |
+| 7 | नाम की भूमिका | भीष्म नाम की भूमिका |
+| 8 | CTA | अगला: भीष्म की प्रतिज्ञा |
 
-## Script (multi-voice, Hindi)
+## Narration
 
-**S1 (Hook) — NARRATOR:** Ganga ne apne bete ko khud pala — Himalaya ki god mein. Woh beta aage chalke Hastinapur ka sabse bada yoddha bana — Bhishma.
+आठ दृश्य-वार narration `voice-script.txt` में है। कथन महाकाव्य-परंपरा के रूप में qualified है और कोई गढ़ा हुआ सीधा उद्धरण नहीं जोड़ा गया है।
 
-**S2 — NARRATOR:** Devavrata Himalaya mein bade hue. Ganga ne unhe sab sikhaya — Vedas, shastra, aur yuddh kala.
-**BHISHMA (young):** "Maa, main sabse bada yoddha banunga — Hastinapur ke liye."
+## Source note
 
-**S3 — NARRATOR:** Ganga ne unhe dharm bhi sikhaya — talwar se pehle nyay.
-**GANGA:** "Devavrata, shakti se badi zimmedari hoti hai. Yoddha wahi, jo praja ki raksha kare."
-
-**S4 — NARRATOR:** Baad mein Devavrata ne Parashurama se divyastra seekhe — aur duniya ke sabse mahaan dhanurdhar bane.
-
-**S5 — NARRATOR:** Samay aaya, Ganga ne Devavrata ko Hastinapur lauta diya — pita Shantanu ke paas.
-**GANGA:** "Shantanu, yeh raha tumhara beta. Ab yeh tumhara yuvraj hai."
-
-**S6 — NARRATOR:** Devavrata yuvraj bane. Praja unhe prem karti thi. Par unke jeevan mein ek mod aane wala tha — jo sab badal dega.
-**BHISHMA (elder):** "Meri pratigya ne ek parivar ko barbaad kar diya. Woh kahani agle episode mein hai."
-
-**S7 (Outro) — NARRATOR:** Agle episode mein — Bhishma ki bhayanak pratigya. Subscribe kijiye — kal phir milenge.
-
-Hashtags: #Mahabharat #Bhishma #Devavrata #Ganga #AncientIndia #Shorts
+महाभारत, आदिपर्व, शांतनु-गंगा-देवव्रत प्रसंग — कथा के रूप में। शिक्षा-गुरुओं के विवरण परंपराओं में भिन्न हो सकते हैं।

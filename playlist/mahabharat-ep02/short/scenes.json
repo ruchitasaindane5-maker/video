@@ -1,14 +1,82 @@
 {
   "vertical": true,
-  "resolution": [1080, 1920],
+  "resolution": [
+    1080,
+    1920
+  ],
   "fps": 30,
   "scenes": [
-    { "image": "assets/mahabharat-ep02/01-himalaya-ashram.jpg", "audio": ["audio/mahabharat-ep02-short/01-narrator.wav"], "text": "देवव्रत — गंगा का बेटा", "motion": "zoom_out", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/02-archery.jpg", "audio": ["audio/mahabharat-ep02-short/02-narrator.wav", "audio/mahabharat-ep02-short/03-bhishma.wav"], "text": "हिमालय में शिखा", "motion": "pan_right", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/03-vedas.jpg", "audio": ["audio/mahabharat-ep02-short/04-narrator.wav", "audio/mahabharat-ep02-short/05-ganga.wav"], "text": "वेद और शस्त्र", "motion": "zoom_in", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/04-parashurama.jpg", "audio": ["audio/mahabharat-ep02-short/06-narrator.wav"], "text": "परशुराम से शिखा", "motion": "drift", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/05-return.jpg", "audio": ["audio/mahabharat-ep02-short/07-narrator.wav", "audio/mahabharat-ep02-short/08-ganga.wav"], "text": "हस्तिनापुर वापसी", "motion": "pan_left", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/06-yuvraj.jpg", "audio": ["audio/mahabharat-ep02-short/09-narrator.wav", "audio/mahabharat-ep02-short/10-bhishma.wav"], "text": "युवराज देवव्रत", "motion": "zoom_in", "hold": 0.3 },
-    { "image": "assets/mahabharat-ep02/07-outro.jpg", "audio": ["audio/mahabharat-ep02-short/11-narrator.wav"], "text": "अगला: भीष्म की प्रतिज्ञा", "motion": "zoom_out", "hold": 0.8 }
+    {
+      "image": "assets/mahabharat-ep02/01-himalaya-ashram.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/01-narrator.wav"
+      ],
+      "text": "गंगा का बेटा",
+      "motion": "zoom_out",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/02-archery.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/02-narrator.wav"
+      ],
+      "text": "गंगा का पालन",
+      "motion": "pan_right",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/03-vedas.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/03-narrator.wav"
+      ],
+      "text": "शिक्षा और नीति",
+      "motion": "zoom_in",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/04-parashurama.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/04-narrator.wav"
+      ],
+      "text": "परशुराम से शिक्षा",
+      "motion": "drift",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/05-return.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/05-narrator.wav"
+      ],
+      "text": "पिता से पुनर्मिलन",
+      "motion": "pan_left",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/06-yuvraj.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/06-narrator.wav"
+      ],
+      "text": "युवराज देवव्रत",
+      "motion": "zoom_in",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/07-outro.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/07-narrator.wav"
+      ],
+      "text": "भीष्म नाम की भूमिका",
+      "motion": "pan_up",
+      "hold": 0.3
+    },
+    {
+      "image": "assets/mahabharat-ep02/08-hastinapur.jpg",
+      "audio": [
+        "audio/mahabharat-ep02-short-narrator/08-narrator.wav"
+      ],
+      "text": "अगला: भीष्म की प्रतिज्ञा",
+      "motion": "zoom_out",
+      "hold": 0.8
+    }
   ]
 }
