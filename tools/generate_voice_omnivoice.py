@@ -35,6 +35,11 @@ import sys
 from pathlib import Path
 
 SPEAKER_INSTRUCTS = {
+    "AARAV": "male, young adult, medium pitch",
+    "ANAYA": "female, young adult, medium pitch",
+    "TIKO": "female, high pitch",
+    "VILLAGER": "male, middle-aged, low pitch",
+    "SOLDIER": "male, middle-aged, low pitch",
     "NARRATOR":  "male, middle-aged, low pitch, warm, gentle, Indian accent, storytelling",
     "HARISENA":  "male, elderly, low pitch, deep, regal, slow, Indian accent, ancient orator",
     "HISTORIAN": "female, middle-aged, clear, articulate, measured, Indian accent, historian",
