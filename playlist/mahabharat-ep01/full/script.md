@@ -1,54 +1,42 @@
-# Mahabharat Ep01 — FULL (16:9, ~6 min) — शुद्ध Hindi, multi-voice storytelling
+# Mahabharat Ep01 — FULL (16:9, ~4:08)
 
 **Title:** 🌊 The Untold Story of King Shantanu and Ganga | Mahabharat Ke Ankahe Facts
 **Playlist:** Mahabharat Ke Ankahe Facts
-**Voice:** MULTI-VOICE — NARRATOR (main) + SHANTANU + GANGA + BHISHMA (elder, recalling)
-**Visuals:** 8 images, continuous motion (zoom/pan/drift — never paused)
-**Status:** ✅ Script + scenes ready — images in `assets/mahabharat-ep01/`, voice + render on PC
+**Framing:** **कथा** — आदिपर्व की महाभारत कथा; स्वतंत्र रूप से प्रमाणित ऐतिहासिक घटना के रूप में प्रस्तुत नहीं।
+**Voice:** One selected feminine narrator throughout, matching the approved approximation used in the Short.
+**Visuals:** Eight 16:9 scenes with continuous camera movement and gold Devanagari captions.
 
-## Chapters
+## Scene list
 
-| # | Time | Chapter | On-screen text | Voices |
-|---|---|---|---|---|
-| 1 | 0:00–0:40 | Hook — nadi se vivah | नदी से विवाह | NARRATOR |
-| 2 | 0:40–1:30 | Hastinapur ke raja | हस्तिनापुर के राजा | NARRATOR, SHANTANU |
-| 3 | 1:30–2:30 | Ganga ka darshan | गंगा का दर्शन | NARRATOR, GANGA |
-| 4 | 2:30–3:30 | Ek shart — vachan | एक शर्त… | GANGA, SHANTANU |
-| 5 | 3:30–4:30 | Saat bete, saat vidai | सात बेटे… | NARRATOR |
-| 6 | 4:30–5:20 | Aathvaan beta — Devavrata | आठवाँ बेटा — देवव्रत | NARRATOR, GANGA, SHANTANU |
-| 7 | 5:20–5:50 | Ganga ki vidai | गंगा की विदाई | GANGA, BHISHMA |
-| 8 | 5:50–6:20 | Outro — agla episode | अगला: देवव्रत का जन्म | NARRATOR |
+| # | Time | Chapter | Image | Motion | On-screen text |
+|---|---|---|---|---|---|
+| 1 | 0:00–0:32 | Hook — नदी से विवाह | `assets/mahabharat-ep01/01-ganga-descend.jpg` | zoom_out | नदी से विवाह |
+| 2 | 0:32–1:06 | हस्तिनापुर और भेंट | `assets/mahabharat-ep01/02-shantanu-hunt.jpg` | pan_right | हस्तिनापुर के राजा |
+| 3 | 1:06–1:40 | शर्त और वचन | `assets/mahabharat-ep01/03-ganga-woman.jpg` | zoom_in | गंगा का दर्शन |
+| 4 | 1:40–2:10 | विवाह और पहला पुत्र | `assets/mahabharat-ep01/04-promise.jpg` | drift | एक शर्त… |
+| 5 | 2:10–2:43 | सात पुत्र | `assets/mahabharat-ep01/05-seven-sons.jpg` | pan_up | सात बेटे… |
+| 6 | 2:43–3:13 | आठवाँ पुत्र | `assets/mahabharat-ep01/06-bhishma-birth.jpg` | zoom_in | आठवाँ बेटा — देवव्रत |
+| 7 | 3:13–3:43 | देवव्रत की परवरिश | `assets/mahabharat-ep01/07-outro.jpg` | pan_left | गंगा की विदाई |
+| 8 | 3:43–4:08 | कथा का अर्थ और अगली कड़ी | `assets/mahabharat-ep01/08-hastinapur.jpg` | zoom_out | अगला: देवव्रत की कथा |
 
-## Script (multi-voice, Hindi)
+## Narration
 
-**Ch1 — Hook (NARRATOR):** Ek raja ne nadi se vivah kiya — aur uski har shart maan li. Phir bhi woh use chhod gayi. Yeh kahani Mahabharat ki sabse purani kathaon mein se ek hai — Raja Shantanu aur Devi Ganga ki. Aur is kahani se janma woh yoddha, jiske bina Kurukshetra ka yuddh adhura hai — Bhishma.
+महाभारत की कथा में एक नदी से विवाह करने वाला राजा है, और ऐसा वचन है जिसने एक पिता को वर्षों तक मौन रखा। राजा शांतनु और देवी गंगा की यह कथा प्रेम, वचन और पीड़ा के साथ देवव्रत के जन्म की भूमिका भी बनाती है। इसे आदिपर्व की कथा के रूप में सुनें—स्वतंत्र रूप से प्रमाणित इतिहास के रूप में नहीं। आज हम देखेंगे कि शांतनु ने गंगा की शर्त क्यों मानी, सात पुत्रों के बाद उनका मौन क्यों टूटा, और यह प्रसंग आगे भीष्म की कथा से कैसे जुड़ता है।
 
-**Ch2 — Hastinapur ke raja (NARRATOR + SHANTANU):** Hastinapur — Kuru vansh ki rajdhani. Wahan raja Shantanu raaj karte the — dharm, nyay aur praja-prem ke liye prasiddh. Ek din woh shikaar par nikle. Ganga ke kinare, unhone ek divya sundari ko dekha — jaise nadi ne manushya roop dharan kar liya ho.
-**SHANTANU:** "Devi, aap kaun hain? Aapke roop se main mohit ho gaya hoon. Aap se vivah karna chahta hoon."
+हस्तिनापुर, कुरु वंश की राजधानी। आदिपर्व में राजा शांतनु को वन और नदी-तटों तक शिकार के लिए जाते हुए बताया गया है। एक दिन गंगा के किनारे उनकी दृष्टि एक असाधारण स्त्री पर पड़ी। कथा उसे साधारण मानव स्त्री नहीं, स्वयं नदी-देवी गंगा के रूप में पहचानती है। शांतनु उसकी उपस्थिति से आकर्षित हुए और विवाह की इच्छा प्रकट की। यह मुलाक़ात किसी सरल प्रेम-कथा का आरम्भ नहीं थी; इसके साथ एक ऐसी शर्त आने वाली थी जो राजा के धैर्य और पिता के मन—दोनों की परीक्षा लेगी।
 
-**Ch3 — Ganga ka darshan (NARRATOR + GANGA):** Woh sundari koi aam stri nahi thi. Woh swayam Ganga thi — wohi nadi jo devtaon ki dharti se utar kar Bharat mein behti hai. Unhone Shantanu se kaha —
-**GANGA:** "Main aap se vivah karungi, Shantanu. Par meri ek shart hai. Main jo bhi karun — sahi ya galat — aap kabhi mujhe rokoge nahi. Kabhi sawal nahi puchhoge. Kabhi apmaan nahi karoge."
+गंगा विवाह के लिए तैयार हुईं, लेकिन उन्होंने शांतनु के सामने एक नियम रखा: वह जो भी करेंगी, राजा उन्हें रोकेंगे नहीं और उनके काम पर प्रश्न नहीं करेंगे। शर्त असामान्य थी, फिर भी शांतनु ने उसे स्वीकार कर लिया। कथा उनके निर्णय का कारण विस्तार से नहीं बताती; वह केवल यह दिखाती है कि राजा ने वचन दे दिया। यहाँ कहानी हमें सोचने को कहती है—क्या वचन हर परिस्थिति में निभाना चाहिए, या किसी प्रियजन की रक्षा के लिए उसे तोड़ना उचित हो सकता है? शांतनु ने उस समय वचन निभाने का मार्ग चुना।
 
-**Ch4 — Ek shart, ek vachan (GANGA + SHANTANU):**
-**GANGA:** "Agar aapne shart todi, main aapko usi pal chhod jaungi. Yeh mera antim nirnay hai."
-**SHANTANU:** "Main vachan deta hoon, Devi. Chahe kuch bhi ho jaye — main aapko kabhi nahi rokunga. Kabhi sawal nahi puchhunga."
-**NARRATOR:** Shantanu ne shart maan li. Vivah hua. Hastinapur mein Ganga ka swagat hua — par kisi ko nahi pata tha, yeh vivah ek pariksha hai.
+विवाह के बाद गंगा हस्तिनापुर आईं। कुछ समय तक सब सामान्य दिखाई दिया। फिर उनका पहला पुत्र जन्मा। कथा कहती है कि गंगा नवजात को नदी तक ले गईं और जल में प्रवाहित कर दिया। शांतनु भीतर से विचलित हुए, पर अपने वचन के कारण उन्हें रोक नहीं पाए। दूसरे पुत्र के जन्म पर भी यही हुआ। हर बार राजा के सामने वही चुनाव था—वचन निभाना या बच्चे को बचाने के लिए हस्तक्षेप करना। यह मौन धीरे-धीरे उनके लिए असहनीय बनता गया।
 
-**Ch5 — Saat bete, saat vidai (NARRATOR):** Pehla beta hua. Ganga use le gayi — nadi ki god mein. Shantanu chup rahe. Dusra beta… teesra… chautha… paanchvaan… chhattha… saatvaan. Har baar Ganga bete ko nadi mein le jaati, aur Shantanu vachan ke kaaran kuch nahi kehte. Saat bete… saat vidai. Raja ka hriday toota, par vachan nahi toota.
+एक-एक करके सात पुत्र जन्मे और हर बार गंगा उन्हें नदी में ले गईं। शांतनु ने अपने वचन के कारण प्रश्न नहीं किया, लेकिन कथा उनके दुख को लगातार बढ़ता हुआ दिखाती है। सात पुत्रों की विदाई के बाद आठवें बच्चे का जन्म हुआ। आदिपर्व इस प्रसंग को वसुओं से जुड़ी कथा के रूप में आगे समझाता है; उस धार्मिक-मिथकीय पृष्ठभूमि का विस्तार अलग चर्चा माँगता है। इस दृश्य में मुख्य बात शांतनु का संघर्ष है—राजा का दिया वचन एक तरफ, और अपने बच्चे को बचाने की पिता की इच्छा दूसरी तरफ।
 
-**Ch6 — Aathvaan beta (NARRATOR + GANGA + SHANTANU):** Phir aathvaan beta hua. Ganga use bhi le jaane lagi. Tab Shantanu ne use rok liya — vachan toot gaya, par pita ka prem jeet gaya.
-**SHANTANU:** "Ruko! Is baar nahi. Yeh beta mujhe chahiye."
-**GANGA:** "Shart toot gayi, Shantanu. Ab main jaati hoon. Par suno — yeh beta aam nahi hai. Iska naam Devavrata hoga. Main ise khud paalungi, sikhlaungi, aur samay aane par tumhe lautaungi."
+जब गंगा आठवें शिशु को भी नदी की ओर ले चलीं, शांतनु अब मौन नहीं रह सके और उन्होंने उन्हें रोक दिया। कथा में यही वह क्षण है जब उनका वचन टूटता है, लेकिन बालक बच जाता है। गंगा ने कहा कि शर्त टूट चुकी है, इसलिए वह अब शांतनु के साथ नहीं रहेंगी। इस पुत्र का नाम देवव्रत रखा गया। गंगा उसे अपने साथ ले गईं, ताकि उसका पालन-पोषण और शिक्षा स्वयं कर सकें। शांतनु फिर अकेले रह गए, पर उनका आठवाँ पुत्र जीवित था।
 
-**Ch7 — Ganga ki vidai (GANGA + BHISHMA):**
-**GANGA:** "Devavrata, tumhara janm ek vachan se hua hai. Tumhara jeevan ek pratigya se badlega. Yaad rakhna — dharm kabhi nahi chhodna."
-**BHISHMA (elder, recalling):** "Maa ne mujhe Ganga kinare chhoda tha. Tab main nahi samjha tha — maa nadi thi, aur main usi nadi ka beta tha. Aage chalke main Bhishma kehlaya — Hastinapur ka sabse bada yoddha."
+आदिपर्व की कथा आगे बताती है कि गंगा ने देवव्रत को पाला और शिक्षा दी, फिर समय आने पर उसे पिता शांतनु के पास लौटाया। देवव्रत आगे चलकर भीष्म के नाम से प्रसिद्ध हुआ। इसलिए शांतनु और गंगा का प्रसंग केवल एक विवाह और विदाई की कहानी नहीं; यह उस जीवन की भूमिका है जो आगे राजवंश, उत्तराधिकार और भीष्म की प्रतिज्ञा से जुड़ता है। अगली कड़ी में हम देवव्रत की परवरिश, उनकी शिक्षा और हस्तिनापुर वापसी की कथा सुनेंगे।
 
-**Ch8 — Outro (NARRATOR):** Ganga chali gayi — par Devavrata ko chhod gayi. Shantanu akele reh gaye — aur Hastinapur ka bhavishya ek bete ke kandhon par aa gaya. Agle episode mein — Devavrata ka janm, unki shiksha, aur woh pratigya jo Mahabharat ki neev banegi. Subscribe kijiye — kal phir milenge.
+इस प्रसंग को हम महाभारत की कथा के रूप में प्रस्तुत कर रहे हैं, स्वतंत्र ऐतिहासिक प्रमाण के रूप में नहीं। शांतनु का मौन क्या वचन-पालन था, या पिता की विवशता? और आठवें पुत्र को रोकने का निर्णय क्या उस समय उचित था? इन प्रश्नों के अलग-अलग अर्थ निकाले जा सकते हैं। अपनी राय टिप्पणी में लिखिए। अगली कड़ी में मिलेंगे देवव्रत से—उस बालक से, जो आगे चलकर भीष्म कहलाया।
 
-Hashtags: #Mahabharat #Shantanu #Ganga #Bhishma #AncientIndia #IndianHistory
+## Source note
 
-## Source notes
-- Adi Parva, Mahabharat (Critical Edition, Bhandarkar Institute, Poona).
-- 7 Vasus katha (Adi Parva) — katha ke roop mein.
-- Hastinapur — ASI site; katha kaal vs archaeological date alag.
+- महाभारत, आदिपर्व (भंडारकर ओरिएंटल रिसर्च इंस्टीट्यूट Critical Edition) — शांतनु-गंगा और देवव्रत प्रसंग; कथा के रूप में प्रस्तुत।

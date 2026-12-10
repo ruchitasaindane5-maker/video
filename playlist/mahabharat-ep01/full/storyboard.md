@@ -1,24 +1,18 @@
-# Storyboard — Mahabharat Ep01 FULL (16:9, ~6 min) — continuous motion, multi-voice
+# Storyboard — Mahabharat Ep01 FULL (16:9, ~4:08) — single narrator
 
-| # | Time | Image | Motion (continuous) | On-screen text | Voices |
-|---|---|---|---|---|---|
-| 1 | 0:00–0:40 | `01-ganga-descend.jpg` | zoom_out | नदी से विवाह | NARRATOR |
-| 2 | 0:40–1:30 | `02-shantanu-hunt.jpg` | pan_right | हस्तिनापुर के राजा | NARRATOR, SHANTANU |
-| 3 | 1:30–2:30 | `03-ganga-woman.jpg` | zoom_in | गंगा का दर्शन | NARRATOR, GANGA |
-| 4 | 2:30–3:30 | `04-promise.jpg` | drift | एक शर्त… | GANGA, SHANTANU, NARRATOR |
-| 5 | 3:30–4:30 | `05-seven-sons.jpg` | pan_up | सात बेटे… | NARRATOR |
-| 6 | 4:30–5:20 | `06-bhishma-birth.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR, SHANTANU, GANGA |
-| 7 | 5:20–5:50 | `07-outro.jpg` | pan_left | गंगा की विदाई | GANGA, BHISHMA |
-| 8 | 5:50–6:20 | `08-hastinapur.jpg` | zoom_out | अगला: देवव्रत का जन्म | NARRATOR |
+| # | Time | Chapter | Image | Motion (full scene) | On-screen text | Voice |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:32 | Hook — नदी से विवाह | `01-ganga-descend.jpg` | zoom_out | नदी से विवाह | NARRATOR |
+| 2 | 0:32–1:06 | हस्तिनापुर और भेंट | `02-shantanu-hunt.jpg` | pan_right | हस्तिनापुर के राजा | NARRATOR |
+| 3 | 1:06–1:40 | शर्त और वचन | `03-ganga-woman.jpg` | zoom_in | गंगा का दर्शन | NARRATOR |
+| 4 | 1:40–2:10 | विवाह और पहला पुत्र | `04-promise.jpg` | drift | एक शर्त… | NARRATOR |
+| 5 | 2:10–2:43 | सात पुत्र | `05-seven-sons.jpg` | pan_up | सात बेटे… | NARRATOR |
+| 6 | 2:43–3:13 | आठवाँ पुत्र | `06-bhishma-birth.jpg` | zoom_in | आठवाँ बेटा — देवव्रत | NARRATOR |
+| 7 | 3:13–3:43 | देवव्रत की परवरिश | `07-outro.jpg` | pan_left | गंगा की विदाई | NARRATOR |
+| 8 | 3:43–4:08 | कथा का अर्थ और अगली कड़ी | `08-hastinapur.jpg` | zoom_out | अगला: देवव्रत की कथा | NARRATOR |
 
-**Motion rule:** Har scene mein image lagataar move karti hai — koi paused frame nahi. Same 8 images short version mein bhi reuse hote hain (different crops/motions).
+**Motion rule:** Zoom/pan/drift expressions interpolate across each complete scene duration. No shot becomes a paused still. One selected feminine narrator reads every scene.
 
-## Image prompts (16:9 horizontal, cinematic ancient India, saffron+deep blue+gold)
-1. `01-ganga-descend.jpg` — Goddess Ganga descending from Himalayas as waterfall of light, King Shantanu small on riverbank, epic wide 16:9
-2. `02-shantanu-hunt.jpg` — King Shantanu hunting on Ganga bank, Hastinapur palace distant, morning light, 16:9
-3. `03-ganga-woman.jpg` — Divine woman in white-blue saree in Ganga river, glowing, cinematic 16:9
-4. `04-promise.jpg` — Shantanu and divine woman facing each other at sunset, dramatic sky, 16:9
-5. `05-seven-sons.jpg` — Divine woman carrying infant to river, seven diyas on bank, somber, 16:9
-6. `06-bhishma-birth.jpg` — Divine woman holding infant, king stopping her, emotional, golden light, 16:9
-7. `07-outro.jpg` — Ganga river at sunset, woman walking away into light, king watching, 16:9
-8. `08-hastinapur.jpg` — Hastinapur palace at sunset, Ganga in foreground, epic outro, 16:9
+## Visual direction
+
+Cinematic ancient-India landscape frames with amber highlights and deep teal shadows. Keep story subjects clear of the caption band; use the gold title/header, large Devanagari caption band, and continuous camera movement matching the approved Short style.

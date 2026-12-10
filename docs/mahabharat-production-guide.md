@@ -1,6 +1,6 @@
 # Mahabharat Production Guide — brag + OmniVoice + VoiceStudio
 
-**Ep01 ready:** `playlist/mahabharat-ep01/` (short + full) + `assets/mahabharat-ep01/` (8 images generated)
+**Ep01 Short + Full rendered:** `video/mahabharat/ep01-{short,full}-hindi.mp4` (single selected feminine narrator approximation; exact Samudragupta voice clone remains optional).
 **Playlist:** `docs/mahabharat-playlist-30.md` (all 30 episodes, 5 seasons)
 
 ---
@@ -12,10 +12,10 @@
 
 ```bash
 pip install pillow imageio-ffmpeg numpy soundfile scipy
-FACTS_BRAND="MAHABHARAT KE ANKAHE FACTS" python tools/make_video.py \
+FACTS_BRAND="महाभारत की अनकही कथा" python tools/make_video.py \
   --scenes playlist/mahabharat-ep01/full/scenes.json \
   --out video/mahabharat/ep01-full-hindi.mp4
-FACTS_BRAND="MAHABHARAT KE ANKAHE FACTS" python tools/make_video.py \
+FACTS_BRAND="महाभारत की अनकही कथा" python tools/make_video.py \
   --scenes playlist/mahabharat-ep01/short/scenes.json \
   --out video/mahabharat/ep01-short-hindi.mp4
 ```
@@ -24,25 +24,13 @@ FACTS_BRAND="MAHABHARAT KE ANKAHE FACTS" python tools/make_video.py \
 
 ---
 
-## 2. Voice — OmniVoice (CLI)
+## 2. Voice — current Ep01 render
 
-**Repo:** https://github.com/k2-fsa/OmniVoice — High-Quality Voice Cloning TTS for 600+ Languages (zero-shot, voice design + cloning).
+The current Short and Full use one selected feminine narrator voice throughout. Scene WAVs are in `audio/mahabharat-ep01-short-narrator/` and `audio/mahabharat-ep01-full-narrator/`.
 
-```bash
-pip install omnivoice torch torchaudio soundfile
-# First run downloads k2-fsa/OmniVoice weights from Hugging Face Hub (~GBs) — needs HF access + GPU
-python tools/generate_voice_omnivoice.py \
-  --script playlist/mahabharat-ep01/full/voice-script.txt \
-  --out audio/mahabharat-ep01-full --language Hindi
-python tools/generate_voice_omnivoice.py \
-  --script playlist/mahabharat-ep01/short/voice-script.txt \
-  --out audio/mahabharat-ep01-short --language Hindi
-```
+This is the approved approximation, not the exact Samudragupta narrator clone. To clone from `audio/ep2-short/01-narrator.wav` with OmniVoice, see `docs/mahabharat-samudragupta-voice.md` and run it on a machine with model access.
 
-Output: one WAV per `[TAG]` line (`01-narrator.wav`, `02-shantanu.wav`, …) + `master.wav`. Filenames match `scenes.json` audio lists.
-
-**Multi-voice cast (12 speakers, in `tools/generate_voice_omnivoice.py`):**
-NARRATOR, SHANTANU, GANGA, BHISHMA, KRISHNA, DRAUPADI, ARJUNA, KARNA, YUDHISTHIRA, BHIMA, VIDURA, GANDHARI — each with its own OmniVoice `instruct` (voice design). See `docs/mahabharat-playlist-30.md` casting table.
+`tools/generate_voice_omnivoice.py` also retains the 12-speaker Mahabharat cast for future multi-voice episodes; see `docs/mahabharat-playlist-30.md`.
 
 ---
 
@@ -53,8 +41,8 @@ NARRATOR, SHANTANU, GANGA, BHISHMA, KRISHNA, DRAUPADI, ARJUNA, KARNA, YUDHISTHIR
 1. Install VoiceStudio (installer / DMG / brew — see repo README).
 2. Launch → Model Manager → download OmniVoice models.
 3. Voice Design → create 12 presets from casting table (or Voice Clone from a sample).
-4. Import `playlist/mahabharat-ep01/full/voice-script.txt` → assign voices per `[TAG]` → Narrate (batch) → Export WAV to `audio/mahabharat-ep01-full/`.
-5. Repeat for `short/voice-script.txt` → `audio/mahabharat-ep01-short/`.
+4. Import `playlist/mahabharat-ep01/full/voice-script.txt` → assign voices per `[TAG]` → Narrate (batch) → Export WAV to `audio/mahabharat-ep01-full-narrator/`.
+5. Repeat for `short/voice-script.txt` → `audio/mahabharat-ep01-short-narrator/`.
 
 ---
 
@@ -77,9 +65,9 @@ Same 8 images reused for Short (9:16 crop) + Full (16:9) — renderer crops/scal
 
 ---
 
-## 5. Why voice + render run on your PC (not this sandbox)
+## 5. Exact voice cloning (optional)
 
-This sandbox has no GPU and Hugging Face is blocked, so OmniVoice weights cannot download/run here. Everything else is ready: scripts, voice-scripts, scenes, storyboards, images, upgraded tools. Run steps 2–3 + brag render on your PC (NVIDIA GPU recommended for OmniVoice).
+The Short and Full renders can use the selected feminine narration available in Arena. Exact cloning from the Samudragupta WAV requires OmniVoice weights from Hugging Face and must run on a machine with model access; instructions are in `docs/mahabharat-samudragupta-voice.md`.
 
 ---
 
@@ -91,6 +79,7 @@ This sandbox has no GPU and Hugging Face is blocked, so OmniVoice weights cannot
 - [x] 8 images — `assets/mahabharat-ep01/`
 - [x] Continuous motion in renderer — `tools/make_video.py` (`motion` field)
 - [x] Multi-voice cast (12 speakers) — `tools/generate_voice_omnivoice.py`
-- [ ] Voice: OmniVoice CLI or VoiceStudio → `audio/mahabharat-ep01-{short,full}/`
-- [ ] Render: brag step → `video/mahabharat/ep01-{short,full}-hindi.mp4`
+- [x] Single selected feminine narrator approximation — WAVs in `audio/mahabharat-ep01-{short,full}-narrator/`
+- [x] Rendered Short + Full MP4s in `video/mahabharat/`
+- [ ] Optional: exact Samudragupta voice clone with OmniVoice
 - [ ] Upload: Playlist = Mahabharat Ke Ankahe Facts · Altered/synthetic: YES
