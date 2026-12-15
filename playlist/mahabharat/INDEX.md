@@ -1,0 +1,46 @@
+# Ancient India: The Epic of Mahabharat
+
+A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + one Full (16:9), Hindi narration, Devanagari captions, English upload descriptions.
+
+## Season 1: The Beginning of Mahabharat
+1. 🌊 The Untold Story of King Shantanu and Ganga
+2. 👑 The Birth of Devavrata: The Great Bhishma
+3. ⚔️ Bhishma's Terrible Oath
+4. 🏰 The Birth of Dhritarashtra, Pandu and Vidura
+5. 👶 The Birth of 100 Kauravas and 5 Pandavas
+6. 🏹 Dronacharya: The Guru of Great Warriors
+
+## Season 2: Rise of the Pandavas
+7. 🎯 Arjuna: The Greatest Archer of His Time
+8. 🔥 Ekalavya: The Forgotten Archer
+9. 👑 Karna: The Warrior Born With Divine Armour
+10. 🏹 Draupadi Swayamvar: Arjuna's Greatest Challenge
+11. 🏰 The Rise of Indraprastha
+12. 🎲 The Game of Dice That Changed Everything
+
+## Season 3: The Road to Kurukshetra
+13. 😢 Draupadi's Humiliation in the Royal Court
+14. 🌲 The 12 Years of Pandavas' Exile
+15. 🕵️ The Secret Year of the Pandavas
+16. 🕊️ Krishna's Final Peace Mission
+17. ⚔️ Why Did the Mahabharat War Begin?
+18. 🐚 The Bhagavad Gita: Krishna's Message to Arjuna
+
+## Season 4: The 18-Day Kurukshetra War
+19. 🏹 Day 1: The Greatest War Begins
+20. 🛡️ Bhishma: The Unstoppable Warrior
+21. 🔥 Abhimanyu and the Deadly Chakravyuha
+22. ⚔️ The Fall of Dronacharya
+23. 👑 Karna vs Arjuna: The Ultimate Battle
+24. 💔 The Tragic Death of Karna
+25. 🔥 Bhima vs Duryodhana: The Final Battle
+26. 🌑 Ashwatthama's Night Attack
+
+## Season 5: The End of an Era
+27. 👑 Yudhishthira Becomes King of Hastinapura
+28. 😢 Gandhari's Curse on Lord Krishna
+29. 🌊 The End of Krishna's Earthly Journey
+30. 🏔️ The Pandavas' Final Journey to Heaven
+
+## Status
+- Ep 1 (Shantanu & Ganga): scripts written; Short images + first 4 Full images generated; voice audition in progress.
