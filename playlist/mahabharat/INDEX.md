@@ -2,7 +2,7 @@
 
 A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + one Full (16:9), Hindi narration, Devanagari captions, English upload descriptions.
 
-**From Episode 2 onward:** apply the [playlist-wide creative standard](CREATIVE-GUIDELINES.md), including stronger stories, frequent shot changes and continuous zooming in and out. The same standard applies to future remasters.
+**From Episode 2 onward:** apply the [playlist-wide creative standard](CREATIVE-GUIDELINES.md), including stronger stories, frequent shot changes and continuous zooming in and out. The same standard applies to future remasters. From Episode 5, target 40–50-second Shorts and 2:00–2:30 Full episodes.
 
 ## Season 1: The Beginning of Mahabharat
 1. 🌊 The Untold Story of King Shantanu and Ganga
@@ -54,3 +54,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 3 English descriptions and chapters: `docs/mahabharat-ep3-upload-pack.md`.
 - Ep 4 (Dhritarashtra, Pandu & Vidura): Short and Full complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep4/three-brothers-short.mp4` and `video/mahabharat-ep4/three-brothers-full.mp4`.
 - Ep 4 English descriptions and chapters: `docs/mahabharat-ep4-upload-pack.md`.
+- Ep 5 (The Kauravas and Pandavas): Short 0:47.22 and Full 2:16.99 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep5/kauravas-pandavas-short.mp4` and `video/mahabharat-ep5/kauravas-pandavas-full.mp4`.
+- Ep 5 English descriptions and chapters: `docs/mahabharat-ep5-upload-pack.md`. Production and QA: `docs/mahabharat-ep5-render-notes.md`.

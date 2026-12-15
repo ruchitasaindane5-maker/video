@@ -1,0 +1,277 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-short/01-gandhari-vyasa.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/05-pandu-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-short/group-01.wav"
+      ],
+      "transcript": [
+        "एक ही वंश में सौ कौरव और पाँच पांडव कैसे जन्मे? इस जन्मकथा में है एक श्राप... और एक अद्भुत वरदान।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "दो परिवारों की जन्मकथा",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.75,
+          "text": "एक ही वंश में सौ कौरव और पाँच"
+        },
+        {
+          "start": 2.75,
+          "end": 4.5,
+          "text": "पांडव कैसे जन्मे?"
+        },
+        {
+          "start": 4.5,
+          "end": 7.125,
+          "text": "इस जन्मकथा में है एक श्राप..."
+        },
+        {
+          "start": 7.125,
+          "end": 9.0,
+          "text": "और एक अद्भुत वरदान।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-short/04-kunti-forest-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-short/02-kunti-and-child.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-short/03-madri-twins.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-short/group-02.wav"
+      ],
+      "transcript": [
+        "कुंती को पहले ही एक दिव्य मंत्र मिला था। पांडु के श्राप के बाद उससे युधिष्ठिर, भीम और अर्जुन जन्मे। कुंती ने मंत्र माद्री को दिया; माद्री से जुड़वाँ नकुल और सहदेव हुए।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पाँच पांडव",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.052,
+          "text": "कुंती को पहले ही एक दिव्य"
+        },
+        {
+          "start": 2.052,
+          "end": 4.412,
+          "text": "मंत्र मिला था। पांडु के श्राप"
+        },
+        {
+          "start": 4.412,
+          "end": 6.771,
+          "text": "के बाद उससे युधिष्ठिर, भीम और"
+        },
+        {
+          "start": 6.771,
+          "end": 9.131,
+          "text": "अर्जुन जन्मे। कुंती ने मंत्र"
+        },
+        {
+          "start": 9.131,
+          "end": 11.285,
+          "text": "माद्री को दिया; माद्री से"
+        },
+        {
+          "start": 11.285,
+          "end": 13.44,
+          "text": "जुड़वाँ नकुल और सहदेव हुए।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-short/01-gandhari-vyasa.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-short/05-vessels-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-short/06-royal-couple-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-short/group-03.wav"
+      ],
+      "transcript": [
+        "उधर गांधारी के वरदान की कथा में व्यास ने एक सौ एक भाग घी से भरे पात्रों में रखवाए। समय आने पर गांधारी के सौ पुत्र हुए और एक पुत्री हुई, जिसका नाम दुःशला था। सबसे बड़े पुत्र दुर्योधन थे।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "कौरव और दुःशला",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.262,
+          "text": "उधर गांधारी के वरदान की कथा"
+        },
+        {
+          "start": 2.262,
+          "end": 4.421,
+          "text": "में व्यास ने एक सौ एक भाग घी"
+        },
+        {
+          "start": 4.421,
+          "end": 6.477,
+          "text": "से भरे पात्रों में रखवाए।"
+        },
+        {
+          "start": 6.477,
+          "end": 8.431,
+          "text": "समय आने पर गांधारी के सौ"
+        },
+        {
+          "start": 8.431,
+          "end": 10.59,
+          "text": "पुत्र हुए और एक पुत्री हुई,"
+        },
+        {
+          "start": 10.59,
+          "end": 12.235,
+          "text": "जिसका नाम दुःशला था।"
+        },
+        {
+          "start": 12.235,
+          "end": 14.6,
+          "text": "सबसे बड़े पुत्र दुर्योधन थे।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-short/08-kunti-five-sons-corrected.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-short/09-palace-childhood-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-short/group-04.wav"
+      ],
+      "transcript": [
+        "जब पांडव हस्तिनापुर पहुँचे, ये चचेरे भाई एक ही महल में पले। क्या वे हमेशा साथ रह पाएँगे?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "हस्तिनापुर का भविष्य",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.75,
+          "text": "जब पांडव हस्तिनापुर पहुँचे, ये"
+        },
+        {
+          "start": 2.75,
+          "end": 5.06,
+          "text": "चचेरे भाई एक ही महल में पले।"
+        },
+        {
+          "start": 5.06,
+          "end": 7.48,
+          "text": "क्या वे हमेशा साथ रह पाएँगे?"
+        }
+      ]
+    }
+  ]
+}

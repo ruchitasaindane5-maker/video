@@ -1,0 +1,585 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/01-gandhari-dhritarashtra.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/07-kunti-five-sons.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-01.wav"
+      ],
+      "transcript": [
+        "एक ही कुल में जन्मे सौ भाई... और दूसरी ओर पाँच पांडव। आगे चलकर ये चचेरे भाई आमने-सामने होंगे। लेकिन उनकी जन्मकथा में छिपा है एक श्राप, एक मंत्र और एक असाधारण वरदान।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "एक वंश, दो परिवार",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.489,
+          "text": "एक ही कुल में जन्मे सौ भाई... और दूसरी ओर"
+        },
+        {
+          "start": 3.489,
+          "end": 6.618,
+          "text": "पाँच पांडव। आगे चलकर ये चचेरे भाई"
+        },
+        {
+          "start": 6.618,
+          "end": 10.708,
+          "text": "आमने-सामने होंगे। लेकिन उनकी जन्मकथा में"
+        },
+        {
+          "start": 10.708,
+          "end": 15.04,
+          "text": "छिपा है एक श्राप, एक मंत्र और एक असाधारण वरदान।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/03-pandu-kunti-madri.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/02-pandu-forest.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/09-deer-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/10-pandu-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-02.wav"
+      ],
+      "transcript": [
+        "राजा पांडु की दो पत्नियाँ थीं, कुंती और माद्री। वन में शिकार करते हुए पांडु ने अनजाने में मृग रूप धरे एक ऋषि पर बाण चलाया। मृत्यु से पहले ऋषि ने श्राप दिया: पत्नी से दांपत्य संबंध बनाते ही पांडु के प्राण चले जाएँगे। पांडु ने राजजीवन छोड़ दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पांडु का श्राप",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.335,
+          "text": "राजा पांडु की दो पत्नियाँ थीं, कुंती और"
+        },
+        {
+          "start": 3.335,
+          "end": 6.562,
+          "text": "माद्री। वन में शिकार करते हुए पांडु ने"
+        },
+        {
+          "start": 6.562,
+          "end": 9.575,
+          "text": "अनजाने में मृग रूप धरे एक ऋषि पर बाण"
+        },
+        {
+          "start": 9.575,
+          "end": 13.017,
+          "text": "चलाया। मृत्यु से पहले ऋषि ने श्राप दिया:"
+        },
+        {
+          "start": 13.017,
+          "end": 16.567,
+          "text": "पत्नी से दांपत्य संबंध बनाते ही पांडु के"
+        },
+        {
+          "start": 16.567,
+          "end": 20.44,
+          "text": "प्राण चले जाएँगे। पांडु ने राजजीवन छोड़ दिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/11-kunti-pandu-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/04-kunti-and-child.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/03-pandu-kunti-madri.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/05-madri-twins.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-03.wav"
+      ],
+      "transcript": [
+        "कुंती को ऋषि दुर्वासा से एक मंत्र मिला था, जिससे वे देवताओं का आह्वान कर सकती थीं। पांडु के आग्रह पर कुंती ने धर्म, वायु और इंद्र का आह्वान किया। उनसे युधिष्ठिर, भीम और अर्जुन जन्मे। कुंती ने मंत्र माद्री को दिया। माद्री ने अश्विनी कुमारों का आह्वान किया और जुड़वाँ नकुल-सहदेव जन्मे। ये पाँचों पांडव कहलाए।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पाँच पांडवों का जन्म",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.204,
+          "text": "कुंती को ऋषि दुर्वासा से एक मंत्र मिला था,"
+        },
+        {
+          "start": 3.204,
+          "end": 6.214,
+          "text": "जिससे वे देवताओं का आह्वान कर सकती थीं।"
+        },
+        {
+          "start": 6.214,
+          "end": 9.224,
+          "text": "पांडु के आग्रह पर कुंती ने धर्म, वायु और"
+        },
+        {
+          "start": 9.224,
+          "end": 12.428,
+          "text": "इंद्र का आह्वान किया। उनसे युधिष्ठिर, भीम"
+        },
+        {
+          "start": 12.428,
+          "end": 15.632,
+          "text": "और अर्जुन जन्मे। कुंती ने मंत्र माद्री को"
+        },
+        {
+          "start": 15.632,
+          "end": 18.934,
+          "text": "दिया। माद्री ने अश्विनी कुमारों का आह्वान"
+        },
+        {
+          "start": 18.934,
+          "end": 21.652,
+          "text": "किया और जुड़वाँ नकुल-सहदेव जन्मे।"
+        },
+        {
+          "start": 21.652,
+          "end": 23.4,
+          "text": "ये पाँचों पांडव कहलाए।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/01-gandhari-dhritarashtra.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/12-gandhari-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/08-vessels-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/06-vyasa-gandhari-vessels.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-04.wav",
+        "audio/mahabharat-ep5-full/vyasa-dialogue.wav"
+      ],
+      "transcript": [
+        "उधर हस्तिनापुर में गांधारी को व्यास से सौ पुत्रों का वर मिला था। लंबे इंतजार के बाद भी उनका पुत्र पैदा नहीं हुआ। अंत में एक मांसपिंड निकला। दुखी गांधारी के सामने ऋषि व्यास आए।",
+        "पुत्री, धैर्य रखो। इस आशा को अभी समाप्त मत समझो।"
+      ],
+      "speakers": [
+        "",
+        "व्यास"
+      ],
+      "text": "गांधारी की प्रतीक्षा",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.703,
+          "text": "उधर हस्तिनापुर में गांधारी को व्यास से सौ"
+        },
+        {
+          "start": 3.703,
+          "end": 7.188,
+          "text": "पुत्रों का वर मिला था। लंबे इंतजार के बाद"
+        },
+        {
+          "start": 7.188,
+          "end": 9.584,
+          "text": "भी उनका पुत्र पैदा नहीं हुआ।"
+        },
+        {
+          "start": 9.584,
+          "end": 11.871,
+          "text": "अंत में एक मांसपिंड निकला।"
+        },
+        {
+          "start": 11.871,
+          "end": 14.92,
+          "text": "दुखी गांधारी के सामने ऋषि व्यास आए।"
+        },
+        {
+          "start": 15.32,
+          "end": 21.369,
+          "text": "व्यास: पुत्री, धैर्य रखो। इस आशा को अभी समाप्त मत समझो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/08-vessels-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/06-vyasa-gandhari-vessels.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/01-gandhari-dhritarashtra.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-05.wav"
+      ],
+      "transcript": [
+        "कथा कहती है, व्यास ने उस पिंड के एक सौ एक भाग करके घी भरे पात्रों में रखवाए। समय आने पर गांधारी के सौ पुत्र हुए और एक पुत्री हुई, जिसका नाम दुःशला था। सबसे बड़े पुत्र दुर्योधन थे। गांधारी के ये सौ पुत्र कौरव कहलाए।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "सौ पुत्र और दुःशला",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.534,
+          "text": "कथा कहती है, व्यास ने उस पिंड के एक सौ एक"
+        },
+        {
+          "start": 3.534,
+          "end": 6.714,
+          "text": "भाग करके घी भरे पात्रों में रखवाए।"
+        },
+        {
+          "start": 6.714,
+          "end": 10.366,
+          "text": "समय आने पर गांधारी के सौ पुत्र हुए और एक"
+        },
+        {
+          "start": 10.366,
+          "end": 13.31,
+          "text": "पुत्री हुई, जिसका नाम दुःशला था।"
+        },
+        {
+          "start": 13.31,
+          "end": 16.02,
+          "text": "सबसे बड़े पुत्र दुर्योधन थे।"
+        },
+        {
+          "start": 16.02,
+          "end": 19.2,
+          "text": "गांधारी के ये सौ पुत्र कौरव कहलाए।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/04-kunti-and-child.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/12-gandhari-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/chronology.wav"
+      ],
+      "transcript": [
+        "पांडवों में सबसे बड़े युधिष्ठिर थे। एक वर्णन के अनुसार, भीम और दुर्योधन का जन्म एक ही दिन हुआ था।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पांडव और कौरव",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.031,
+          "text": "पांडवों में सबसे बड़े युधिष्ठिर थे।"
+        },
+        {
+          "start": 3.031,
+          "end": 6.167,
+          "text": "एक वर्णन के अनुसार, भीम और दुर्योधन का"
+        },
+        {
+          "start": 6.167,
+          "end": 7.84,
+          "text": "जन्म एक ही दिन हुआ था।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/03-pandu-kunti-madri.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/13-forest-absence.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/forest-bridge.wav"
+      ],
+      "transcript": [
+        "पर वन की शांति अधिक दिन न रही। एक दिन पांडु का श्राप सच हुआ और परिवार पर गहरा दुख टूट पड़ा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "वन में दुख",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.562,
+          "text": "पर वन की शांति अधिक दिन न रही।"
+        },
+        {
+          "start": 2.562,
+          "end": 6.289,
+          "text": "एक दिन पांडु का श्राप सच हुआ और परिवार पर"
+        },
+        {
+          "start": 6.289,
+          "end": 7.92,
+          "text": "गहरा दुख टूट पड़ा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/07-kunti-five-sons.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/14-palace-childhood.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep5-full/group-06.wav"
+      ],
+      "transcript": [
+        "पांडु और माद्री के निधन के बाद कुंती पाँचों बच्चों के साथ हस्तिनापुर पहुँचीं। कौरवों और पांडवों का बचपन एक ही राजमहल में बीता। आगे इन्हें अस्त्र-शस्त्र सिखाने आएँगे एक असाधारण गुरु। अगला भाग: द्रोणाचार्य।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "हस्तिनापुर में नया अध्याय",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.914,
+          "text": "पांडु और माद्री के निधन के बाद कुंती"
+        },
+        {
+          "start": 2.914,
+          "end": 6.33,
+          "text": "पाँचों बच्चों के साथ हस्तिनापुर पहुँचीं।"
+        },
+        {
+          "start": 6.33,
+          "end": 9.747,
+          "text": "कौरवों और पांडवों का बचपन एक ही राजमहल में"
+        },
+        {
+          "start": 9.747,
+          "end": 12.962,
+          "text": "बीता। आगे इन्हें अस्त्र-शस्त्र सिखाने"
+        },
+        {
+          "start": 12.962,
+          "end": 16.68,
+          "text": "आएँगे एक असाधारण गुरु। अगला भाग: द्रोणाचार्य।"
+        }
+      ]
+    }
+  ]
+}
