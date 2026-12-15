@@ -1,0 +1,532 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/01-drona-portrait-corrected.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/06-drona-teaches.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/14-teaching-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "एक गुरु जिन्होंने कौरवों और पांडवों को अस्त्र-विद्या सिखाई। लेकिन उनके हृदय में एक पुराने मित्र का दिया हुआ घाव भी था। कौन थे द्रोणाचार्य? और एक शिष्य में उन्होंने क्या खास देखा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "एक गुरु, एक पुराना घाव",
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.037,
+          "text": "एक गुरु जिन्होंने कौरवों और पांडवों को"
+        },
+        {
+          "start": 3.037,
+          "end": 6.264,
+          "text": "अस्त्र-विद्या सिखाई। लेकिन उनके हृदय में"
+        },
+        {
+          "start": 6.264,
+          "end": 9.017,
+          "text": "एक पुराने मित्र का दिया हुआ घाव भी था।"
+        },
+        {
+          "start": 9.017,
+          "end": 11.674,
+          "text": "कौन थे द्रोणाचार्य? और एक शिष्य में"
+        },
+        {
+          "start": 11.674,
+          "end": 13.478,
+          "text": "उन्होंने क्या खास देखा?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/02-young-friends.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/09-friends-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/03-drona-family.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/18-father-son-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-02-paced.wav"
+      ],
+      "transcript": [
+        "द्रोण और पांचाल के राजकुमार द्रुपद बचपन में साथ पढ़े थे। द्रुपद ने मित्रता में अपना सुख और राज्य बाँटने का वचन दिया। समय बीता। द्रुपद राजा बने, और द्रोण पत्नी कृपी तथा बेटे अश्वत्थामा के साथ कठिनाई में रहने लगे। छोटे अश्वत्थामा को दूध दिलाना भी मुश्किल हो गया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "मित्रता और कठिनाई",
+      "hold": 0.35,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.409,
+          "text": "द्रोण और पांचाल के राजकुमार द्रुपद बचपन"
+        },
+        {
+          "start": 3.409,
+          "end": 6.508,
+          "text": "में साथ पढ़े थे। द्रुपद ने मित्रता में"
+        },
+        {
+          "start": 6.508,
+          "end": 9.503,
+          "text": "अपना सुख और राज्य बाँटने का वचन दिया।"
+        },
+        {
+          "start": 9.503,
+          "end": 12.292,
+          "text": "समय बीता। द्रुपद राजा बने, और द्रोण"
+        },
+        {
+          "start": 12.292,
+          "end": 15.495,
+          "text": "पत्नी कृपी तथा बेटे अश्वत्थामा के साथ"
+        },
+        {
+          "start": 15.495,
+          "end": 18.8,
+          "text": "कठिनाई में रहने लगे। छोटे अश्वत्थामा को"
+        },
+        {
+          "start": 18.8,
+          "end": 21.176,
+          "text": "दूध दिलाना भी मुश्किल हो गया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/04-drupada-court.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/11-drupada-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/12-drona-court-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/17-drona-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-03-paced.wav"
+      ],
+      "transcript": [
+        "द्रोण पुराने मित्र से सहायता की आशा लेकर पहुँचे। मगर राजा द्रुपद ने कहा कि धनवान और निर्धन बराबर के मित्र नहीं हो सकते। बरसों पुरानी दोस्ती एक पल में टूट गई। अपमान से आहत द्रोण ने एक दिन द्रुपद का सामना करने का संकल्प लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "टूटा वचन",
+      "hold": 0.55,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.614,
+          "text": "द्रोण पुराने मित्र से सहायता की आशा लेकर"
+        },
+        {
+          "start": 3.614,
+          "end": 7.228,
+          "text": "पहुँचे। मगर राजा द्रुपद ने कहा कि धनवान और"
+        },
+        {
+          "start": 7.228,
+          "end": 10.294,
+          "text": "निर्धन बराबर के मित्र नहीं हो सकते।"
+        },
+        {
+          "start": 10.294,
+          "end": 13.47,
+          "text": "बरसों पुरानी दोस्ती एक पल में टूट गई।"
+        },
+        {
+          "start": 13.47,
+          "end": 16.755,
+          "text": "अपमान से आहत द्रोण ने एक दिन द्रुपद का"
+        },
+        {
+          "start": 16.755,
+          "end": 19.055,
+          "text": "सामना करने का संकल्प लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-full/14-palace-childhood.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/05-drona-well.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/13-well-detail.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/15-bhishma-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-04-paced.wav"
+      ],
+      "transcript": [
+        "हस्तिनापुर के राजकुमारों की गेंद एक कुएँ में गिर गई। वे उसे निकाल नहीं पा रहे थे। वहाँ पहुँचे द्रोण ने अपनी अंगूठी भी कुएँ में डाल दी। कथा कहती है, तिनकों की कड़ी से उन्होंने गेंद और एक बाण से अंगूठी बाहर निकाली। राजकुमारों ने भीष्म को यह कौशल बताया। भीष्म ने द्रोण को पहचान लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "कुएँ पर चमत्कार",
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.45,
+          "text": "हस्तिनापुर के राजकुमारों की गेंद एक कुएँ"
+        },
+        {
+          "start": 3.45,
+          "end": 6.393,
+          "text": "में गिर गई। वे उसे निकाल नहीं पा रहे थे।"
+        },
+        {
+          "start": 6.393,
+          "end": 9.741,
+          "text": "वहाँ पहुँचे द्रोण ने अपनी अंगूठी भी कुएँ"
+        },
+        {
+          "start": 9.741,
+          "end": 12.887,
+          "text": "में डाल दी। कथा कहती है, तिनकों की कड़ी से"
+        },
+        {
+          "start": 12.887,
+          "end": 16.033,
+          "text": "उन्होंने गेंद और एक बाण से अंगूठी बाहर"
+        },
+        {
+          "start": 16.033,
+          "end": 19.178,
+          "text": "निकाली। राजकुमारों ने भीष्म को यह कौशल"
+        },
+        {
+          "start": 19.178,
+          "end": 22.02,
+          "text": "बताया। भीष्म ने द्रोण को पहचान लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/06-drona-teaches.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/14-teaching-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/20-extinguished-lamp.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/08-arjuna-night-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/19-drona-arjuna-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/17-drona-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-05-paced.wav",
+        "audio/mahabharat-ep6-full/drona-dialogue-paced.wav"
+      ],
+      "transcript": [
+        "भीष्म के आग्रह पर द्रोण कौरवों और पांडवों के गुरु बने। अर्जुन का समर्पण उन्हें विशेष लगा। एक रात भोजन का दीपक बुझा, पर अर्जुन का हाथ फिर भी मुँह तक पहुँचा। इससे प्रेरित होकर वे अँधेरे में धनुर्विद्या का अभ्यास करने लगे। द्रोण ने धनुष की टंकार सुनी, शिष्य को गले लगाया और कहा:",
+        "अर्जुन, तुम्हारा अभ्यास ही तुम्हारी सबसे बड़ी शक्ति है।"
+      ],
+      "speakers": [
+        "",
+        "द्रोण"
+      ],
+      "text": "गुरु और समर्पित शिष्य",
+      "hold": 0.35,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.766,
+          "text": "भीष्म के आग्रह पर द्रोण कौरवों और पांडवों"
+        },
+        {
+          "start": 3.766,
+          "end": 7.531,
+          "text": "के गुरु बने। अर्जुन का समर्पण उन्हें विशेष"
+        },
+        {
+          "start": 7.531,
+          "end": 10.854,
+          "text": "लगा। एक रात भोजन का दीपक बुझा, पर अर्जुन"
+        },
+        {
+          "start": 10.854,
+          "end": 13.291,
+          "text": "का हाथ फिर भी मुँह तक पहुँचा।"
+        },
+        {
+          "start": 13.291,
+          "end": 16.17,
+          "text": "इससे प्रेरित होकर वे अँधेरे में"
+        },
+        {
+          "start": 16.17,
+          "end": 19.05,
+          "text": "धनुर्विद्या का अभ्यास करने लगे।"
+        },
+        {
+          "start": 19.05,
+          "end": 22.262,
+          "text": "द्रोण ने धनुष की टंकार सुनी, शिष्य को"
+        },
+        {
+          "start": 22.262,
+          "end": 23.812,
+          "text": "गले लगाया और कहा:"
+        },
+        {
+          "start": 24.212,
+          "end": 27.037,
+          "text": "द्रोण: अर्जुन, तुम्हारा अभ्यास ही तुम्हारी"
+        },
+        {
+          "start": 27.037,
+          "end": 28.45,
+          "text": "सबसे बड़ी शक्ति है।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/04-drupada-court.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/12-drona-court-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/06-drona-teaches.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/08-arjuna-night-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-full/group-06-paced.wav"
+      ],
+      "transcript": [
+        "शिक्षा आगे बढ़ी, पर द्रोण के हृदय में द्रुपद का अपमान भी जीवित था। वही अधूरा संकल्प एक दिन उनके शिष्यों के सामने गुरु-दक्षिणा बनकर आएगा। क्या गुरु का निजी घाव राजकुमारों को युद्ध की ओर ले जाएगा? और अर्जुन की साधना उन्हें कहाँ पहुँचाएगी? जानेंगे अगले भाग में।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "अधूरा संकल्प",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.864,
+          "text": "शिक्षा आगे बढ़ी, पर द्रोण के हृदय में"
+        },
+        {
+          "start": 2.864,
+          "end": 5.037,
+          "text": "द्रुपद का अपमान भी जीवित था।"
+        },
+        {
+          "start": 5.037,
+          "end": 8.198,
+          "text": "वही अधूरा संकल्प एक दिन उनके शिष्यों के"
+        },
+        {
+          "start": 8.198,
+          "end": 10.667,
+          "text": "सामने गुरु-दक्षिणा बनकर आएगा।"
+        },
+        {
+          "start": 10.667,
+          "end": 14.025,
+          "text": "क्या गुरु का निजी घाव राजकुमारों को युद्ध"
+        },
+        {
+          "start": 14.025,
+          "end": 17.185,
+          "text": "की ओर ले जाएगा? और अर्जुन की साधना उन्हें"
+        },
+        {
+          "start": 17.185,
+          "end": 20.148,
+          "text": "कहाँ पहुँचाएगी? जानेंगे अगले भाग में।"
+        }
+      ]
+    }
+  ]
+}

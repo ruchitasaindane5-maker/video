@@ -1,0 +1,251 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep5-short/09-palace-childhood-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/01-drona-well.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/03-well-detail.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-short/group-01.wav"
+      ],
+      "transcript": [
+        "हस्तिनापुर के राजकुमारों की गेंद एक कुएँ में गिर गई। सभी ने कोशिश की, मगर कोई सफल न हुआ। कथा कहती है, एक अजनबी ने तिनकों की कड़ी से गेंद निकाल दी। कौन थे वे, जिनका कौशल देख सब चकित रह गए?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "कुएँ का रहस्य",
+      "hold": 0.25,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.576,
+          "text": "हस्तिनापुर के राजकुमारों की"
+        },
+        {
+          "start": 2.576,
+          "end": 4.508,
+          "text": "गेंद एक कुएँ में गिर गई।"
+        },
+        {
+          "start": 4.508,
+          "end": 6.762,
+          "text": "सभी ने कोशिश की, मगर कोई सफल"
+        },
+        {
+          "start": 6.762,
+          "end": 8.909,
+          "text": "न हुआ। कथा कहती है, एक अजनबी"
+        },
+        {
+          "start": 8.909,
+          "end": 11.056,
+          "text": "ने तिनकों की कड़ी से गेंद"
+        },
+        {
+          "start": 11.056,
+          "end": 13.095,
+          "text": "निकाल दी। कौन थे वे, जिनका"
+        },
+        {
+          "start": 13.095,
+          "end": 14.92,
+          "text": "कौशल देख सब चकित रह गए?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-short/06-drona-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/04-friends-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/11-father-son-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/05-drupada-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-short/group-02.wav"
+      ],
+      "transcript": [
+        "वे थे द्रोणाचार्य। बचपन में उनके मित्र द्रुपद ने साथ निभाने का वचन दिया था। कठिनाई के समय द्रोण सहायता के लिए पहुँचे, पर राजा बन चुके द्रुपद ने मित्रता ठुकरा दी। यह अपमान द्रोण भूले नहीं।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "टूटी हुई मित्रता",
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.632,
+          "text": "वे थे द्रोणाचार्य।"
+        },
+        {
+          "start": 1.632,
+          "end": 4.242,
+          "text": "बचपन में उनके मित्र द्रुपद ने"
+        },
+        {
+          "start": 4.242,
+          "end": 6.417,
+          "text": "साथ निभाने का वचन दिया था।"
+        },
+        {
+          "start": 6.417,
+          "end": 9.028,
+          "text": "कठिनाई के समय द्रोण सहायता के"
+        },
+        {
+          "start": 9.028,
+          "end": 11.312,
+          "text": "लिए पहुँचे, पर राजा बन चुके"
+        },
+        {
+          "start": 11.312,
+          "end": 13.705,
+          "text": "द्रुपद ने मित्रता ठुकरा दी।"
+        },
+        {
+          "start": 13.705,
+          "end": 15.88,
+          "text": "यह अपमान द्रोण भूले नहीं।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-short/07-bhishma-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/02-drona-arjuna.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/06-drona-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep6-short/group-03.wav"
+      ],
+      "transcript": [
+        "भीष्म ने द्रोण को कौरवों और पांडवों का गुरु बनाया। अर्जुन का अभ्यास और समर्पण देखकर गुरु प्रभावित हुए। लेकिन द्रोण का पुराना संकल्प अब भी जीवित था। आगे क्या होगा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "कुरु राजकुमारों के गुरु",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "text": "भीष्म ने द्रोण को कौरवों और"
+        },
+        {
+          "start": 2.2,
+          "end": 4.0,
+          "text": "पांडवों का गुरु बनाया।"
+        },
+        {
+          "start": 4.0,
+          "end": 6.2,
+          "text": "अर्जुन का अभ्यास और समर्पण"
+        },
+        {
+          "start": 6.2,
+          "end": 8.2,
+          "text": "देखकर गुरु प्रभावित हुए।"
+        },
+        {
+          "start": 8.2,
+          "end": 10.6,
+          "text": "लेकिन द्रोण का पुराना संकल्प"
+        },
+        {
+          "start": 10.6,
+          "end": 12.8,
+          "text": "अब भी जीवित था। आगे क्या होगा?"
+        }
+      ]
+    }
+  ]
+}

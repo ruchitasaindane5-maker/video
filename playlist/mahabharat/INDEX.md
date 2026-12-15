@@ -56,3 +56,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 4 English descriptions and chapters: `docs/mahabharat-ep4-upload-pack.md`.
 - Ep 5 (The Kauravas and Pandavas): Short 0:47.22 and Full 2:16.99 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep5/kauravas-pandavas-short.mp4` and `video/mahabharat-ep5/kauravas-pandavas-full.mp4`.
 - Ep 5 English descriptions and chapters: `docs/mahabharat-ep5-upload-pack.md`. Production and QA: `docs/mahabharat-ep5-render-notes.md`.
+- Ep 6 (Dronacharya): Short 0:45.82 and Full 2:09.05 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep6/dronacharya-short.mp4` and `video/mahabharat-ep6/dronacharya-full.mp4`.
+- Ep 6 English descriptions and chapters: `docs/mahabharat-ep6-upload-pack.md`. Production and QA: `docs/mahabharat-ep6-render-notes.md`.
