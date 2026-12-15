@@ -1,0 +1,523 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-full/02-drona-refusal.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/03-clay-teacher.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/08-ekalavya-resolve.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/02-wooden-bird.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "जिस गुरु ने उसे अपना शिष्य नहीं बनाया, एक युवक ने उसी की मिट्टी की प्रतिमा बनाकर अभ्यास किया। फिर एक दिन गुरु ने उससे ऐसा मूल्य माँगा, जिसने उसकी धनुर्विद्या बदल दी। यह है एकलव्य की कहानी—अर्जुन की पक्षी-परीक्षा से पहले की कहानी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.032,
+          "text": "जिस गुरु ने उसे अपना शिष्य नहीं बनाया,"
+        },
+        {
+          "start": 3.032,
+          "end": 5.861,
+          "text": "एक युवक ने उसी की मिट्टी की प्रतिमा"
+        },
+        {
+          "start": 5.861,
+          "end": 8.791,
+          "text": "बनाकर अभ्यास किया। फिर एक दिन गुरु ने"
+        },
+        {
+          "start": 8.791,
+          "end": 11.419,
+          "text": "उससे ऐसा मूल्य माँगा, जिसने उसकी"
+        },
+        {
+          "start": 11.419,
+          "end": 14.248,
+          "text": "धनुर्विद्या बदल दी। यह है एकलव्य की"
+        },
+        {
+          "start": 14.248,
+          "end": 18.189,
+          "text": "कहानी—अर्जुन की पक्षी-परीक्षा से पहले की कहानी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-full/01-ekalavya-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/02-drona-refusal.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/03-princes-test.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/03-clay-teacher.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/04-forest-practice.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/10-ekalavya-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-full/group-02-paced.wav"
+      ],
+      "transcript": [
+        "एकलव्य, निषादराज हिरण्यधनु के पुत्र थे। वे धनुर्विद्या सीखने द्रोण के पास पहुँचे। कथा के इस रूप में द्रोण ने उन्हें निषाद समझकर और अपने राजकुमार शिष्यों का विचार कर स्वीकार नहीं किया। एकलव्य वन लौटे, द्रोण की मिट्टी की प्रतिमा बनाई और उसे गुरु मानकर अभ्यास करने लगे। लगातार साधना से उनके हाथों में अद्भुत गति और निशाने में कुशलता आ गई।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.33,
+          "text": "एकलव्य, निषादराज हिरण्यधनु के पुत्र थे।"
+        },
+        {
+          "start": 3.33,
+          "end": 6.243,
+          "text": "वे धनुर्विद्या सीखने द्रोण के पास"
+        },
+        {
+          "start": 6.243,
+          "end": 8.949,
+          "text": "पहुँचे। कथा के इस रूप में द्रोण ने"
+        },
+        {
+          "start": 8.949,
+          "end": 12.07,
+          "text": "उन्हें निषाद समझकर और अपने राजकुमार"
+        },
+        {
+          "start": 12.07,
+          "end": 15.296,
+          "text": "शिष्यों का विचार कर स्वीकार नहीं किया।"
+        },
+        {
+          "start": 15.296,
+          "end": 18.106,
+          "text": "एकलव्य वन लौटे, द्रोण की मिट्टी की"
+        },
+        {
+          "start": 18.106,
+          "end": 21.331,
+          "text": "प्रतिमा बनाई और उसे गुरु मानकर अभ्यास"
+        },
+        {
+          "start": 21.331,
+          "end": 24.661,
+          "text": "करने लगे। लगातार साधना से उनके हाथों में"
+        },
+        {
+          "start": 24.661,
+          "end": 27.679,
+          "text": "अद्भुत गति और निशाने में कुशलता आ गई।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/03-princes-test.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/05-forest-dog.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/12-practice-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/12-princes-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/06-princes-meet.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/14-archers-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-full/group-03-paced.wav"
+      ],
+      "transcript": [
+        "एक दिन राजकुमार शिकार के लिए वन आए। उनके साथ आया कुत्ता एकलव्य को देखकर भौंकने लगा। एकलव्य ने उसके खुले मुँह में सात तीर चलाए। कुत्ता राजकुमारों के पास लौटा तो वे उस अज्ञात धनुर्धर को खोजने लगे। मिलने पर एकलव्य ने स्वयं को द्रोण का शिष्य बताया, हालाँकि द्रोण ने उन्हें शिक्षा नहीं दी थी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.745,
+          "text": "एक दिन राजकुमार शिकार के लिए वन आए।"
+        },
+        {
+          "start": 2.745,
+          "end": 5.692,
+          "text": "उनके साथ आया कुत्ता एकलव्य को देखकर"
+        },
+        {
+          "start": 5.692,
+          "end": 8.945,
+          "text": "भौंकने लगा। एकलव्य ने उसके खुले मुँह में"
+        },
+        {
+          "start": 8.945,
+          "end": 12.096,
+          "text": "सात तीर चलाए। कुत्ता राजकुमारों के पास"
+        },
+        {
+          "start": 12.096,
+          "end": 15.146,
+          "text": "लौटा तो वे उस अज्ञात धनुर्धर को खोजने"
+        },
+        {
+          "start": 15.146,
+          "end": 18.195,
+          "text": "लगे। मिलने पर एकलव्य ने स्वयं को द्रोण"
+        },
+        {
+          "start": 18.195,
+          "end": 21.448,
+          "text": "का शिष्य बताया, हालाँकि द्रोण ने उन्हें"
+        },
+        {
+          "start": 21.448,
+          "end": 22.871,
+          "text": "शिक्षा नहीं दी थी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/03-princes-test.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/05-drona-question.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/01-arjuna-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/07-guru-demand.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/15-demand-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/18-drona-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-full/group-04-paced.wav",
+        "audio/mahabharat-ep8-full/drona-dialogue-paced.wav"
+      ],
+      "transcript": [
+        "पांडवों ने द्रोण को यह घटना बताई। अर्जुन ने गुरु को उनका वचन याद दिलाया कि उनका कोई शिष्य अर्जुन की बराबरी नहीं करेगा। तब द्रोण अर्जुन के साथ वन पहुँचे। एकलव्य ने सम्मान से उनका स्वागत किया और स्वयं को उनका शिष्य कहा। इस पर द्रोण ने गुरु-दक्षिणा माँगी:",
+        "यदि तुम मेरे शिष्य हो, तो मुझे अपने दाहिने हाथ का अंगूठा दो।"
+      ],
+      "speakers": [
+        "",
+        "द्रोण"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.713,
+          "text": "पांडवों ने द्रोण को यह घटना बताई।"
+        },
+        {
+          "start": 2.713,
+          "end": 6.051,
+          "text": "अर्जुन ने गुरु को उनका वचन याद दिलाया कि"
+        },
+        {
+          "start": 6.051,
+          "end": 9.181,
+          "text": "उनका कोई शिष्य अर्जुन की बराबरी नहीं"
+        },
+        {
+          "start": 9.181,
+          "end": 12.415,
+          "text": "करेगा। तब द्रोण अर्जुन के साथ वन पहुँचे।"
+        },
+        {
+          "start": 12.415,
+          "end": 15.753,
+          "text": "एकलव्य ने सम्मान से उनका स्वागत किया और"
+        },
+        {
+          "start": 15.753,
+          "end": 17.736,
+          "text": "स्वयं को उनका शिष्य कहा।"
+        },
+        {
+          "start": 17.736,
+          "end": 20.761,
+          "text": "इस पर द्रोण ने गुरु-दक्षिणा माँगी:"
+        },
+        {
+          "start": 21.161,
+          "end": 24.643,
+          "text": "द्रोण: यदि तुम मेरे शिष्य हो, तो मुझे अपने"
+        },
+        {
+          "start": 24.643,
+          "end": 27.093,
+          "text": "दाहिने हाथ का अंगूठा दो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-full/08-ekalavya-resolve.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/09-afterward.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/13-forest-absence.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/16-resolve-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/17-afterward-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-full/19-sunlit-river.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "एकलव्य ने अपने दाहिने हाथ का अंगूठा काटकर अर्पित कर दिया। इसके बाद भी उन्होंने बाकी उँगलियों से तीर चलाए, पर पहले जैसी फुर्ती नहीं रही। कुछ लोग एकलव्य को अटूट श्रद्धा का प्रतीक मानते हैं; कुछ इस माँग और शिक्षा तक असमान पहुँच पर सवाल उठाते हैं। यह कथा हमें सोचने को कहती है—ज्ञान के द्वार कौन खोलता है, और कौन बंद करता है? अगले भाग में समय को और पीछे ले चलेंगे—कुंती के पुत्र कर्ण के जन्म की ओर।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.883,
+          "text": "एकलव्य ने अपने दाहिने हाथ का अंगूठा"
+        },
+        {
+          "start": 2.883,
+          "end": 5.467,
+          "text": "काटकर अर्पित कर दिया। इसके बाद भी"
+        },
+        {
+          "start": 5.467,
+          "end": 8.549,
+          "text": "उन्होंने बाकी उँगलियों से तीर चलाए, पर"
+        },
+        {
+          "start": 8.549,
+          "end": 10.636,
+          "text": "पहले जैसी फुर्ती नहीं रही।"
+        },
+        {
+          "start": 10.636,
+          "end": 13.916,
+          "text": "कुछ लोग एकलव्य को अटूट श्रद्धा का प्रतीक"
+        },
+        {
+          "start": 13.916,
+          "end": 16.7,
+          "text": "मानते हैं; कुछ इस माँग और शिक्षा तक"
+        },
+        {
+          "start": 16.7,
+          "end": 19.085,
+          "text": "असमान पहुँच पर सवाल उठाते हैं।"
+        },
+        {
+          "start": 19.085,
+          "end": 21.968,
+          "text": "यह कथा हमें सोचने को कहती है—ज्ञान के"
+        },
+        {
+          "start": 21.968,
+          "end": 24.85,
+          "text": "द्वार कौन खोलता है, और कौन बंद करता है?"
+        },
+        {
+          "start": 24.85,
+          "end": 27.137,
+          "text": "अगले भाग में समय को और पीछे ले"
+        },
+        {
+          "start": 27.137,
+          "end": 30.318,
+          "text": "चलेंगे—कुंती के पुत्र कर्ण के जन्म की ओर।"
+        }
+      ]
+    }
+  ]
+}

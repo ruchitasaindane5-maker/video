@@ -60,3 +60,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 6 English descriptions and chapters: `docs/mahabharat-ep6-upload-pack.md`. Production and QA: `docs/mahabharat-ep6-render-notes.md`.
 - Ep 7 (Arjuna's test of focus): Short 0:47.36 and Full 2:03.64 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep7/arjuna-short.mp4` and `video/mahabharat-ep7/arjuna-full.mp4`.
 - Ep 7 English descriptions and chapters: `docs/mahabharat-ep7-upload-pack.md`. Production and QA: `docs/mahabharat-ep7-render-notes.md`.
+- Ep 8 (Ekalavya: The Forgotten Archer): Short 0:43.06 and Full 2:09.67 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep8/ekalavya-short.mp4` and `video/mahabharat-ep8/ekalavya-full.mp4`.
+- Ep 8 English descriptions and chapters: `docs/mahabharat-ep8-upload-pack.md`. Production and QA: `docs/mahabharat-ep8-render-notes.md`.

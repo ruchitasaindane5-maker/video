@@ -1,0 +1,242 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-short/02-drona-refusal.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/03-clay-statue.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/04-forest-practice.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-short/group-01-paced.wav"
+      ],
+      "transcript": [
+        "अर्जुन की परीक्षा से पहले, द्रोण ने एकलव्य को शिष्य नहीं बनाया। निषाद राजकुमार ने उन्हीं की मिट्टी की प्रतिमा को गुरु माना और वन में अकेले धनुर्विद्या का कठिन अभ्यास किया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.109,
+          "text": "अर्जुन की परीक्षा से पहले,"
+        },
+        {
+          "start": 2.109,
+          "end": 4.519,
+          "text": "द्रोण ने एकलव्य को शिष्य नहीं"
+        },
+        {
+          "start": 4.519,
+          "end": 6.527,
+          "text": "बनाया। निषाद राजकुमार ने"
+        },
+        {
+          "start": 6.527,
+          "end": 8.837,
+          "text": "उन्हीं की मिट्टी की प्रतिमा"
+        },
+        {
+          "start": 8.837,
+          "end": 11.046,
+          "text": "को गुरु माना और वन में अकेले"
+        },
+        {
+          "start": 11.046,
+          "end": 13.757,
+          "text": "धनुर्विद्या का कठिन अभ्यास किया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-short/04-arjuna-calm.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/02-drona-arjuna.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/05-guru-demand.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-short/group-02-paced.wav"
+      ],
+      "transcript": [
+        "जब राजकुमारों को उसकी कुशलता का पता चला, अर्जुन ने द्रोण को उनका वचन याद दिलाया। द्रोण वन पहुँचे और एकलव्य से गुरु-दक्षिणा में दाहिना अंगूठा माँगा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.404,
+          "text": "जब राजकुमारों को उसकी कुशलता"
+        },
+        {
+          "start": 2.404,
+          "end": 4.507,
+          "text": "का पता चला, अर्जुन ने द्रोण"
+        },
+        {
+          "start": 4.507,
+          "end": 6.31,
+          "text": "को उनका वचन याद दिलाया।"
+        },
+        {
+          "start": 6.31,
+          "end": 8.613,
+          "text": "द्रोण वन पहुँचे और एकलव्य से"
+        },
+        {
+          "start": 8.613,
+          "end": 10.716,
+          "text": "गुरु-दक्षिणा में दाहिना"
+        },
+        {
+          "start": 10.716,
+          "end": 11.818,
+          "text": "अंगूठा माँगा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-short/06-ekalavya-resolve.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/07-afterward.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/08-forest-bow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep8-short/09-forest-light.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep8-short/group-03-paced.wav"
+      ],
+      "transcript": [
+        "एकलव्य ने अंगूठा दे दिया, फिर बाकी उँगलियों से तीर चलाए; पर पहले जैसी फुर्ती नहीं रही। यह कथा श्रद्धा के साथ ज्ञान तक असमान पहुँच पर सवाल उठाती है। अगले भाग में, लौटेंगे कर्ण के जन्म की ओर।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.42,
+          "text": "एकलव्य ने अंगूठा दे दिया, फिर"
+        },
+        {
+          "start": 2.42,
+          "end": 4.944,
+          "text": "बाकी उँगलियों से तीर चलाए; पर"
+        },
+        {
+          "start": 4.944,
+          "end": 7.154,
+          "text": "पहले जैसी फुर्ती नहीं रही।"
+        },
+        {
+          "start": 7.154,
+          "end": 9.468,
+          "text": "यह कथा श्रद्धा के साथ ज्ञान"
+        },
+        {
+          "start": 9.468,
+          "end": 11.888,
+          "text": "तक असमान पहुँच पर सवाल उठाती"
+        },
+        {
+          "start": 11.888,
+          "end": 13.887,
+          "text": "है। अगले भाग में, लौटेंगे"
+        },
+        {
+          "start": 13.887,
+          "end": 15.359,
+          "text": "कर्ण के जन्म की ओर।"
+        }
+      ]
+    }
+  ]
+}
