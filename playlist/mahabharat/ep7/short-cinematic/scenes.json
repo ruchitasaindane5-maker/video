@@ -1,0 +1,263 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-short/06-guru-question.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/02-wooden-bird.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/03-guru-class.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-short/02-drona-arjuna.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-short/group-01.wav"
+      ],
+      "transcript": [
+        "गुरु द्रोण ने राजकुमारों को एक परीक्षा दी। पेड़ पर रखे नकली पक्षी को देखते हुए हर शिष्य से पूछा गया—तुम्हें क्या दिखाई देता है? बाकी सबने पेड़ और अपने साथियों को देखा। कोई भी गुरु को वह जवाब न दे सका, जिसकी उन्हें तलाश थी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.292,
+          "text": "गुरु द्रोण ने राजकुमारों को"
+        },
+        {
+          "start": 2.292,
+          "end": 4.285,
+          "text": "एक परीक्षा दी। पेड़ पर रखे"
+        },
+        {
+          "start": 4.285,
+          "end": 6.378,
+          "text": "नकली पक्षी को देखते हुए हर"
+        },
+        {
+          "start": 6.378,
+          "end": 8.47,
+          "text": "शिष्य से पूछा गया—तुम्हें"
+        },
+        {
+          "start": 8.47,
+          "end": 9.965,
+          "text": "क्या दिखाई देता है?"
+        },
+        {
+          "start": 9.965,
+          "end": 11.759,
+          "text": "बाकी सबने पेड़ और अपने"
+        },
+        {
+          "start": 11.759,
+          "end": 13.054,
+          "text": "साथियों को देखा।"
+        },
+        {
+          "start": 13.054,
+          "end": 15.047,
+          "text": "कोई भी गुरु को वह जवाब न दे"
+        },
+        {
+          "start": 15.047,
+          "end": 17.04,
+          "text": "सका, जिसकी उन्हें तलाश थी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-short/01-arjuna-aiming.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/02-wooden-bird.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/05-embrace.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-short/group-02.wav"
+      ],
+      "transcript": [
+        "जब अर्जुन की बारी आई, उन्होंने कहा कि उन्हें केवल पक्षी का सिर दिखाई दे रहा है। गुरु की आज्ञा मिलते ही तीर चला और निशाना लग गया। द्रोण ने अर्जुन को गले लगा लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.53,
+          "text": "जब अर्जुन की बारी आई,"
+        },
+        {
+          "start": 1.53,
+          "end": 3.729,
+          "text": "उन्होंने कहा कि उन्हें केवल"
+        },
+        {
+          "start": 3.729,
+          "end": 5.832,
+          "text": "पक्षी का सिर दिखाई दे रहा है।"
+        },
+        {
+          "start": 5.832,
+          "end": 7.84,
+          "text": "गुरु की आज्ञा मिलते ही तीर"
+        },
+        {
+          "start": 7.84,
+          "end": 9.37,
+          "text": "चला और निशाना लग गया।"
+        },
+        {
+          "start": 9.37,
+          "end": 11.76,
+          "text": "द्रोण ने अर्जुन को गले लगा लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-short/04-arjuna-calm.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/09-night-practice.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/07-forest-bow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-short/08-forest-hut.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-short/group-03.wav"
+      ],
+      "transcript": [
+        "अर्जुन की पहचान सिर्फ उनके धनुष से नहीं, निरंतर अभ्यास और एकाग्रता से बनी। पर इस परीक्षा से पहले, उसी शिक्षा-काल में वन का एक और धनुर्धर अपनी राह खोज रहा था—एकलव्य। उसकी कहानी अगले भाग में।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.46,
+          "text": "अर्जुन की पहचान सिर्फ उनके"
+        },
+        {
+          "start": 2.46,
+          "end": 4.921,
+          "text": "धनुष से नहीं, निरंतर अभ्यास"
+        },
+        {
+          "start": 4.921,
+          "end": 6.598,
+          "text": "और एकाग्रता से बनी।"
+        },
+        {
+          "start": 6.598,
+          "end": 8.835,
+          "text": "पर इस परीक्षा से पहले, उसी"
+        },
+        {
+          "start": 8.835,
+          "end": 11.184,
+          "text": "शिक्षा-काल में वन का एक और"
+        },
+        {
+          "start": 11.184,
+          "end": 13.42,
+          "text": "धनुर्धर अपनी राह खोज रहा"
+        },
+        {
+          "start": 13.42,
+          "end": 16.44,
+          "text": "था—एकलव्य। उसकी कहानी अगले भाग में।"
+        }
+      ]
+    }
+  ]
+}

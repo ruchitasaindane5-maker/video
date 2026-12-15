@@ -58,3 +58,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 5 English descriptions and chapters: `docs/mahabharat-ep5-upload-pack.md`. Production and QA: `docs/mahabharat-ep5-render-notes.md`.
 - Ep 6 (Dronacharya): Short 0:45.82 and Full 2:09.05 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep6/dronacharya-short.mp4` and `video/mahabharat-ep6/dronacharya-full.mp4`.
 - Ep 6 English descriptions and chapters: `docs/mahabharat-ep6-upload-pack.md`. Production and QA: `docs/mahabharat-ep6-render-notes.md`.
+- Ep 7 (Arjuna's test of focus): Short 0:47.36 and Full 2:03.64 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep7/arjuna-short.mp4` and `video/mahabharat-ep7/arjuna-full.mp4`.
+- Ep 7 English descriptions and chapters: `docs/mahabharat-ep7-upload-pack.md`. Production and QA: `docs/mahabharat-ep7-render-notes.md`.

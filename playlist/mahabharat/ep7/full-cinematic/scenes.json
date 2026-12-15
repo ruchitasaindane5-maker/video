@@ -1,0 +1,525 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/02-wooden-bird.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/03-princes-test.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/01-arjuna-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/05-drona-question.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "एक पेड़, एक नकली पक्षी और एक गुरु का प्रश्न। यह परीक्षा केवल तीर की नहीं, एकाग्रता की भी थी। हस्तिनापुर के राजकुमार धनुष ताने खड़े थे। लेकिन अर्जुन का उत्तर सबसे अलग था। आखिर उस क्षण द्रोण ने क्या देखा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.436,
+          "text": "एक पेड़, एक नकली पक्षी और एक गुरु का"
+        },
+        {
+          "start": 3.436,
+          "end": 7.0,
+          "text": "प्रश्न। यह परीक्षा केवल तीर की नहीं,"
+        },
+        {
+          "start": 7.0,
+          "end": 10.309,
+          "text": "एकाग्रता की भी थी। हस्तिनापुर के"
+        },
+        {
+          "start": 10.309,
+          "end": 13.109,
+          "text": "राजकुमार धनुष ताने खड़े थे।"
+        },
+        {
+          "start": 13.109,
+          "end": 16.545,
+          "text": "लेकिन अर्जुन का उत्तर सबसे अलग था।"
+        },
+        {
+          "start": 16.545,
+          "end": 19.726,
+          "text": "आखिर उस क्षण द्रोण ने क्या देखा?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/20-extinguished-lamp.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/08-arjuna-night-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-02-recap-paced.wav"
+      ],
+      "transcript": [
+        "एक रात भोजन का दीपक बुझा, पर अर्जुन का हाथ फिर भी मुँह तक पहुँचा। इससे प्रेरित होकर वे अँधेरे में धनुर्विद्या का अभ्यास करने लगे।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.945,
+          "text": "एक रात भोजन का दीपक बुझा, पर अर्जुन का"
+        },
+        {
+          "start": 2.945,
+          "end": 4.976,
+          "text": "हाथ फिर भी मुँह तक पहुँचा।"
+        },
+        {
+          "start": 4.976,
+          "end": 7.616,
+          "text": "इससे प्रेरित होकर वे अँधेरे में"
+        },
+        {
+          "start": 7.616,
+          "end": 10.256,
+          "text": "धनुर्विद्या का अभ्यास करने लगे।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/03-princes-test.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/10-bird-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/12-princes-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/06-drona-teaches.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-03-source-edited-paced.wav"
+      ],
+      "transcript": [
+        "शिक्षा पूरी होने पर द्रोण ने एक पेड़ की ऊँची डाल पर कृत्रिम पक्षी रखवाया। उन्होंने शिष्यों से कहा कि आदेश मिलने पर पक्षी के सिर को निशाना बनाना है। सबसे पहले युधिष्ठिर आए। प्रश्न पर उन्होंने पेड़, पक्षी और भाइयों—सबको देखने की बात कही।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.936,
+          "text": "शिक्षा पूरी होने पर द्रोण ने एक पेड़ की"
+        },
+        {
+          "start": 2.936,
+          "end": 5.493,
+          "text": "ऊँची डाल पर कृत्रिम पक्षी रखवाया।"
+        },
+        {
+          "start": 5.493,
+          "end": 8.618,
+          "text": "उन्होंने शिष्यों से कहा कि आदेश मिलने पर"
+        },
+        {
+          "start": 8.618,
+          "end": 10.985,
+          "text": "पक्षी के सिर को निशाना बनाना है।"
+        },
+        {
+          "start": 10.985,
+          "end": 12.785,
+          "text": "सबसे पहले युधिष्ठिर आए।"
+        },
+        {
+          "start": 12.785,
+          "end": 15.341,
+          "text": "प्रश्न पर उन्होंने पेड़, पक्षी और"
+        },
+        {
+          "start": 15.341,
+          "end": 17.52,
+          "text": "भाइयों—सबको देखने की बात कही।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/12-princes-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/13-question-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/01-arjuna-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/11-archer-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/05-drona-question.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-04-paced.wav",
+        "audio/mahabharat-ep7-full/drona-dialogue-paced-gain.wav"
+      ],
+      "transcript": [
+        "द्रोण ने उन्हें तीर चलाने से रोक दिया। एक-एक करके बाकी राजकुमारों ने भी आसपास की चीज़ें देखीं और उन्हें भी अलग खड़ा कर दिया गया। फिर अर्जुन आगे आए। उन्होंने धनुष उठाया, लक्ष्य पर दृष्टि टिकाई और गुरु के आदेश की प्रतीक्षा करने लगे। द्रोण ने पूछा:",
+        "अर्जुन, तुम्हें क्या दिखाई देता है?"
+      ],
+      "speakers": [
+        "",
+        "द्रोण"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.034,
+          "text": "द्रोण ने उन्हें तीर चलाने से रोक दिया।"
+        },
+        {
+          "start": 3.034,
+          "end": 6.27,
+          "text": "एक-एक करके बाकी राजकुमारों ने भी आसपास"
+        },
+        {
+          "start": 6.27,
+          "end": 9.506,
+          "text": "की चीज़ें देखीं और उन्हें भी अलग खड़ा कर"
+        },
+        {
+          "start": 9.506,
+          "end": 11.629,
+          "text": "दिया गया। फिर अर्जुन आगे आए।"
+        },
+        {
+          "start": 11.629,
+          "end": 14.764,
+          "text": "उन्होंने धनुष उठाया, लक्ष्य पर दृष्टि"
+        },
+        {
+          "start": 14.764,
+          "end": 18.0,
+          "text": "टिकाई और गुरु के आदेश की प्रतीक्षा करने"
+        },
+        {
+          "start": 18.0,
+          "end": 19.517,
+          "text": "लगे। द्रोण ने पूछा:"
+        },
+        {
+          "start": 19.917,
+          "end": 22.677,
+          "text": "द्रोण: अर्जुन, तुम्हें क्या दिखाई देता है?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/02-wooden-bird.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/10-bird-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/04-arjuna-aiming.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/06-guru-embrace.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "अर्जुन ने कहा कि उन्हें पेड़ या गुरु नहीं, केवल पक्षी दिखाई देता है। फिर उन्होंने बताया कि वे सिर्फ उसका सिर देख पा रहे हैं। द्रोण ने बाण चलाने को कहा। अर्जुन का तीर लक्ष्य पर लगा और नकली पक्षी का सिर नीचे गिर पड़ा। प्रसन्न गुरु ने शिष्य को गले लगा लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.851,
+          "text": "अर्जुन ने कहा कि उन्हें पेड़ या गुरु"
+        },
+        {
+          "start": 2.851,
+          "end": 5.21,
+          "text": "नहीं, केवल पक्षी दिखाई देता है।"
+        },
+        {
+          "start": 5.21,
+          "end": 8.356,
+          "text": "फिर उन्होंने बताया कि वे सिर्फ उसका सिर"
+        },
+        {
+          "start": 8.356,
+          "end": 11.109,
+          "text": "देख पा रहे हैं। द्रोण ने बाण चलाने को"
+        },
+        {
+          "start": 11.109,
+          "end": 14.157,
+          "text": "कहा। अर्जुन का तीर लक्ष्य पर लगा और नकली"
+        },
+        {
+          "start": 14.157,
+          "end": 16.221,
+          "text": "पक्षी का सिर नीचे गिर पड़ा।"
+        },
+        {
+          "start": 16.221,
+          "end": 19.17,
+          "text": "प्रसन्न गुरु ने शिष्य को गले लगा लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/07-river-rescue.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/11-archer-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/08-weapon-lesson.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/16-warning-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep5-full/13-forest-absence.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep7-full/17-forest-bow.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep7-full/group-06-paced.wav"
+      ],
+      "transcript": [
+        "कुछ समय बाद गंगा में एक मगर ने द्रोण को पकड़ लिया। अर्जुन ने तुरंत बाण चलाकर गुरु को छुड़ाया। द्रोण ने उन्हें ब्रह्मशिर अस्त्र की विद्या दी और उसे मनुष्यों पर न चलाने की चेतावनी दी। यह केवल शक्ति नहीं, उसके संयम की भी सीख थी। पर इस परीक्षा से पहले, उसी शिक्षा-काल में वन का एक और धनुर्धर अपनी राह खोज रहा था—एकलव्य। उसकी कहानी अगले भाग में।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.443,
+          "text": "कुछ समय बाद गंगा में एक मगर ने द्रोण को"
+        },
+        {
+          "start": 3.443,
+          "end": 6.771,
+          "text": "पकड़ लिया। अर्जुन ने तुरंत बाण चलाकर"
+        },
+        {
+          "start": 6.771,
+          "end": 9.755,
+          "text": "गुरु को छुड़ाया। द्रोण ने उन्हें"
+        },
+        {
+          "start": 9.755,
+          "end": 13.198,
+          "text": "ब्रह्मशिर अस्त्र की विद्या दी और उसे"
+        },
+        {
+          "start": 13.198,
+          "end": 16.296,
+          "text": "मनुष्यों पर न चलाने की चेतावनी दी।"
+        },
+        {
+          "start": 16.296,
+          "end": 19.739,
+          "text": "यह केवल शक्ति नहीं, उसके संयम की भी सीख"
+        },
+        {
+          "start": 19.739,
+          "end": 22.264,
+          "text": "थी। पर इस परीक्षा से पहले, उसी"
+        },
+        {
+          "start": 22.264,
+          "end": 25.936,
+          "text": "शिक्षा-काल में वन का एक और धनुर्धर अपनी"
+        },
+        {
+          "start": 25.936,
+          "end": 27.887,
+          "text": "राह खोज रहा था—एकलव्य।"
+        },
+        {
+          "start": 27.887,
+          "end": 30.068,
+          "text": "उसकी कहानी अगले भाग में।"
+        }
+      ]
+    }
+  ]
+}
