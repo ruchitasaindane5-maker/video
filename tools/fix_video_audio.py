@@ -36,7 +36,7 @@ def rebuild(video, voice, bed, music_gain, loudness):
         "equalizer=f=2800:width_type=o:width=1.4:g=1.5,"
         f"alimiter=limit=0.95,apad=whole_dur={dur:.3f}[voice];"
         f"[2:a]aresample=48000,volume={music_gain},lowpass=f=1700,"
-        "afade=t=in:st=0:d=2.0[mus];"
+        f"afade=t=in:st=0:d=2.0,afade=t=out:st={max(0.0, dur-2.0):.3f}:d=2.0[mus];"
         "[voice][mus]amix=inputs=2:duration=first:normalize=0,"
         f"loudnorm=I={loudness}:TP=-1.5:LRA=11[a]"
     )

@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """
-Render a scenes.json (see playlist/<ep>/scenes.json) to an MP4 —
-the /brag "composition" step for headless environments.
+Render a scenes.json to an MP4 with the repository's headless,
+Brag-inspired composition workflow (this does not invoke the Brag CLI).
 
-Each scene: Ken Burns zoom on the still image + a PIL-rendered caption
-bar (Cinzel-style gold-on-dark) + the scene's Hinglish audio
-(NARRATOR/HARISENA/HISTORIAN from OmniVoice or previews), fades, then
-concat of all scenes.
+A narration scene can contain one image or several timed shots; each shot
+supports continuous pan and optional zoom-in/zoom-out motion. FFmpeg draws
+the caption text using HarfBuzz, then the narrated scenes are concatenated.
 
 Usage:
     python tools/make_video.py --scenes playlist/short/scenes.json \
@@ -176,14 +175,51 @@ def caption_filter(scene, idx, W, H, workdir: Path, dur: float) -> str:
     return ";".join(filters)
 
 
+def partition_frames(frames: int, count: int) -> list[int]:
+    """Split a scene into near-equal shots without losing a single frame."""
+    if count < 1 or count > frames:
+        raise ValueError("there must be at least one frame per shot")
+    base, remainder = divmod(frames, count)
+    return [base + (1 if i < remainder else 0) for i in range(count)]
+
+
+def motion_expressions(fx: dict, frames: int) -> tuple[str, str, str]:
+    """Return FFmpeg zoom/pan expressions, optionally oscillating both ways."""
+    if frames < 1:
+        raise ValueError("frames must be positive")
+    if not fx.get("continuous"):
+        return "min(zoom+0.0011,1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    zoom = max(0.01, min(0.20, float(fx.get("zoom", 0.10))))
+    drift = max(0.0, min(0.015, float(fx.get("drift", 0.008))))
+    mode = fx.get("mode", "linear")
+    if mode == "oscillate":
+        cycles = max(1.0, min(3.0, float(fx.get("cycles", 1.0))))
+        phase = float(fx.get("phase", 0.0)) % (2 * np.pi)
+        z = f"1.04+{zoom}*(0.5-0.5*cos(2*PI*{cycles}*on/{frames}+{phase:.6f}))"
+    elif mode == "linear":
+        z = f"1.04+{zoom}*on/{frames}"
+    else:
+        raise ValueError(f"unknown continuous motion mode {mode!r}")
+    x = f"iw/2-(iw/zoom/2)+iw*{drift}*sin(2*PI*on/{frames})"
+    y = f"ih/2-(ih/zoom/2)+ih*{drift/2}*cos(2*PI*on/{frames})"
+    return z, x, y
+
+
 def render_scene(idx, scene, W, H, fps, workdir: Path, crf=20, preset="fast"):
-    image = Path(scene["image"])
+    # Optional multiple moving shots allow image changes while one continuous
+    # narration clip plays, rather than freezing one picture for the clip.
+    shots = scene.get("shots")
+    if shots is None:
+        shots = [{"image": scene["image"]}]
+    if not isinstance(shots, list) or not shots:
+        raise ValueError(f"scene {idx}: shots must be a nonempty list")
+    for shot in shots:
+        if not Path(shot["image"]).is_file():
+            sys.exit(f"Missing image: {shot['image']}")
     audio_files = [Path(f) for f in scene["audio"]]
     for f in audio_files:
         if not f.exists():
             sys.exit(f"Missing audio file: {f}")
-    if not image.exists():
-        sys.exit(f"Missing image: {image}")
 
     # build scene audio wav
     audio, sr = load_scene_audio([str(f) for f in audio_files])
@@ -201,35 +237,53 @@ def render_scene(idx, scene, W, H, fps, workdir: Path, crf=20, preset="fast"):
 
     captions = caption_filter(scene, idx, W, H, workdir, dur)
 
-    # The optional continuous-motion mode advances for the entire scene,
-    # unlike the legacy zoom which reaches its limit after a few seconds.
-    fx = scene.get("fx", {})
-    if fx.get("continuous"):
-        zoom = max(0.01, min(0.20, float(fx.get("zoom", 0.10))))
-        drift = max(0.0, min(0.015, float(fx.get("drift", 0.008))))
-        z = f"1.04+{zoom}*on/{frames}"
-        x = f"iw/2-(iw/zoom/2)+iw*{drift}*sin(2*PI*on/{frames})"
-        y = f"ih/2-(ih/zoom/2)+ih*{drift/2}*cos(2*PI*on/{frames})"
+    # Each image is a finite moving shot. A narration scene can contain many
+    # shots, so spoken audio and captions flow across cuts without restarting.
+    frame_counts = partition_frames(frames, len(shots))
+    oversample = max(1.0, min(2.0, float(scene.get("oversample", 2.0))))
+    work_w, work_h = int(round(W * oversample / 2) * 2), int(round(H * oversample / 2) * 2)
+    inputs, filters = [], []
+    for j, (shot, count) in enumerate(zip(shots, frame_counts)):
+        inputs += ["-loop", "1", "-framerate", str(fps), "-i", shot["image"]]
+        fx = {**scene.get("fx", {}), **shot.get("fx", {})}
+        z, x, y = motion_expressions(fx, count)
+        filters.append(
+            f"[{j}:v]scale={W}:{H}:force_original_aspect_ratio=increase,"
+            f"crop={W}:{H},scale={work_w}:{work_h},"
+            f"zoompan=z='{z}':d={count}:x='{x}':y='{y}':s={W}x{H}:fps={fps},"
+            f"trim=end_frame={count},setpts=PTS-STARTPTS,setsar=1[shot{j}]"
+        )
+    joined = "".join(f"[shot{j}]" for j in range(len(shots)))
+    if len(shots) > 1:
+        filters.append(f"{joined}concat=n={len(shots)}:v=1:a=0[joined]")
     else:
-        z, x, y = "min(zoom+0.0011,1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+        filters.append("[shot0]null[joined]")
 
+    transition = scene.get("transition", "fade")
+    if transition == "fade":
+        fade_in, fade_out = 0.35, 0.45
+    elif transition == "cut":
+        fade_in = max(0.0, float(scene.get("fade_in", 0)))
+        fade_out = max(0.0, float(scene.get("fade_out", 0)))
+    else:
+        raise ValueError(f"scene {idx}: unknown transition {transition!r}")
+    post = []
+    if fade_in:
+        post.append(f"fade=t=in:st=0:d={fade_in:.3f}")
+    if fade_out:
+        post.append(f"fade=t=out:st={max(0.0, dur-fade_out):.3f}:d={fade_out:.3f}")
+    post.append("format=yuv420p")
+    filters.append(f"[joined]{','.join(post)}[bg]")
+    audio_index, overlay_index = len(shots), len(shots) + 1
+    inputs += ["-i", str(scene_wav), "-loop", "1", "-framerate", str(fps), "-i", str(overlay_path)]
+    filters.append(f"[bg][{overlay_index}:v]overlay=0:0[ov]")
+    filters.append(captions)
+    filters.append(f"[{audio_index}:a]afade=t=in:st=0:d=0.1,"
+                   f"afade=t=out:st={max(0.0, dur-0.4):.3f}:d=0.4[a]")
     out = workdir / f"scene-{idx:02d}.mp4"
-    vf = (
-        f"scale={W}:{H}:force_original_aspect_ratio=increase,"
-        f"crop={W}:{H},"
-        f"scale={W*2}:{H*2},"
-        f"zoompan=z='{z}':d={frames}:x='{x}':y='{y}':s={W}x{H}:fps={fps},"
-        f"fade=t=in:st=0:d=0.35,fade=t=out:st={max(0.0, dur-0.45):.3f}:d=0.45,"
-        f"format=yuv420p"
-    )
     run([
-        FFMPEG, "-y",
-        "-loop", "1", "-framerate", str(fps), "-i", str(image),
-        "-i", str(scene_wav),
-        "-loop", "1", "-framerate", str(fps), "-i", str(overlay_path),
-        "-filter_complex",
-        f"[0:v]{vf}[bg];[bg][2:v]overlay=0:0[ov];{captions};"
-        f"[1:a]afade=t=in:st=0:d=0.1,afade=t=out:st={max(0.0, dur-0.4):.3f}:d=0.4[a]",
+        FFMPEG, "-y", "-filter_complex_threads", "1", *inputs,
+        "-filter_complex", ";".join(filters),
         "-map", "[v]", "-map", "[a]",
         "-c:v", "libx264", "-crf", str(crf), "-preset", preset,
         "-c:a", "aac", "-b:a", "160k", "-ar", "48000",

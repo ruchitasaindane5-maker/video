@@ -2,6 +2,8 @@
 
 A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + one Full (16:9), Hindi narration, Devanagari captions, English upload descriptions.
 
+**From Episode 2 onward:** apply the [playlist-wide creative standard](CREATIVE-GUIDELINES.md), including stronger stories, frequent shot changes and continuous zooming in and out. The same standard applies to future remasters.
+
 ## Season 1: The Beginning of Mahabharat
 1. 🌊 The Untold Story of King Shantanu and Ganga
 2. 👑 The Birth of Devavrata: The Great Bhishma
@@ -46,3 +48,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 1 (Shantanu & Ganga): Short and Full rendered with Hindi narration, Devanagari captions and AI-generated visuals. The Short's earlier story error has been corrected: Devavrata is the eighth son.
 - Videos: `video/mahabharat-ep1/shantanu-short.mp4` and `video/mahabharat-ep1/shantanu-full.mp4`.
 - English descriptions and chapters: `docs/mahabharat-ep1-upload-pack.md`.
+- Ep 2 (Devavrata): Short and Full complete with a stronger hook, frequent shot changes and continuous zoom-in/zoom-out. Videos: `video/mahabharat-ep2/devavrata-short.mp4` and `video/mahabharat-ep2/devavrata-full.mp4`.
+- Ep 2 English descriptions and chapters: `docs/mahabharat-ep2-upload-pack.md`.

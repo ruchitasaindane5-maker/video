@@ -1,0 +1,266 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-short/01-shantanu-riverside.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/01-river-archer.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-short/group-01.wav"
+      ],
+      "transcript": [
+        "उस दिन गंगा की धारा अचानक थम गई। राजा शांतनु ने देखा... एक किशोर अपने बाणों से नदी रोक रहा था। वह कौन था?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "नदी के रहस्यमय धनुर्धर",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.941,
+          "text": "उस दिन गंगा की धारा अचानक थम"
+        },
+        {
+          "start": 2.941,
+          "end": 5.615,
+          "text": "गई। राजा शांतनु ने देखा... एक"
+        },
+        {
+          "start": 5.615,
+          "end": 8.556,
+          "text": "किशोर अपने बाणों से नदी रोक"
+        },
+        {
+          "start": 8.556,
+          "end": 10.16,
+          "text": "रहा था। वह कौन था?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-short/06-ganga-reveal.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/02-ganga-child.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/02-training.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-short/group-02.wav"
+      ],
+      "transcript": [
+        "वर्षों पहले, देवी गंगा उनके आठवें पुत्र को अपने साथ ले गई थीं। उसी बालक ने ऋषि वशिष्ठ से वेद और परशुराम से शस्त्र विद्या सीखी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "गंगा के संरक्षण में शिक्षा",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.523,
+          "text": "वर्षों पहले, देवी गंगा उनके"
+        },
+        {
+          "start": 2.523,
+          "end": 5.161,
+          "text": "आठवें पुत्र को अपने साथ ले गई"
+        },
+        {
+          "start": 5.161,
+          "end": 7.799,
+          "text": "थीं। उसी बालक ने ऋषि वशिष्ठ से"
+        },
+        {
+          "start": 7.799,
+          "end": 10.093,
+          "text": "वेद और परशुराम से शस्त्र"
+        },
+        {
+          "start": 10.093,
+          "end": 11.24,
+          "text": "विद्या सीखी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep2-short/03-reunion.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/04-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-short/group-03.wav"
+      ],
+      "transcript": [
+        "अब गंगा प्रकट हुईं और बोलीं... राजन, यह आपका पुत्र देवव्रत है। वर्षों का बिछोह मिटा। शांतनु उसे हस्तिनापुर ले आए और युवराज बना दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पिता और पुत्र का मिलन",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.684,
+          "text": "अब गंगा प्रकट हुईं और बोलीं..."
+        },
+        {
+          "start": 2.684,
+          "end": 5.367,
+          "text": "राजन, यह आपका पुत्र देवव्रत"
+        },
+        {
+          "start": 5.367,
+          "end": 7.685,
+          "text": "है। वर्षों का बिछोह मिटा।"
+        },
+        {
+          "start": 7.685,
+          "end": 10.734,
+          "text": "शांतनु उसे हस्तिनापुर ले आए और"
+        },
+        {
+          "start": 10.734,
+          "end": 12.32,
+          "text": "युवराज बना दिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep2-short/02-training.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/04-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-short/group-04.wav"
+      ],
+      "transcript": [
+        "लेकिन इस योद्धा की सबसे कठिन परीक्षा अभी बाकी थी। एक भीषण प्रतिज्ञा उसे देवव्रत से भीष्म बना देगी। क्या था वह वचन? अगले भाग में।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "अगली भीषण प्रतिज्ञा",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.63,
+          "text": "लेकिन इस योद्धा की सबसे कठिन"
+        },
+        {
+          "start": 2.63,
+          "end": 4.459,
+          "text": "परीक्षा अभी बाकी थी।"
+        },
+        {
+          "start": 4.459,
+          "end": 7.318,
+          "text": "एक भीषण प्रतिज्ञा उसे देवव्रत"
+        },
+        {
+          "start": 7.318,
+          "end": 8.919,
+          "text": "से भीष्म बना देगी।"
+        },
+        {
+          "start": 8.919,
+          "end": 11.32,
+          "text": "क्या था वह वचन? अगले भाग में।"
+        }
+      ]
+    }
+  ]
+}

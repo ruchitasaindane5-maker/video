@@ -1,0 +1,445 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/11-the-truth.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/01-river-archer.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/01-river-archer-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-full/group-01.wav"
+      ],
+      "transcript": [
+        "एक राजा नदी के किनारे खड़ा था। सामने बहती गंगा की धारा अचानक धीमी पड़ गई। जब शांतनु ने ध्यान से देखा, तो हैरान रह गए। एक तेजस्वी किशोर अपने बाणों की दीवार से नदी का वेग रोक रहा था। ऐसा धनुर्धर कौन था, जिसे राजा पहचान भी नहीं पाए?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "नदी पर असाधारण धनुर्धर",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.366,
+          "text": "एक राजा नदी के किनारे खड़ा था।"
+        },
+        {
+          "start": 2.366,
+          "end": 5.762,
+          "text": "सामने बहती गंगा की धारा अचानक धीमी पड़ गई।"
+        },
+        {
+          "start": 5.762,
+          "end": 8.849,
+          "text": "जब शांतनु ने ध्यान से देखा, तो हैरान रह"
+        },
+        {
+          "start": 8.849,
+          "end": 12.141,
+          "text": "गए। एक तेजस्वी किशोर अपने बाणों की दीवार"
+        },
+        {
+          "start": 12.141,
+          "end": 13.993,
+          "text": "से नदी का वेग रोक रहा था।"
+        },
+        {
+          "start": 13.993,
+          "end": 17.8,
+          "text": "ऐसा धनुर्धर कौन था, जिसे राजा पहचान भी नहीं पाए?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/08-ganga-divine.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/02-ganga-child.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/09-vasus-curse.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/02-ganga-child.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-full/group-02.wav"
+      ],
+      "transcript": [
+        "उत्तर वर्षों पुरानी उस रात में छिपा था, जब देवी गंगा शांतनु के आठवें पुत्र को अपने साथ ले गई थीं। पहले सात शिशु श्रापित वसु थे और मुक्त हो चुके थे। आठवें वसु को पृथ्वी पर लंबा जीवन जीना था। राजा अपने पुत्र से बिछड़ गए, मगर उसकी कहानी अभी शुरू हुई थी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "आठवें पुत्र का रहस्य",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.414,
+          "text": "उत्तर वर्षों पुरानी उस रात में छिपा था, जब"
+        },
+        {
+          "start": 3.414,
+          "end": 6.725,
+          "text": "देवी गंगा शांतनु के आठवें पुत्र को अपने"
+        },
+        {
+          "start": 6.725,
+          "end": 9.932,
+          "text": "साथ ले गई थीं। पहले सात शिशु श्रापित वसु"
+        },
+        {
+          "start": 9.932,
+          "end": 12.725,
+          "text": "थे और मुक्त हो चुके थे। आठवें वसु को"
+        },
+        {
+          "start": 12.725,
+          "end": 15.001,
+          "text": "पृथ्वी पर लंबा जीवन जीना था।"
+        },
+        {
+          "start": 15.001,
+          "end": 18.001,
+          "text": "राजा अपने पुत्र से बिछड़ गए, मगर उसकी"
+        },
+        {
+          "start": 18.001,
+          "end": 19.76,
+          "text": "कहानी अभी शुरू हुई थी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep2-full/03-gurukul.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/09-vasus-curse.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/04-archery-training.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-full/group-03.wav"
+      ],
+      "transcript": [
+        "गंगा की देखरेख में बालक का पालन हुआ। कथा कहती है कि ऋषि वशिष्ठ से उसने वेद सीखे। बृहस्पति और शुक्राचार्य की नीति का ज्ञान पाया। और शस्त्र विद्या? स्वयं परशुराम से। वह केवल बलवान योद्धा नहीं, ज्ञान और अनुशासन से परिपूर्ण राजकुमार बन रहा था।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "गुरुओं से शिक्षा",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.013,
+          "text": "गंगा की देखरेख में बालक का पालन हुआ।"
+        },
+        {
+          "start": 3.013,
+          "end": 6.133,
+          "text": "कथा कहती है कि ऋषि वशिष्ठ से उसने वेद"
+        },
+        {
+          "start": 6.133,
+          "end": 9.683,
+          "text": "सीखे। बृहस्पति और शुक्राचार्य की नीति का"
+        },
+        {
+          "start": 9.683,
+          "end": 12.158,
+          "text": "ज्ञान पाया। और शस्त्र विद्या?"
+        },
+        {
+          "start": 12.158,
+          "end": 15.493,
+          "text": "स्वयं परशुराम से। वह केवल बलवान योद्धा"
+        },
+        {
+          "start": 15.493,
+          "end": 18.506,
+          "text": "नहीं, ज्ञान और अनुशासन से परिपूर्ण"
+        },
+        {
+          "start": 18.506,
+          "end": 20.12,
+          "text": "राजकुमार बन रहा था।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/11-the-truth.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/01-river-archer.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/08-ganga-divine.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/05-reunion.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-full/group-04.wav",
+        "audio/mahabharat-ep2-full/shantanu-dialogue.wav"
+      ],
+      "transcript": [
+        "फिर एक दिन शांतनु उसी नदी किनारे लौटे। बाण चलाने वाला किशोर उनकी आँखों से ओझल हो गया। राजा ने गंगा से सत्य जानना चाहा। तभी देवी प्रकट हुईं। उनके साथ वही युवक था। उन्होंने कहा, राजन, यह देवव्रत है। आपका आठवाँ पुत्र।",
+        "देवव्रत... मेरे पुत्र! इतने वर्षों बाद, तुम मेरे सामने हो।"
+      ],
+      "speakers": [
+        "",
+        "शांतनु"
+      ],
+      "text": "देवव्रत का परिचय",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.467,
+          "text": "फिर एक दिन शांतनु उसी नदी किनारे लौटे।"
+        },
+        {
+          "start": 3.467,
+          "end": 7.282,
+          "text": "बाण चलाने वाला किशोर उनकी आँखों से ओझल हो"
+        },
+        {
+          "start": 7.282,
+          "end": 10.518,
+          "text": "गया। राजा ने गंगा से सत्य जानना चाहा।"
+        },
+        {
+          "start": 10.518,
+          "end": 14.217,
+          "text": "तभी देवी प्रकट हुईं। उनके साथ वही युवक था।"
+        },
+        {
+          "start": 14.217,
+          "end": 17.222,
+          "text": "उन्होंने कहा, राजन, यह देवव्रत है।"
+        },
+        {
+          "start": 17.222,
+          "end": 18.84,
+          "text": "आपका आठवाँ पुत्र।"
+        },
+        {
+          "start": 19.24,
+          "end": 23.296,
+          "text": "शांतनु: देवव्रत... मेरे पुत्र! इतने वर्षों बाद,"
+        },
+        {
+          "start": 23.296,
+          "end": 25.254,
+          "text": "तुम मेरे सामने हो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/06-crown-prince.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/11-the-truth.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/12-bhishma-tease.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/06-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep2-full/group-05.wav"
+      ],
+      "transcript": [
+        "बरसों की प्रतीक्षा के बाद पिता और पुत्र मिले। शांतनु देवव्रत को हस्तिनापुर ले गए और उसे युवराज बनाया। प्रजा को एक योग्य उत्तराधिकारी मिला। लेकिन नियति के पास एक और प्रश्न था। जब शांतनु सत्यवती से विवाह करना चाहेंगे, क्या देवव्रत सिंहासन चुनेगा... या पिता का सुख? अगले भाग में, उस प्रतिज्ञा की कहानी जिसने उसे भीष्म बना दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "युवराज और आने वाली चुनौती",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1.0
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.245,
+          "text": "बरसों की प्रतीक्षा के बाद पिता और पुत्र"
+        },
+        {
+          "start": 3.245,
+          "end": 6.592,
+          "text": "मिले। शांतनु देवव्रत को हस्तिनापुर ले गए"
+        },
+        {
+          "start": 6.592,
+          "end": 9.635,
+          "text": "और उसे युवराज बनाया। प्रजा को एक योग्य"
+        },
+        {
+          "start": 9.635,
+          "end": 12.981,
+          "text": "उत्तराधिकारी मिला। लेकिन नियति के पास एक"
+        },
+        {
+          "start": 12.981,
+          "end": 16.227,
+          "text": "और प्रश्न था। जब शांतनु सत्यवती से विवाह"
+        },
+        {
+          "start": 16.227,
+          "end": 19.168,
+          "text": "करना चाहेंगे, क्या देवव्रत सिंहासन"
+        },
+        {
+          "start": 19.168,
+          "end": 20.892,
+          "text": "चुनेगा... या पिता का सुख?"
+        },
+        {
+          "start": 20.892,
+          "end": 24.239,
+          "text": "अगले भाग में, उस प्रतिज्ञा की कहानी जिसने"
+        },
+        {
+          "start": 24.239,
+          "end": 25.76,
+          "text": "उसे भीष्म बना दिया।"
+        }
+      ]
+    }
+  ]
+}

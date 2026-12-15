@@ -88,3 +88,39 @@ Legacy tools (still used by earlier playlists): `make_video.py` (Ken Burns +
 music, with a fixed caption-text ordering bug and `music` key support),
 `make_mystery_anim.py` (procedural scenes + `--still` renderer used for the
 full-video chapter images), `generate_voice_local.py` (espeak fallback).
+
+## Moving-shot scenes (Mahabharat, Episode 2 onward)
+
+`make_video.py` supports several shots under one narration clip. Use `shots`
+instead of a single `image`, and opt into oscillating motion so the camera
+zooms in **and** back out throughout every shot:
+
+```json
+{
+  "shots": [
+    {"image": "assets/example/river.jpg", "fx": {"phase": 0}},
+    {"image": "assets/example/archer.jpg", "fx": {"phase": 3.141593}}
+  ],
+  "audio": ["audio/example/scene.wav"],
+  "transcript": ["यहाँ हिंदी कथन है।"],
+  "hold": 0.2,
+  "transition": "cut",
+  "oversample": 1.25,
+  "fx": {"continuous": true, "mode": "oscillate", "zoom": 0.13, "drift": 0.007, "cycles": 1}
+}
+```
+
+Shots divide the narration scene's frames equally; select enough shots for the
+playlist's 4–8 second pacing. `phase` alternates whether a shot initially
+zooms in or out. `transition: cut` removes interior fades to black; optional
+`fade_in` / `fade_out` are useful at the start / end. Generate the approximate
+Devanagari cues with `tools/caption_scenes.py`, then use
+`tools/master_render_audio.py` to preserve the edit's narration timing when
+mixing music. The exact playlist requirements are in
+`playlist/mahabharat/CREATIVE-GUIDELINES.md`.
+
+Run the motion and caption regression tests with:
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+```
