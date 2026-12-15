@@ -1,20 +1,20 @@
-# Ep 1 — The Untold Story of King Shantanu and Ganga (Full, 16:9)
+# Episode 1 — The Untold Story of King Shantanu and Ganga (Full)
 
-Narration: Hindi, single storytelling voice. Captions: Devanagari via drawtext.
+Format: 16:9. Hindi narration: the user's selected narrator voice; Shantanu's quoted line uses the user's second selected voice. Devanagari captions are timed approximately to the spoken clips. Visuals are AI-generated dramatic interpretations, not historical photographs.
 
-| # | Scene | Caption |
+| # | Scene | Story |
 |---|---|---|
-| 1 | Hastinapura, capital of the Kuru kingdom, on the Ganga | हस्तिनापुर… कुरु वंश की राजधानी |
-| 2 | Shantanu meets the woman on the riverbank | गंगा किनारे… एक स्त्री |
-| 3 | The condition — never oppose, never question | एक शर्त… कभी विरोध नहीं, कभी सवाल नहीं |
-| 4 | The first child is born — Devavrata | पहला पुत्र… देवव्रत |
-| 5 | The mother takes the infant to the river | माँ ने नवजात को धारा में डुबो दिया |
-| 6 | Seven times — seven children lost | सात बार… सात बच्चों को डुबो दिया |
-| 7 | The eighth child — the king stops her | आठवाँ पुत्र… राजा ने बच्चे को छीन लिया |
-| 8 | Ganga reveals her divine form | वह देवी गंगा थीं — जह्नु की पुत्री |
-| 9 | The eight Vasus and Vasishtha's curse | आठ वसु… और वशिष्ठ का श्राप |
-| 10 | Ganga chosen to free the Vasus | सात की मुक्ति… आठवाँ पृथ्वी पर रहेगा |
-| 11 | Cruelty or liberation? — the truth | क्रूरता नहीं… मुक्ति थी |
-| 12 | Outro — Devavrata becomes Bhishma | अगली बार… देवव्रत से भीष्म |
+| 1 | Hastinapura | Shantanu returns to the riverbank. |
+| 2 | The meeting | He proposes to the mysterious woman. |
+| 3 | The condition | He agrees never to oppose or question her. |
+| 4 | The first child | Ganga takes the first infant to the river. |
+| 5 | The river | Bound by his promise, Shantanu remains silent. |
+| 6 | Seven children | Seven sons are lost. |
+| 7 | The eighth | Shantanu stops Ganga and pleads for their son. |
+| 8 | The revelation | She reveals that she is the goddess Ganga. |
+| 9 | The Vasus | The theft of Vasishtha's cow and his curse. |
+| 10 | Liberation | Seven Vasus are released; the eighth must live on earth. |
+| 11 | The parting | Ganga takes the eighth child, promising to return him. |
+| 12 | A future vow | Devavrata will later be known as Bhishma. |
 
-**Accuracy notes:** The eight Vasus stole Vasishtha's cow (Nandini) and were cursed to be born on earth. Ganga, daughter of Jahnu, was chosen by the gods to be their mother and to free seven by drowning them; the eighth, Prabhasa (Devavrata), remained on earth. Shantanu stopping her was part of the design. Devavrata later takes the terrible vow and becomes Bhishma (Ep 3).
+**Story note:** Devavrata is the **eighth** child. According to the epic's account, the Vasus are cursed by sage Vasishtha after the theft of his cow; Ganga frees seven from their human births. The eighth lives on as Devavrata and earns the name Bhishma through his later vow. Retellings differ in some details.

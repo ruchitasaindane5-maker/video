@@ -129,7 +129,54 @@ def mix_music_bed(video: Path, music: Path, volume: float = 0.16) -> Path:
     return video
 
 
-def render_scene(idx, scene, W, H, fps, workdir: Path):
+def caption_filter(scene, idx, W, H, workdir: Path, dur: float) -> str:
+    """Draw either one scene caption or optional timed Hindi caption cues.
+
+    Cues are local to the scene and are shaped by FFmpeg/HarfBuzz. Keeping
+    text in UTF-8 files avoids filter-expression escaping and preserves matras.
+    """
+    cues = scene.get("captions")
+    if cues is None:
+        cues = [{"text": scene.get("text", "")}]
+    if not isinstance(cues, list):
+        raise ValueError(f"scene {idx}: captions must be a list")
+    if not cues:
+        return "[ov]null[v]"
+
+    vertical = H > W
+    bar_h = int(H * (0.14 if vertical else 0.17))
+    bar_top = H - bar_h
+    filters = []
+    last_end = 0.0
+    for j, cue in enumerate(cues):
+        text = cue["text"].replace("·", "—")
+        caption_path = workdir / f"caption-{idx:02d}-{j:02d}.txt"
+        caption_path.write_text(text, encoding="utf-8")
+        fontsize = int(H * (0.036 if vertical else 0.046))
+        fontsize = min(fontsize, max(28, int((W * 0.88) / (max(1, len(text)) * 0.60))))
+        cap_y = bar_top + (bar_h - fontsize) // 2
+        has_deva = any("\u0900" <= ch <= "\u097f" for ch in text)
+        noto_bold = Path(__file__).parent / "fonts" / "NotoSansDevanagari-Bold.ttf"
+        font_arg = str(noto_bold) if has_deva and noto_bold.exists() else FONT_CANDIDATES[0]
+
+        enable = ""
+        if "start" in cue or "end" in cue:
+            start, end = float(cue["start"]), float(cue["end"])
+            if start < last_end - 1e-6 or end <= start or end > dur + 0.05:
+                raise ValueError(f"scene {idx}: invalid caption interval {start}–{end}")
+            last_end = end
+            enable = f":enable='gte(t,{start:.4f})*lt(t,{end:.4f})'"
+        input_label = "ov" if j == 0 else f"cap{j-1}"
+        output_label = "v" if j == len(cues) - 1 else f"cap{j}"
+        filters.append(
+            f"[{input_label}]drawtext=fontfile={font_arg}:textfile={caption_path}:"
+            f"fontcolor=0xF5E29E:fontsize={fontsize}:x=(w-text_w)/2:y={cap_y}"
+            f"{enable}[{output_label}]"
+        )
+    return ";".join(filters)
+
+
+def render_scene(idx, scene, W, H, fps, workdir: Path, crf=20, preset="fast"):
     image = Path(scene["image"])
     audio_files = [Path(f) for f in scene["audio"]]
     for f in audio_files:
@@ -152,32 +199,26 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
     overlay = make_caption_overlay(W, H)
     overlay.save(overlay_path)
 
-    # caption text file for ffmpeg drawtext (HarfBuzz shapes Devanagari)
-    caption_path = workdir / f"caption-{idx:02d}.txt"
-    caption_text = scene.get("text", "")
-    caption_path.write_text(caption_text.replace("·", "—"), encoding="utf-8")
-    vertical = H > W
-    bar_h = int(H * (0.14 if vertical else 0.17))
-    bar_top = H - bar_h
-    fontsize = int(H * (0.036 if vertical else 0.046))
-    _est = max(1, len(caption_text))
-    _max_fs = int((W * 0.88) / (_est * 0.60))
-    fontsize = min(fontsize, max(28, _max_fs))
-    cap_y = bar_top + (bar_h - fontsize) // 2
-    has_deva = any("\u0900" <= ch <= "\u097f" for ch in caption_text)
-    noto_bold = Path(__file__).parent / "fonts" / "NotoSansDevanagari-Bold.ttf"
-    if has_deva and noto_bold.exists():
-        font_arg = str(noto_bold)  # NotoSansDevanagari has no Latin glyphs — keep Deva captions pure
+    captions = caption_filter(scene, idx, W, H, workdir, dur)
+
+    # The optional continuous-motion mode advances for the entire scene,
+    # unlike the legacy zoom which reaches its limit after a few seconds.
+    fx = scene.get("fx", {})
+    if fx.get("continuous"):
+        zoom = max(0.01, min(0.20, float(fx.get("zoom", 0.10))))
+        drift = max(0.0, min(0.015, float(fx.get("drift", 0.008))))
+        z = f"1.04+{zoom}*on/{frames}"
+        x = f"iw/2-(iw/zoom/2)+iw*{drift}*sin(2*PI*on/{frames})"
+        y = f"ih/2-(ih/zoom/2)+ih*{drift/2}*cos(2*PI*on/{frames})"
     else:
-        font_arg = FONT_CANDIDATES[0]
+        z, x, y = "min(zoom+0.0011,1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
 
     out = workdir / f"scene-{idx:02d}.mp4"
     vf = (
         f"scale={W}:{H}:force_original_aspect_ratio=increase,"
         f"crop={W}:{H},"
         f"scale={W*2}:{H*2},"
-        f"zoompan=z='min(zoom+0.0011,1.12)':d={frames}:"
-        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={fps},"
+        f"zoompan=z='{z}':d={frames}:x='{x}':y='{y}':s={W}x{H}:fps={fps},"
         f"fade=t=in:st=0:d=0.35,fade=t=out:st={max(0.0, dur-0.45):.3f}:d=0.45,"
         f"format=yuv420p"
     )
@@ -187,12 +228,10 @@ def render_scene(idx, scene, W, H, fps, workdir: Path):
         "-i", str(scene_wav),
         "-loop", "1", "-framerate", str(fps), "-i", str(overlay_path),
         "-filter_complex",
-        f"[0:v]{vf}[bg];[bg][2:v]overlay=0:0[ov];"
-        f"[ov]drawtext=fontfile={font_arg}:textfile={caption_path}:"
-        f"fontcolor=0xF5E29E:fontsize={fontsize}:x=(w-text_w)/2:y={cap_y}[v];"
+        f"[0:v]{vf}[bg];[bg][2:v]overlay=0:0[ov];{captions};"
         f"[1:a]afade=t=in:st=0:d=0.1,afade=t=out:st={max(0.0, dur-0.4):.3f}:d=0.4[a]",
         "-map", "[v]", "-map", "[a]",
-        "-c:v", "libx264", "-crf", "20", "-preset", "fast",
+        "-c:v", "libx264", "-crf", str(crf), "-preset", preset,
         "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
         "-shortest", str(out),
     ])
@@ -208,6 +247,12 @@ def main():
     cfg = json.loads(args.scenes.read_text())
     W, H = cfg["resolution"]
     fps = int(cfg.get("fps", 30))
+    crf = int(cfg.get("video_crf", 20))
+    preset = cfg.get("video_preset", "fast")
+    if not 0 <= crf <= 51 or preset not in {
+        "ultrafast", "superfast", "veryfast", "faster", "fast", "medium", "slow", "slower", "veryslow"
+    }:
+        sys.exit("Invalid video_crf or video_preset")
     args.out.parent.mkdir(parents=True, exist_ok=True)
 
     total = 0.0
@@ -215,7 +260,7 @@ def main():
         workdir = Path(tmp)
         scene_files = []
         for i, scene in enumerate(cfg["scenes"], 1):
-            path, dur = render_scene(i, scene, W, H, fps, workdir)
+            path, dur = render_scene(i, scene, W, H, fps, workdir, crf, preset)
             scene_files.append(path)
             total += dur
             print(f"scene {i:02d}: {dur:.1f}s -> {path.name}")

@@ -43,4 +43,6 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 30. 🏔️ The Pandavas' Final Journey to Heaven
 
 ## Status
-- Ep 1 (Shantanu & Ganga): scripts written; Short images + first 4 Full images generated; voice audition in progress.
+- Ep 1 (Shantanu & Ganga): Short and Full rendered with Hindi narration, Devanagari captions and AI-generated visuals. The Short's earlier story error has been corrected: Devavrata is the eighth son.
+- Videos: `video/mahabharat-ep1/shantanu-short.mp4` and `video/mahabharat-ep1/shantanu-full.mp4`.
+- English descriptions and chapters: `docs/mahabharat-ep1-upload-pack.md`.

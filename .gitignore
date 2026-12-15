@@ -3,3 +3,6 @@ SQLite history, scratch, and large intermediates
 __pycache__/
 *.pyc
 video/short/*.mp4.tmp
+
+# Local render and preview scratch
+.arena/

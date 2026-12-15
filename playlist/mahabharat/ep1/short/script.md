@@ -1,14 +1,14 @@
-# Ep 1 — The Untold Story of King Shantanu and Ganga (Short, 9:16)
+# Episode 1 — The Untold Story of King Shantanu and Ganga (Short)
 
-Narration: Hindi, single storytelling voice. Captions: Devanagari via drawtext.
+Format: 9:16. Hindi narration: the user's selected narrator voice. Devanagari captions are timed approximately to the spoken clips. Visuals are AI-generated dramatic interpretations, not historical photographs.
 
-| # | Scene | Caption |
+| # | Scene | Story |
 |---|---|---|
-| 1 | King Shantanu on the banks of the Ganga at dawn | एक राजा… और नदी किनारे एक स्त्री |
-| 2 | The goddess Ganga appears, radiant | विवाह का प्रस्ताव… और एक शर्त |
-| 3 | The vow — the king agrees | "मैं जो भी करूँ, सवाल नहीं पूछोगे" |
-| 4 | The first child, Devavrata, taken to the river | पहला पुत्र… और माँ ने उसे डुबो दिया |
-| 5 | Seven lamps floating on the dark river | सात बच्चों को गंगा ने डुबो दिया |
-| 6 | Goddess Ganga in divine form | वह देवी गंगा थीं… एक श्राप का राज़ |
+| 1 | Shantanu on the riverbank | The king meets a mysterious woman. |
+| 2 | Ganga appears | She agrees to marry him on one condition. |
+| 3 | The vow | He promises not to question her. |
+| 4 | First child | She takes their first son to the river; the king remains silent. |
+| 5 | Seven lamps | Seven sons are lost; Shantanu stops her at the eighth. |
+| 6 | Divine revelation | The sons are cursed Vasus; the eighth is Devavrata, later Bhishma. |
 
-**The untold truth:** the eight Vasus stole sage Vasishtha's cow and were cursed to be born on earth. Ganga was chosen by the gods to be their mother; drowning the first seven freed them from the curse. The eighth — Devavrata — was destined to remain on earth. He becomes Bhishma.
+**Story note:** The first seven sons and the eighth son are distinct: Devavrata is the **eighth**, not the first. In the epic, Ganga frees the first seven Vasus from their human births; the eighth remains on earth.
