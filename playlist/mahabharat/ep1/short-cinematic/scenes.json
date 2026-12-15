@@ -1,0 +1,142 @@
+{
+  "vertical": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "render_scale": 0.6,
+  "workers": 0,
+  "music": "audio/music/cavern-bed.wav",
+  "music_volume": 0.13,
+  "scenes": [
+    {
+      "image": "assets/mahabharat-ep1-short/01-shantanu-riverside.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-01.wav"
+      ],
+      "text": "एक राजा… और नदी किनारे एक स्त्री",
+      "hold": 1.8,
+      "fx": {
+        "zoom": 0.24,
+        "push": 0.8,
+        "drift": 0.016,
+        "fog": 0.55,
+        "sweep": 0.35,
+        "shafts": 1.0,
+        "shaft_count": 2,
+        "flicker": 0.5,
+        "darkness": 0.9,
+        "particles": "dust",
+        "particle_count": 52,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/mahabharat-ep1-short/02-ganga-appears.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-02.wav"
+      ],
+      "text": "विवाह का प्रस्ताव… और एक शर्त",
+      "hold": 1.6,
+      "fx": {
+        "zoom": 0.2,
+        "drift": 0.022,
+        "fog": 0.6,
+        "sweep": 0.3,
+        "shafts": 1.5,
+        "shaft_count": 2,
+        "flicker": 0.4,
+        "darkness": 1.0,
+        "particles": "dust",
+        "particle_count": 60,
+        "grain": 3.2
+      }
+    },
+    {
+      "image": "assets/mahabharat-ep1-short/03-the-vow.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-03.wav"
+      ],
+      "text": "मैं जो भी करूँ, सवाल नहीं पूछोगे",
+      "hold": 1.6,
+      "fx": {
+        "zoom": 0.18,
+        "drift": 0.026,
+        "fog": 0.5,
+        "sweep": 0.45,
+        "shafts": 1.2,
+        "flicker": 0.3,
+        "darkness": 1.05,
+        "particles": "dust",
+        "particle_count": 48,
+        "grain": 3.3
+      }
+    },
+    {
+      "image": "assets/mahabharat-ep1-short/04-first-child.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-04.wav"
+      ],
+      "text": "पहला पुत्र… और माँ ने उसे डुबो दिया",
+      "hold": 1.6,
+      "fx": {
+        "zoom": 0.22,
+        "drift": 0.018,
+        "fog": 0.6,
+        "sweep": 0.25,
+        "shafts": 0.9,
+        "flicker": 1.8,
+        "darkness": 1.25,
+        "letters": 0.9,
+        "letter_count": 7,
+        "particles": "sparks",
+        "particle_count": 44,
+        "grain": 3.2
+      }
+    },
+    {
+      "image": "assets/mahabharat-ep1-short/05-seven-lamps.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-05.wav"
+      ],
+      "text": "सात बच्चों को गंगा ने डुबो दिया",
+      "hold": 2.0,
+      "fx": {
+        "zoom": 0.26,
+        "push": 1.0,
+        "drift": 0.014,
+        "fog": 0.45,
+        "sweep": 0.4,
+        "shafts": 0.8,
+        "flicker": 0.4,
+        "darkness": 0.95,
+        "particles": "dust",
+        "particle_count": 58,
+        "grain": 3.0
+      }
+    },
+    {
+      "image": "assets/mahabharat-ep1-short/06-ganga-reveal.jpg",
+      "audio": [
+        "audio/mahabharat-ep1-short/scene-06.wav"
+      ],
+      "text": "वह देवी गंगा थीं… एक श्राप का राज़",
+      "hold": 2.2,
+      "fx": {
+        "zoom": 0.22,
+        "push": 0.6,
+        "drift": 0.02,
+        "fog": 0.6,
+        "sweep": 0.3,
+        "shafts": 1.4,
+        "shaft_count": 2,
+        "flicker": 0.3,
+        "darkness": 1.05,
+        "particles": "dust",
+        "particle_count": 66,
+        "grain": 3.1
+      }
+    }
+  ]
+}
