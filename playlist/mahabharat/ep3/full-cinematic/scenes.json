@@ -1,0 +1,499 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep2-full/06-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/05-the-vow.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/12-bhishma-tease.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-01.wav"
+      ],
+      "transcript": [
+        "एक राजकुमार, जिसे कल हस्तिनापुर का राजा बनना था... आज वह अपना अधिकार छोड़ने जा रहा था। लेकिन जो वचन उसने आगे लिया, उसने उसका पूरा जीवन बदल दिया। उस दिन देवव्रत को एक नया नाम मिला... भीष्म।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "एक अनोखी प्रतिज्ञा",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 4.087,
+          "text": "एक राजकुमार, जिसे कल हस्तिनापुर का राजा"
+        },
+        {
+          "start": 4.087,
+          "end": 8.046,
+          "text": "बनना था... आज वह अपना अधिकार छोड़ने जा रहा"
+        },
+        {
+          "start": 8.046,
+          "end": 12.005,
+          "text": "था। लेकिन जो वचन उसने आगे लिया, उसने उसका"
+        },
+        {
+          "start": 12.005,
+          "end": 15.964,
+          "text": "पूरा जीवन बदल दिया। उस दिन देवव्रत को एक"
+        },
+        {
+          "start": 15.964,
+          "end": 17.88,
+          "text": "नया नाम मिला... भीष्म।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-full/01-river-meeting.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/02-king-sorrow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/04-fisher-chief.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-02.wav"
+      ],
+      "transcript": [
+        "नदी किनारे राजा शांतनु की भेंट नाव चलाने वाली सत्यवती से हुई। राजा उनसे विवाह करना चाहते थे। सत्यवती के पालक पिता, मछुआरों के मुखिया, ने एक शर्त रखी: उनकी बेटी का पुत्र ही हस्तिनापुर का राजा बने। पर युवराज पहले से देवव्रत थे। शांतनु यह शर्त स्वीकार न कर सके।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "सत्यवती से भेंट और शर्त",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.408,
+          "text": "नदी किनारे राजा शांतनु की भेंट नाव चलाने"
+        },
+        {
+          "start": 3.408,
+          "end": 6.817,
+          "text": "वाली सत्यवती से हुई। राजा उनसे विवाह करना"
+        },
+        {
+          "start": 6.817,
+          "end": 10.225,
+          "text": "चाहते थे। सत्यवती के पालक पिता, मछुआरों के"
+        },
+        {
+          "start": 10.225,
+          "end": 13.633,
+          "text": "मुखिया, ने एक शर्त रखी: उनकी बेटी का पुत्र"
+        },
+        {
+          "start": 13.633,
+          "end": 15.802,
+          "text": "ही हस्तिनापुर का राजा बने।"
+        },
+        {
+          "start": 15.802,
+          "end": 18.178,
+          "text": "पर युवराज पहले से देवव्रत थे।"
+        },
+        {
+          "start": 18.178,
+          "end": 20.76,
+          "text": "शांतनु यह शर्त स्वीकार न कर सके।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-full/02-king-sorrow.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/03-prince-and-adviser.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/04-fisher-chief.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-03.wav"
+      ],
+      "transcript": [
+        "राजा लौट आए, लेकिन मन में उदासी बस गई। देवव्रत ने पिता का बदला हुआ चेहरा देखा और राजपरिषद से कारण जाना। उनके सामने कठिन सवाल था: अपना भविष्य चुनें, या पिता की अधूरी खुशी? देवव्रत ने मछुआरों के मुखिया से मिलने का निर्णय लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "पिता की चिंता",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.993,
+          "text": "राजा लौट आए, लेकिन मन में उदासी बस गई।"
+        },
+        {
+          "start": 2.993,
+          "end": 6.521,
+          "text": "देवव्रत ने पिता का बदला हुआ चेहरा देखा और"
+        },
+        {
+          "start": 6.521,
+          "end": 9.834,
+          "text": "राजपरिषद से कारण जाना। उनके सामने कठिन"
+        },
+        {
+          "start": 9.834,
+          "end": 13.041,
+          "text": "सवाल था: अपना भविष्य चुनें, या पिता की"
+        },
+        {
+          "start": 13.041,
+          "end": 16.569,
+          "text": "अधूरी खुशी? देवव्रत ने मछुआरों के मुखिया"
+        },
+        {
+          "start": 16.569,
+          "end": 18.6,
+          "text": "से मिलने का निर्णय लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/11-the-truth.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/04-fisher-chief.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/06-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/04-fisher-chief.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-04.wav"
+      ],
+      "transcript": [
+        "नदी के किनारे देवव्रत ने कहा, मैं हस्तिनापुर के सिंहासन पर अपना अधिकार छोड़ता हूँ। सत्यवती के पुत्र ही राजा बनेंगे। लगा कि समस्या हल हो गई। मगर मुखिया ने एक और आशंका रखी: अगर भविष्य में आपके पुत्रों ने अपना हक माँगा, तो क्या होगा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "सिंहासन का त्याग",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.737,
+          "text": "नदी के किनारे देवव्रत ने कहा, मैं"
+        },
+        {
+          "start": 2.737,
+          "end": 5.999,
+          "text": "हस्तिनापुर के सिंहासन पर अपना अधिकार"
+        },
+        {
+          "start": 5.999,
+          "end": 9.052,
+          "text": "छोड़ता हूँ। सत्यवती के पुत्र ही राजा"
+        },
+        {
+          "start": 9.052,
+          "end": 11.472,
+          "text": "बनेंगे। लगा कि समस्या हल हो गई।"
+        },
+        {
+          "start": 11.472,
+          "end": 14.946,
+          "text": "मगर मुखिया ने एक और आशंका रखी: अगर भविष्य"
+        },
+        {
+          "start": 14.946,
+          "end": 18.84,
+          "text": "में आपके पुत्रों ने अपना हक माँगा, तो क्या होगा?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-full/05-the-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/12-bhishma-tease.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/05-the-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/06-fathers-boon.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-05.wav",
+        "audio/mahabharat-ep3-full/shantanu-dialogue.wav"
+      ],
+      "transcript": [
+        "तब देवव्रत ने वह शपथ ली, जिसे सुनकर सब स्तब्ध रह गए। वह जीवन भर ब्रह्मचर्य का पालन करेंगे और उनकी कोई संतान नहीं होगी। कथा कहती है, देवताओं ने उनके इस भीषण प्रण पर उन्हें भीष्म कहा। जब शांतनु ने सुना, तो उन्होंने पुत्र को एक वर दिया।",
+        "पुत्र, मृत्यु तुम्हें तब तक नहीं छू सकेगी, जब तक तुम स्वयं उसे न चाहो।"
+      ],
+      "speakers": [
+        "",
+        "शांतनु"
+      ],
+      "text": "भीषण वचन और वरदान",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.154,
+          "text": "तब देवव्रत ने वह शपथ ली, जिसे सुनकर सब"
+        },
+        {
+          "start": 3.154,
+          "end": 6.417,
+          "text": "स्तब्ध रह गए। वह जीवन भर ब्रह्मचर्य का"
+        },
+        {
+          "start": 6.417,
+          "end": 9.898,
+          "text": "पालन करेंगे और उनकी कोई संतान नहीं होगी।"
+        },
+        {
+          "start": 9.898,
+          "end": 13.378,
+          "text": "कथा कहती है, देवताओं ने उनके इस भीषण प्रण"
+        },
+        {
+          "start": 13.378,
+          "end": 16.858,
+          "text": "पर उन्हें भीष्म कहा। जब शांतनु ने सुना, तो"
+        },
+        {
+          "start": 16.858,
+          "end": 19.36,
+          "text": "उन्होंने पुत्र को एक वर दिया।"
+        },
+        {
+          "start": 19.76,
+          "end": 23.107,
+          "text": "शांतनु: पुत्र, मृत्यु तुम्हें तब तक नहीं छू सकेगी,"
+        },
+        {
+          "start": 23.107,
+          "end": 25.135,
+          "text": "जब तक तुम स्वयं उसे न चाहो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/01-river-meeting.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-full/06-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/11-the-truth.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-full/group-06.wav"
+      ],
+      "transcript": [
+        "यह था इच्छा मृत्यु का वर। एक वचन ने पिता की राह खोल दी, पर देवव्रत का जीवन हमेशा के लिए बदल गया। सत्यवती हस्तिनापुर की रानी बनीं। भविष्य में कुरुवंश को नए उत्तराधिकारी चाहिए होंगे। अगले भाग में... धृतराष्ट्र, पांडु और विदुर की जन्मकथा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "कुरुवंश का भविष्य",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.104,
+          "text": "यह था इच्छा मृत्यु का वर।"
+        },
+        {
+          "start": 2.104,
+          "end": 5.425,
+          "text": "एक वचन ने पिता की राह खोल दी, पर देवव्रत"
+        },
+        {
+          "start": 5.425,
+          "end": 7.861,
+          "text": "का जीवन हमेशा के लिए बदल गया।"
+        },
+        {
+          "start": 7.861,
+          "end": 10.85,
+          "text": "सत्यवती हस्तिनापुर की रानी बनीं।"
+        },
+        {
+          "start": 10.85,
+          "end": 14.393,
+          "text": "भविष्य में कुरुवंश को नए उत्तराधिकारी"
+        },
+        {
+          "start": 14.393,
+          "end": 17.715,
+          "text": "चाहिए होंगे। अगले भाग में... धृतराष्ट्र,"
+        },
+        {
+          "start": 17.715,
+          "end": 20.04,
+          "text": "पांडु और विदुर की जन्मकथा।"
+        }
+      ]
+    }
+  ]
+}

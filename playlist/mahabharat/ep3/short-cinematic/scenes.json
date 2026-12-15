@@ -1,0 +1,234 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep2-short/04-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-short/01-prince-vow.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-short/group-01.wav"
+      ],
+      "transcript": [
+        "एक राजकुमार... जिसने पिता की खुशी के लिए सिंहासन ठुकरा दिया। लेकिन कहानी यहीं खत्म नहीं हुई। उसके अगले वचन से देवता भी चौंक उठे।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "राजकुमार का त्याग",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.314,
+          "text": "एक राजकुमार... जिसने पिता की"
+        },
+        {
+          "start": 2.314,
+          "end": 4.629,
+          "text": "खुशी के लिए सिंहासन ठुकरा"
+        },
+        {
+          "start": 4.629,
+          "end": 7.053,
+          "text": "दिया। लेकिन कहानी यहीं खत्म"
+        },
+        {
+          "start": 7.053,
+          "end": 9.257,
+          "text": "नहीं हुई। उसके अगले वचन से"
+        },
+        {
+          "start": 9.257,
+          "end": 10.8,
+          "text": "देवता भी चौंक उठे।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-short/02-river-encounter.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-short/03-negotiation.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/04-crown-prince.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-short/group-02.wav"
+      ],
+      "transcript": [
+        "राजा शांतनु सत्यवती से विवाह करना चाहते थे। सत्यवती के पालक पिता की शर्त थी कि सत्यवती का पुत्र ही राजा बने। देवव्रत ने अपना हक छोड़ दिया। लेकिन मुखिया को डर था... कहीं देवव्रत के बच्चे सिंहासन न माँगें।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "सत्यवती और उत्तराधिकारी की शर्त",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.507,
+          "text": "राजा शांतनु सत्यवती से विवाह"
+        },
+        {
+          "start": 2.507,
+          "end": 5.014,
+          "text": "करना चाहते थे। सत्यवती के पालक"
+        },
+        {
+          "start": 5.014,
+          "end": 7.417,
+          "text": "पिता की शर्त थी कि सत्यवती का"
+        },
+        {
+          "start": 7.417,
+          "end": 8.879,
+          "text": "पुत्र ही राजा बने।"
+        },
+        {
+          "start": 8.879,
+          "end": 11.282,
+          "text": "देवव्रत ने अपना हक छोड़ दिया।"
+        },
+        {
+          "start": 11.282,
+          "end": 13.475,
+          "text": "लेकिन मुखिया को डर था... कहीं"
+        },
+        {
+          "start": 13.475,
+          "end": 16.4,
+          "text": "देवव्रत के बच्चे सिंहासन न माँगें।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-short/01-prince-vow.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-short/04-fathers-blessing.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep2-short/04-crown-prince.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep3-short/group-03.wav"
+      ],
+      "transcript": [
+        "तब देवव्रत ने आजीवन ब्रह्मचर्य की प्रतिज्ञा ली। यही भीषण वचन उन्हें भीष्म बना गया। पिता शांतनु ने वर दिया... मृत्यु भी उनकी इच्छा का इंतज़ार करेगी। क्या इस त्याग से कुरुवंश को शांति मिलेगी?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "भीष्म प्रतिज्ञा और वरदान",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.734,
+          "text": "तब देवव्रत ने आजीवन ब्रह्मचर्य"
+        },
+        {
+          "start": 2.734,
+          "end": 5.152,
+          "text": "की प्रतिज्ञा ली। यही भीषण वचन"
+        },
+        {
+          "start": 5.152,
+          "end": 6.939,
+          "text": "उन्हें भीष्म बना गया।"
+        },
+        {
+          "start": 6.939,
+          "end": 8.831,
+          "text": "पिता शांतनु ने वर दिया..."
+        },
+        {
+          "start": 8.831,
+          "end": 10.829,
+          "text": "मृत्यु भी उनकी इच्छा का"
+        },
+        {
+          "start": 10.829,
+          "end": 13.247,
+          "text": "इंतज़ार करेगी। क्या इस त्याग"
+        },
+        {
+          "start": 13.247,
+          "end": 15.56,
+          "text": "से कुरुवंश को शांति मिलेगी?"
+        }
+      ]
+    }
+  ]
+}
