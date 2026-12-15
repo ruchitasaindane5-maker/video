@@ -1,0 +1,478 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-full/05-the-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/01-satyavati-empty-throne.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-01.wav"
+      ],
+      "transcript": [
+        "एक वचन ने हस्तिनापुर की राजगद्दी सत्यवती के वंश के लिए बचाई थी। लेकिन वर्षों बाद वही राजवंश फिर संकट में था। राजमहल में सन्नाटा था... और सत्यवती के सामने सवाल: अब कुरुवंश को आगे कौन बढ़ाएगा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "संकट में कुरुवंश",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.768,
+          "text": "एक वचन ने हस्तिनापुर की राजगद्दी सत्यवती"
+        },
+        {
+          "start": 3.768,
+          "end": 7.092,
+          "text": "के वंश के लिए बचाई थी। लेकिन वर्षों बाद"
+        },
+        {
+          "start": 7.092,
+          "end": 9.419,
+          "text": "वही राजवंश फिर संकट में था।"
+        },
+        {
+          "start": 9.419,
+          "end": 12.632,
+          "text": "राजमहल में सन्नाटा था... और सत्यवती के"
+        },
+        {
+          "start": 12.632,
+          "end": 16.4,
+          "text": "सामने सवाल: अब कुरुवंश को आगे कौन बढ़ाएगा?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-full/01-river-meeting.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/02-royal-household.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/01-satyavati-empty-throne.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-02.wav"
+      ],
+      "transcript": [
+        "शांतनु और सत्यवती के दो पुत्र थे, चित्रांगद और विचित्रवीर्य। चित्रांगद के बाद विचित्रवीर्य राजा बने। उनकी रानियाँ थीं अंबिका और अंबालिका। मगर विचित्रवीर्य भी बिना संतान के चल बसे। एक बार फिर सिंहासन के भविष्य पर प्रश्न उठ खड़ा हुआ।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "दो राजकुमार और उत्तराधिकार",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.794,
+          "text": "शांतनु और सत्यवती के दो पुत्र थे,"
+        },
+        {
+          "start": 2.794,
+          "end": 5.266,
+          "text": "चित्रांगद और विचित्रवीर्य।"
+        },
+        {
+          "start": 5.266,
+          "end": 8.812,
+          "text": "चित्रांगद के बाद विचित्रवीर्य राजा बने।"
+        },
+        {
+          "start": 8.812,
+          "end": 12.035,
+          "text": "उनकी रानियाँ थीं अंबिका और अंबालिका।"
+        },
+        {
+          "start": 12.035,
+          "end": 15.582,
+          "text": "मगर विचित्रवीर्य भी बिना संतान के चल बसे।"
+        },
+        {
+          "start": 15.582,
+          "end": 18.268,
+          "text": "एक बार फिर सिंहासन के भविष्य पर"
+        },
+        {
+          "start": 18.268,
+          "end": 19.88,
+          "text": "प्रश्न उठ खड़ा हुआ।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-full/03-satyavati-bhishma.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep3-full/05-the-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/03-satyavati-bhishma.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-03.wav",
+        "audio/mahabharat-ep4-full/bhishma-dialogue.wav"
+      ],
+      "transcript": [
+        "सत्यवती ने भीष्म से सिंहासन संभालने और वंश को आगे बढ़ाने की विनती की। लेकिन भीष्म अपनी प्रतिज्ञा पर अडिग रहे।",
+        "माता, मैं अपनी प्रतिज्ञा नहीं तोड़ सकता। पर हस्तिनापुर की रक्षा में मेरा जीवन समर्पित रहेगा।"
+      ],
+      "speakers": [
+        "",
+        "भीष्म"
+      ],
+      "text": "भीष्म का अटल वचन",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.637,
+          "text": "सत्यवती ने भीष्म से सिंहासन संभालने और वंश"
+        },
+        {
+          "start": 3.637,
+          "end": 5.715,
+          "text": "को आगे बढ़ाने की विनती की।"
+        },
+        {
+          "start": 5.715,
+          "end": 9.04,
+          "text": "लेकिन भीष्म अपनी प्रतिज्ञा पर अडिग रहे।"
+        },
+        {
+          "start": 9.44,
+          "end": 12.558,
+          "text": "भीष्म: माता, मैं अपनी प्रतिज्ञा नहीं तोड़ सकता।"
+        },
+        {
+          "start": 12.558,
+          "end": 15.091,
+          "text": "पर हस्तिनापुर की रक्षा में मेरा"
+        },
+        {
+          "start": 15.091,
+          "end": 16.65,
+          "text": "जीवन समर्पित रहेगा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-full/04-vyasa-arrives.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/01-satyavati-empty-throne.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-04.wav"
+      ],
+      "transcript": [
+        "तब सत्यवती ने बुलाया ऋषि व्यास को। वे सत्यवती के पहले पुत्र और विचित्रवीर्य के सौतेले भाई थे। कथा में, प्राचीन नियोग परंपरा के अनुसार, व्यास से विचित्रवीर्य की विधवाओं के पुत्र हुए। उस समय इसे वंश आगे बढ़ाने का माध्यम माना गया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "व्यास का आगमन",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.51,
+          "text": "तब सत्यवती ने बुलाया ऋषि व्यास को।"
+        },
+        {
+          "start": 2.51,
+          "end": 5.671,
+          "text": "वे सत्यवती के पहले पुत्र और विचित्रवीर्य"
+        },
+        {
+          "start": 5.671,
+          "end": 8.552,
+          "text": "के सौतेले भाई थे। कथा में, प्राचीन नियोग"
+        },
+        {
+          "start": 8.552,
+          "end": 11.806,
+          "text": "परंपरा के अनुसार, व्यास से विचित्रवीर्य की"
+        },
+        {
+          "start": 11.806,
+          "end": 14.688,
+          "text": "विधवाओं के पुत्र हुए। उस समय इसे वंश आगे"
+        },
+        {
+          "start": 14.688,
+          "end": 16.64,
+          "text": "बढ़ाने का माध्यम माना गया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-full/08-ambika-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/09-ambalika-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/06-vidura-mother.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/07-three-brothers.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-05.wav"
+      ],
+      "transcript": [
+        "अंबिका और व्यास के पुत्र धृतराष्ट्र जन्म से दृष्टिहीन थे। अंबालिका और व्यास के पुत्र पांडु कहलाए। बाद में व्यास और महल की एक सेविका से विदुर का जन्म हुआ। तीन भाई, अलग माताएँ... और तीन अलग भविष्य।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "तीन भाइयों का जन्म",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.545,
+          "text": "अंबिका और व्यास के पुत्र धृतराष्ट्र जन्म"
+        },
+        {
+          "start": 3.545,
+          "end": 6.673,
+          "text": "से दृष्टिहीन थे। अंबालिका और व्यास के"
+        },
+        {
+          "start": 6.673,
+          "end": 10.114,
+          "text": "पुत्र पांडु कहलाए। बाद में व्यास और महल की"
+        },
+        {
+          "start": 10.114,
+          "end": 12.616,
+          "text": "एक सेविका से विदुर का जन्म हुआ।"
+        },
+        {
+          "start": 12.616,
+          "end": 15.64,
+          "text": "तीन भाई, अलग माताएँ... और तीन अलग भविष्य।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-full/11-pandu-dhritarashtra-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/10-vidura-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-full/07-three-brothers.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-full/group-06.wav"
+      ],
+      "transcript": [
+        "बड़े होने पर दरबार ने दृष्टिहीन धृतराष्ट्र के बजाय पांडु को राजा चुना। विदुर अपनी बुद्धि और नीति के लिए प्रसिद्ध हुए। आगे धृतराष्ट्र और पांडु के परिवारों से जुड़ेंगे कौरव और पांडव। क्या एक ही वंश एक रह पाएगा? अगला भाग: कौरवों और पांडवों का जन्म।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "राजगद्दी और आने वाली पीढ़ी",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.719,
+          "text": "बड़े होने पर दरबार ने दृष्टिहीन धृतराष्ट्र"
+        },
+        {
+          "start": 3.719,
+          "end": 5.888,
+          "text": "के बजाय पांडु को राजा चुना।"
+        },
+        {
+          "start": 5.888,
+          "end": 9.4,
+          "text": "विदुर अपनी बुद्धि और नीति के लिए प्रसिद्ध"
+        },
+        {
+          "start": 9.4,
+          "end": 12.809,
+          "text": "हुए। आगे धृतराष्ट्र और पांडु के परिवारों"
+        },
+        {
+          "start": 12.809,
+          "end": 14.978,
+          "text": "से जुड़ेंगे कौरव और पांडव।"
+        },
+        {
+          "start": 14.978,
+          "end": 17.044,
+          "text": "क्या एक ही वंश एक रह पाएगा?"
+        },
+        {
+          "start": 17.044,
+          "end": 20.04,
+          "text": "अगला भाग: कौरवों और पांडवों का जन्म।"
+        }
+      ]
+    }
+  ]
+}

@@ -52,3 +52,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 2 English descriptions and chapters: `docs/mahabharat-ep2-upload-pack.md`.
 - Ep 3 (Bhishma's Terrible Oath): Short and Full complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep3/bhishma-short.mp4` and `video/mahabharat-ep3/bhishma-full.mp4`.
 - Ep 3 English descriptions and chapters: `docs/mahabharat-ep3-upload-pack.md`.
+- Ep 4 (Dhritarashtra, Pandu & Vidura): Short and Full complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep4/three-brothers-short.mp4` and `video/mahabharat-ep4/three-brothers-full.mp4`.
+- Ep 4 English descriptions and chapters: `docs/mahabharat-ep4-upload-pack.md`.

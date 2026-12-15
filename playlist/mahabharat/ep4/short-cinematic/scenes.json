@@ -1,0 +1,229 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep3-short/01-prince-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/01-empty-throne.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-short/group-01.wav"
+      ],
+      "transcript": [
+        "जिस वंश के लिए भीष्म ने सिंहासन छोड़ा था, वही वंश एक दिन उत्तराधिकारी के बिना रह गया। अब हस्तिनापुर का भविष्य कौन बचाएगा?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "प्रतिज्ञा के बाद संकट",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.766,
+          "text": "जिस वंश के लिए भीष्म ने"
+        },
+        {
+          "start": 1.766,
+          "end": 3.728,
+          "text": "सिंहासन छोड़ा था, वही वंश"
+        },
+        {
+          "start": 3.728,
+          "end": 5.984,
+          "text": "एक दिन उत्तराधिकारी के बिना"
+        },
+        {
+          "start": 5.984,
+          "end": 7.848,
+          "text": "रह गया। अब हस्तिनापुर का"
+        },
+        {
+          "start": 7.848,
+          "end": 9.32,
+          "text": "भविष्य कौन बचाएगा?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-short/06-vichitravirya-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/07-ambika-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/02-vyasa-and-mother.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-short/group-02.wav"
+      ],
+      "transcript": [
+        "सत्यवती के पुत्र चित्रांगद और विचित्रवीर्य चल बसे। विचित्रवीर्य की रानियाँ अंबिका और अंबालिका थीं। तब सत्यवती ने अपने बड़े पुत्र ऋषि व्यास को बुलाया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "सत्यवती की पुकार",
+      "hold": 0.2,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.33,
+          "text": "सत्यवती के पुत्र चित्रांगद"
+        },
+        {
+          "start": 2.33,
+          "end": 4.255,
+          "text": "और विचित्रवीर्य चल बसे।"
+        },
+        {
+          "start": 4.255,
+          "end": 6.383,
+          "text": "विचित्रवीर्य की रानियाँ"
+        },
+        {
+          "start": 6.383,
+          "end": 8.308,
+          "text": "अंबिका और अंबालिका थीं।"
+        },
+        {
+          "start": 8.308,
+          "end": 10.232,
+          "text": "तब सत्यवती ने अपने बड़े"
+        },
+        {
+          "start": 10.232,
+          "end": 12.36,
+          "text": "पुत्र ऋषि व्यास को बुलाया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep4-short/03-royal-mothers.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/04-vidura-mother-reframe.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep4-short/05-pandu-reframe.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep4-short/group-03.wav"
+      ],
+      "transcript": [
+        "नियोग की प्राचीन परंपरा में, व्यास और अंबिका से धृतराष्ट्र, अंबालिका से पांडु, और एक सेविका से विदुर जन्मे। आगे धृतराष्ट्र और पांडु के परिवारों से जुड़ेंगे कौरव और पांडव।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "text": "तीन भाइयों का जन्म",
+      "hold": 0.45,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_out": 0.35,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.047,
+          "text": "नियोग की प्राचीन परंपरा"
+        },
+        {
+          "start": 2.047,
+          "end": 3.889,
+          "text": "में, व्यास और अंबिका से"
+        },
+        {
+          "start": 3.889,
+          "end": 5.936,
+          "text": "धृतराष्ट्र, अंबालिका से"
+        },
+        {
+          "start": 5.936,
+          "end": 7.676,
+          "text": "पांडु, और एक सेविका से"
+        },
+        {
+          "start": 7.676,
+          "end": 10.031,
+          "text": "विदुर जन्मे। आगे धृतराष्ट्र"
+        },
+        {
+          "start": 10.031,
+          "end": 11.975,
+          "text": "और पांडु के परिवारों से"
+        },
+        {
+          "start": 11.975,
+          "end": 13.92,
+          "text": "जुड़ेंगे कौरव और पांडव।"
+        }
+      ]
+    }
+  ]
+}
