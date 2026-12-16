@@ -1,0 +1,247 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep11-short/11-dice.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/01-yudhishthira.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/02-brothers.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep12-short/group-01-paced.wav"
+      ],
+      "transcript": [
+        "एक ही खेल में इंद्रप्रस्थ के राजा ने अपना राज्य, अपने भाई और खुद को दाँव पर लगा दिया। यह था हस्तिनापुर का पासों का खेल।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.64,
+          "text": "एक ही खेल में इंद्रप्रस्थ के"
+        },
+        {
+          "start": 2.64,
+          "end": 5.164,
+          "text": "राजा ने अपना राज्य, अपने भाई"
+        },
+        {
+          "start": 5.164,
+          "end": 7.46,
+          "text": "और खुद को दाँव पर लगा दिया।"
+        },
+        {
+          "start": 7.46,
+          "end": 10.444,
+          "text": "यह था हस्तिनापुर का पासों का खेल।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep12-short/03-duryodhana.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/04-vidura.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/01-yudhishthira.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/05-shakuni.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep12-short/group-02-paced.wav"
+      ],
+      "transcript": [
+        "ईर्ष्या से भरे दुर्योधन को शकुनि ने योजना बताई। विदुर की चेतावनी के बावजूद युधिष्ठिर ने चुनौती स्वीकार की। दुर्योधन की ओर से शकुनि खेला और छल से बार-बार जीता।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.516,
+          "text": "ईर्ष्या से भरे दुर्योधन को"
+        },
+        {
+          "start": 2.516,
+          "end": 4.346,
+          "text": "शकुनि ने योजना बताई।"
+        },
+        {
+          "start": 4.346,
+          "end": 6.862,
+          "text": "विदुर की चेतावनी के बावजूद"
+        },
+        {
+          "start": 6.862,
+          "end": 9.607,
+          "text": "युधिष्ठिर ने चुनौती स्वीकार"
+        },
+        {
+          "start": 9.607,
+          "end": 12.009,
+          "text": "की। दुर्योधन की ओर से शकुनि"
+        },
+        {
+          "start": 12.009,
+          "end": 14.411,
+          "text": "खेला और छल से बार-बार जीता।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep12-short/02-brothers.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/01-yudhishthira.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/07-messenger.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/06-draupadi.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep12-short/group-03-paced.wav"
+      ],
+      "transcript": [
+        "धन और राज्य के बाद युधिष्ठिर अपने भाइयों को, फिर स्वयं को हार गए। तब उन्होंने द्रौपदी को भी दाँव पर लगाया। बुलाए जाने पर द्रौपदी ने पूछा—जो खुद को हार चुका था, उसे मुझे दाँव पर लगाने का क्या अधिकार था? सभा क्या उत्तर देगी?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.232,
+          "text": "धन और राज्य के बाद युधिष्ठिर"
+        },
+        {
+          "start": 2.232,
+          "end": 4.366,
+          "text": "अपने भाइयों को, फिर स्वयं को"
+        },
+        {
+          "start": 4.366,
+          "end": 6.501,
+          "text": "हार गए। तब उन्होंने द्रौपदी"
+        },
+        {
+          "start": 6.501,
+          "end": 7.956,
+          "text": "को भी दाँव पर लगाया।"
+        },
+        {
+          "start": 7.956,
+          "end": 9.897,
+          "text": "बुलाए जाने पर द्रौपदी ने"
+        },
+        {
+          "start": 9.897,
+          "end": 11.837,
+          "text": "पूछा—जो खुद को हार चुका था,"
+        },
+        {
+          "start": 11.837,
+          "end": 13.778,
+          "text": "उसे मुझे दाँव पर लगाने का"
+        },
+        {
+          "start": 13.778,
+          "end": 15.621,
+          "text": "क्या अधिकार था? सभा क्या"
+        },
+        {
+          "start": 15.621,
+          "end": 16.494,
+          "text": "उत्तर देगी?"
+        }
+      ]
+    }
+  ]
+}

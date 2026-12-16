@@ -276,7 +276,9 @@ def render_scene(idx, scene, W, H, fps, workdir: Path, crf=20, preset="fast"):
     filters.append(f"[joined]{','.join(post)}[bg]")
     audio_index, overlay_index = len(shots), len(shots) + 1
     inputs += ["-i", str(scene_wav), "-loop", "1", "-framerate", str(fps), "-i", str(overlay_path)]
-    filters.append(f"[bg][{overlay_index}:v]overlay=0:0[ov]")
+    # The main picture is finite but the still overlay loops forever. End the
+    # overlay when the picture ends, independently of the audio duration.
+    filters.append(f"[bg][{overlay_index}:v]overlay=0:0:shortest=1[ov]")
     filters.append(captions)
     filters.append(f"[{audio_index}:a]afade=t=in:st=0:d=0.1,"
                    f"afade=t=out:st={max(0.0, dur-0.4):.3f}:d=0.4[a]")
@@ -287,7 +289,9 @@ def render_scene(idx, scene, W, H, fps, workdir: Path, crf=20, preset="fast"):
         "-map", "[v]", "-map", "[a]",
         "-c:v", "libx264", "-crf", str(crf), "-preset", preset,
         "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
-        "-shortest", str(out),
+        # Do not use output-level -shortest: the rounded video frame count can
+        # extend slightly beyond the audio, and -shortest drops that last frame.
+        str(out),
     ])
     return out, dur
 

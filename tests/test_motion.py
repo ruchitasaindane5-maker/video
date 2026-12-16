@@ -46,6 +46,24 @@ class MotionTests(unittest.TestCase):
             pixel = frame(out, dur / 2)[80, 160]
             self.assertGreater(int(pixel[1]), int(pixel[0]) + 60)
 
+    def test_scene_keeps_last_rounded_video_frame(self):
+        # 1.4933 s of voice + the renderer's 0.4 s gap + 0.3 s hold
+        # rounds up to 66 frames at 30 fps. Output-level -shortest used
+        # to stop at the shorter audio stream and discard the last frame.
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            Image.new("RGB", (320, 180), "green").save(p / "image.png")
+            sf.write(p / "voice.wav", np.zeros(round(1.4933 * 44100), dtype=np.float32), 44100)
+            scene = {"image": str(p / "image.png"), "audio": [str(p / "voice.wav")],
+                     "captions": [], "hold": 0.3, "transition": "cut", "oversample": 1}
+            out, dur = render_scene(1, scene, 320, 180, 30, p, 24, "ultrafast")
+            decoded = subprocess.run(
+                [FFMPEG, "-v", "error", "-i", str(out), "-map", "0:v:0", "-vf", "scale=8:8,format=gray",
+                 "-fps_mode", "passthrough", "-f", "rawvideo", "-"],
+                capture_output=True, check=True,
+            ).stdout
+            self.assertEqual(len(decoded) // 64, round(dur * 30))
+
     def test_render_visibly_zooms_in_then_out(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp)
