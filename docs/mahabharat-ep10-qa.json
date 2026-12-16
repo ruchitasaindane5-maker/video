@@ -1,0 +1,480 @@
+{
+  "short": {
+    "media": {
+      "duration": 42.83,
+      "width": 1080,
+      "height": 1920,
+      "sar": "1:1",
+      "bytes": 9903192
+    },
+    "predicted_duration": 42.8,
+    "scene_starts_predicted": [
+      0.0,
+      13.366666666666667,
+      28.9
+    ],
+    "shots": 10,
+    "clips": 3,
+    "cues": 19,
+    "decode_loudness": {
+      "strict_complete_decode": true,
+      "black_intervals": [],
+      "integrated_lufs": -17.6,
+      "true_peak_dbtp": -1.5
+    },
+    "cuts": [
+      {
+        "predicted": 4.467,
+        "detected": 4.488,
+        "score": 0.622788,
+        "difference": 0.021
+      },
+      {
+        "predicted": 8.933,
+        "detected": 8.955,
+        "score": 0.591685,
+        "difference": 0.021
+      },
+      {
+        "predicted": 13.367,
+        "detected": 13.375,
+        "score": 0.560428,
+        "difference": 0.009
+      },
+      {
+        "predicted": 17.267,
+        "detected": 17.275,
+        "score": 0.620871,
+        "difference": 0.009
+      },
+      {
+        "predicted": 21.167,
+        "detected": 21.175,
+        "score": 0.462485,
+        "difference": 0.009
+      },
+      {
+        "predicted": 25.033,
+        "detected": 25.042,
+        "score": 0.611191,
+        "difference": 0.009
+      },
+      {
+        "predicted": 28.9,
+        "detected": 28.899,
+        "score": 0.654006,
+        "difference": -0.001
+      },
+      {
+        "predicted": 33.533,
+        "detected": 33.532,
+        "score": 0.705715,
+        "difference": -0.001
+      },
+      {
+        "predicted": 38.167,
+        "detected": 38.166,
+        "score": 0.651551,
+        "difference": -0.001
+      }
+    ],
+    "motion": {
+      "in": {
+        "scale": 1.12382,
+        "features": 1125,
+        "inliers": 1108
+      },
+      "out": {
+        "scale": 0.89057,
+        "features": 1127,
+        "inliers": 1118
+      }
+    },
+    "audio": {
+      "peak_sample": 0.84337,
+      "samples_at_full_scale": 0,
+      "timing": [
+        {
+          "file": "group-01-paced.wav",
+          "position": 2.28,
+          "offset": 0.0263,
+          "correlation": 0.881
+        },
+        {
+          "file": "group-01-paced.wav",
+          "position": 6.33,
+          "offset": 0.0263,
+          "correlation": 0.932
+        },
+        {
+          "file": "group-01-paced.wav",
+          "position": 9.87,
+          "offset": 0.0263,
+          "correlation": 0.863
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 2.67,
+          "offset": 0.0143,
+          "correlation": 0.932
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 7.41,
+          "offset": 0.0143,
+          "correlation": 0.883
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 11.56,
+          "offset": 0.0143,
+          "correlation": 0.907
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 2.38,
+          "offset": 0.004,
+          "correlation": 0.92
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 6.6,
+          "offset": 0.004,
+          "correlation": 0.924
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 10.3,
+          "offset": 0.004,
+          "correlation": 0.927
+        }
+      ]
+    },
+    "raw_video_md5": "MD5=c1c3a333ac2804af58a693af104d73fa",
+    "final_video_md5": "MD5=c1c3a333ac2804af58a693af104d73fa"
+  },
+  "full": {
+    "media": {
+      "duration": 134.32,
+      "width": 1920,
+      "height": 1080,
+      "sar": "1:1",
+      "bytes": 33441959
+    },
+    "predicted_duration": 134.26666666666665,
+    "scene_starts_predicted": [
+      0.0,
+      18.0,
+      53.766666666666666,
+      73.5,
+      96.56666666666666
+    ],
+    "shots": 29,
+    "clips": 6,
+    "cues": 44,
+    "decode_loudness": {
+      "strict_complete_decode": true,
+      "black_intervals": [],
+      "integrated_lufs": -16.6,
+      "true_peak_dbtp": -1.2
+    },
+    "cuts": [
+      {
+        "predicted": 4.5,
+        "detected": 4.521,
+        "score": 0.615818,
+        "difference": 0.021
+      },
+      {
+        "predicted": 9.0,
+        "detected": 9.021,
+        "score": 0.619474,
+        "difference": 0.021
+      },
+      {
+        "predicted": 13.5,
+        "detected": 13.521,
+        "score": 0.578419,
+        "difference": 0.021
+      },
+      {
+        "predicted": 18.0,
+        "detected": 18.021,
+        "score": 0.496348,
+        "difference": 0.021
+      },
+      {
+        "predicted": 22.5,
+        "detected": 22.521,
+        "score": 0.437282,
+        "difference": 0.021
+      },
+      {
+        "predicted": 26.967,
+        "detected": 26.987,
+        "score": 0.562216,
+        "difference": 0.021
+      },
+      {
+        "predicted": 31.433,
+        "detected": 31.454,
+        "score": 0.403978,
+        "difference": 0.021
+      },
+      {
+        "predicted": 35.9,
+        "detected": 35.921,
+        "score": 0.595828,
+        "difference": 0.021
+      },
+      {
+        "predicted": 40.367,
+        "detected": 40.387,
+        "score": 0.65113,
+        "difference": 0.021
+      },
+      {
+        "predicted": 44.833,
+        "detected": 44.854,
+        "score": 0.608893,
+        "difference": 0.021
+      },
+      {
+        "predicted": 49.3,
+        "detected": 49.321,
+        "score": 0.60559,
+        "difference": 0.021
+      },
+      {
+        "predicted": 53.767,
+        "detected": 53.803,
+        "score": 0.49888,
+        "difference": 0.037
+      },
+      {
+        "predicted": 58.7,
+        "detected": 58.737,
+        "score": 0.483706,
+        "difference": 0.037
+      },
+      {
+        "predicted": 63.633,
+        "detected": 63.67,
+        "score": 0.641767,
+        "difference": 0.037
+      },
+      {
+        "predicted": 68.567,
+        "detected": 68.603,
+        "score": 0.597924,
+        "difference": 0.037
+      },
+      {
+        "predicted": 73.5,
+        "detected": 73.544,
+        "score": 0.628647,
+        "difference": 0.044
+      },
+      {
+        "predicted": 78.133,
+        "detected": 78.177,
+        "score": 0.464188,
+        "difference": 0.044
+      },
+      {
+        "predicted": 82.767,
+        "detected": 82.81,
+        "score": 0.582258,
+        "difference": 0.044
+      },
+      {
+        "predicted": 87.367,
+        "detected": 87.41,
+        "score": 0.625841,
+        "difference": 0.044
+      },
+      {
+        "predicted": 91.967,
+        "detected": 92.01,
+        "score": 0.665229,
+        "difference": 0.044
+      },
+      {
+        "predicted": 96.567,
+        "detected": 96.62,
+        "score": 0.564405,
+        "difference": 0.053
+      },
+      {
+        "predicted": 101.3,
+        "detected": 101.353,
+        "score": 0.483535,
+        "difference": 0.053
+      },
+      {
+        "predicted": 106.033,
+        "detected": 106.087,
+        "score": 0.614365,
+        "difference": 0.053
+      },
+      {
+        "predicted": 110.767,
+        "detected": 110.82,
+        "score": 0.404366,
+        "difference": 0.053
+      },
+      {
+        "predicted": 115.467,
+        "detected": 115.52,
+        "score": 0.678238,
+        "difference": 0.053
+      },
+      {
+        "predicted": 120.167,
+        "detected": 120.22,
+        "score": 0.605493,
+        "difference": 0.053
+      },
+      {
+        "predicted": 124.867,
+        "detected": 124.92,
+        "score": 0.60688,
+        "difference": 0.053
+      },
+      {
+        "predicted": 129.567,
+        "detected": 129.62,
+        "score": 0.557855,
+        "difference": 0.053
+      }
+    ],
+    "motion": {
+      "in": {
+        "scale": 1.12382,
+        "features": 987,
+        "inliers": 978
+      },
+      "out": {
+        "scale": 0.89057,
+        "features": 1011,
+        "inliers": 1005
+      }
+    },
+    "audio": {
+      "peak_sample": 0.86456,
+      "samples_at_full_scale": 0,
+      "timing": [
+        {
+          "file": "group-01-paced.wav",
+          "position": 3.11,
+          "offset": 0.0263,
+          "correlation": 0.84
+        },
+        {
+          "file": "group-01-paced.wav",
+          "position": 8.65,
+          "offset": 0.0263,
+          "correlation": 0.878
+        },
+        {
+          "file": "group-01-paced.wav",
+          "position": 13.49,
+          "offset": 0.0263,
+          "correlation": 0.858
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 5.12,
+          "offset": 0.0255,
+          "correlation": 0.874
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 14.22,
+          "offset": 0.0256,
+          "correlation": 0.879
+        },
+        {
+          "file": "group-02-paced.wav",
+          "position": 22.19,
+          "offset": 0.0256,
+          "correlation": 0.801
+        },
+        {
+          "file": "dhrishtadyumna-dialogue-paced.wav",
+          "position": 1.12,
+          "offset": 0.0255,
+          "correlation": 0.764
+        },
+        {
+          "file": "dhrishtadyumna-dialogue-paced.wav",
+          "position": 3.12,
+          "offset": 0.0252,
+          "correlation": 0.806
+        },
+        {
+          "file": "dhrishtadyumna-dialogue-paced.wav",
+          "position": 4.84,
+          "offset": 0.0255,
+          "correlation": 0.739
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 3.43,
+          "offset": 0.0416,
+          "correlation": 0.848
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 9.52,
+          "offset": 0.0416,
+          "correlation": 0.889
+        },
+        {
+          "file": "group-03-paced.wav",
+          "position": 14.85,
+          "offset": 0.0415,
+          "correlation": 0.903
+        },
+        {
+          "file": "group-04-paced.wav",
+          "position": 4.03,
+          "offset": 0.0488,
+          "correlation": 0.887
+        },
+        {
+          "file": "group-04-paced.wav",
+          "position": 11.19,
+          "offset": 0.0487,
+          "correlation": 0.915
+        },
+        {
+          "file": "group-04-paced.wav",
+          "position": 17.45,
+          "offset": 0.0487,
+          "correlation": 0.89
+        },
+        {
+          "file": "group-05-paced.wav",
+          "position": 6.66,
+          "offset": 0.0581,
+          "correlation": 0.926
+        },
+        {
+          "file": "group-05-paced.wav",
+          "position": 18.5,
+          "offset": 0.0581,
+          "correlation": 0.86
+        },
+        {
+          "file": "group-05-paced.wav",
+          "position": 28.86,
+          "offset": 0.0581,
+          "correlation": 0.879
+        }
+      ]
+    },
+    "raw_video_md5": "MD5=efc33508fdbec34ce4321c99ec2e0dce",
+    "final_video_md5": "MD5=efc33508fdbec34ce4321c99ec2e0dce"
+  }
+}

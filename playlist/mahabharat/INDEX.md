@@ -64,3 +64,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 8 English descriptions and chapters: `docs/mahabharat-ep8-upload-pack.md`. Production and QA: `docs/mahabharat-ep8-render-notes.md`.
 - Ep 9 (Karna: The Warrior Born With Divine Armour): Short 0:43.88 and Full 2:04.78 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep9/karna-short.mp4` and `video/mahabharat-ep9/karna-full.mp4`.
 - Ep 9 English descriptions and chapters: `docs/mahabharat-ep9-upload-pack.md`. Production and QA: `docs/mahabharat-ep9-render-notes.md`.
+- Ep 10 (Draupadi's Swayamvara): Short 0:42.83 and Full 2:14.32 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep10/draupadi-short.mp4` and `video/mahabharat-ep10/draupadi-full.mp4`.
+- Ep 10 English titles, descriptions and chapters: `docs/mahabharat-ep10-upload-pack.md`. Production and QA: `docs/mahabharat-ep10-render-notes.md`.

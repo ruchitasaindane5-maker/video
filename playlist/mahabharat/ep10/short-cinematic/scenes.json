@@ -1,0 +1,241 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-short/01-draupadi.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/02-target.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/03-suitor.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-short/group-01-paced.wav"
+      ],
+      "transcript": [
+        "पंचाल की सभा में द्रौपदी का स्वयंवर था। भारी धनुष और ऊँचे लक्ष्य की चुनौती के सामने बड़े-बड़े राजा असफल हो गए। कई कथाएँ इस लक्ष्य को घूमती मछली बताती हैं।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.301,
+          "text": "पंचाल की सभा में द्रौपदी का"
+        },
+        {
+          "start": 2.301,
+          "end": 4.706,
+          "text": "स्वयंवर था। भारी धनुष और ऊँचे"
+        },
+        {
+          "start": 4.706,
+          "end": 6.902,
+          "text": "लक्ष्य की चुनौती के सामने"
+        },
+        {
+          "start": 6.902,
+          "end": 9.098,
+          "text": "बड़े-बड़े राजा असफल हो गए।"
+        },
+        {
+          "start": 9.098,
+          "end": 11.399,
+          "text": "कई कथाएँ इस लक्ष्य को घूमती"
+        },
+        {
+          "start": 11.399,
+          "end": 12.654,
+          "text": "मछली बताती हैं।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-short/04-potter.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/05-duryodhana.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/06-arjuna.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/07-arjuna-aims.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-short/group-02-paced.wav"
+      ],
+      "transcript": [
+        "लाक्षागृह की आग से बचे पांडव पहचान छिपाकर वहाँ पहुँचे थे। सभा में दुर्योधन भी था। ब्राह्मण वेश में बैठे अर्जुन उठे, धनुष चढ़ाया और यंत्र के छेद से ऊपर रखा लक्ष्य भेद दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.544,
+          "text": "लाक्षागृह की आग से बचे पांडव"
+        },
+        {
+          "start": 2.544,
+          "end": 5.089,
+          "text": "पहचान छिपाकर वहाँ पहुँचे थे।"
+        },
+        {
+          "start": 5.089,
+          "end": 7.08,
+          "text": "सभा में दुर्योधन भी था।"
+        },
+        {
+          "start": 7.08,
+          "end": 9.735,
+          "text": "ब्राह्मण वेश में बैठे अर्जुन"
+        },
+        {
+          "start": 9.735,
+          "end": 12.169,
+          "text": "उठे, धनुष चढ़ाया और यंत्र के"
+        },
+        {
+          "start": 12.169,
+          "end": 14.824,
+          "text": "छेद से ऊपर रखा लक्ष्य भेद दिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-short/09-garland-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/08-brothers.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-short/10-symbolic-throne.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-short/group-03-paced.wav"
+      ],
+      "transcript": [
+        "द्रौपदी ने अर्जुन को वरमाला पहनाई। क्रोधित राजाओं का अर्जुन और भीम ने सामना किया। बाद में द्रौपदी का विवाह पाँचों पांडवों से हुआ। अगले भाग में इंद्रप्रस्थ का उदय देखेंगे।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.233,
+          "text": "द्रौपदी ने अर्जुन को वरमाला"
+        },
+        {
+          "start": 2.233,
+          "end": 4.174,
+          "text": "पहनाई। क्रोधित राजाओं का"
+        },
+        {
+          "start": 4.174,
+          "end": 6.31,
+          "text": "अर्जुन और भीम ने सामना किया।"
+        },
+        {
+          "start": 6.31,
+          "end": 8.251,
+          "text": "बाद में द्रौपदी का विवाह"
+        },
+        {
+          "start": 8.251,
+          "end": 9.998,
+          "text": "पाँचों पांडवों से हुआ।"
+        },
+        {
+          "start": 9.998,
+          "end": 12.231,
+          "text": "अगले भाग में इंद्रप्रस्थ का"
+        },
+        {
+          "start": 12.231,
+          "end": 13.202,
+          "text": "उदय देखेंगे।"
+        }
+      ]
+    }
+  ]
+}

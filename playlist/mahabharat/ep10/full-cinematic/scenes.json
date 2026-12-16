@@ -1,0 +1,533 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/02-arjuna-disguised.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/04-bow-and-target.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/01-draupadi.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/11-arjuna-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "राजाओं से भरी सभा में एक अपरिचित युवक उठा। सामने था भारी धनुष और ऊपर यंत्र के पार रखा लक्ष्य। यह द्रौपदी के स्वयंवर की कथा है, जिसमें उस युवक की पहचान अधिकांश लोगों से छिपी थी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 4.198,
+          "text": "राजाओं से भरी सभा में एक अपरिचित युवक उठा।"
+        },
+        {
+          "start": 4.198,
+          "end": 8.395,
+          "text": "सामने था भारी धनुष और ऊपर यंत्र के पार रखा"
+        },
+        {
+          "start": 8.395,
+          "end": 12.338,
+          "text": "लक्ष्य। यह द्रौपदी के स्वयंवर की कथा है,"
+        },
+        {
+          "start": 12.338,
+          "end": 17.299,
+          "text": "जिसमें उस युवक की पहचान अधिकांश लोगों से छिपी थी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep6-full/04-drupada-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/11-drupada-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/03-potter-house.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/12-potter-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/02-arjuna-disguised.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/01-draupadi.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/10-draupadi-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/13-target-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-full/group-02-paced.wav",
+        "audio/mahabharat-ep10-full/dhrishtadyumna-dialogue-paced.wav"
+      ],
+      "transcript": [
+        "पंचाल के राजा द्रुपद ने द्रौपदी के स्वयंवर के लिए राजाओं और वीरों को बुलाया। मन ही मन वे चाहते थे कि अर्जुन उनकी पुत्री के पति बनें, पर उन्होंने यह बात किसी से नहीं कही। दूसरी ओर पांडव लाक्षागृह की आग से बचकर अपनी माँ कुंती के साथ गुप्त जीवन बिता रहे थे। वे ब्राह्मणों के वेश में पंचाल पहुँचे और कुम्हार के घर ठहरे। सभा में द्रौपदी वरमाला लेकर आईं। उनके भाई धृष्टद्युम्न ने चुनौती सुनाई:",
+        "इस धनुष पर प्रत्यंचा चढ़ाकर पाँच तीरों से यंत्र के ऊपर लगे लक्ष्य को भेदो।"
+      ],
+      "speakers": [
+        "",
+        "धृष्टद्युम्न"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.275,
+          "text": "पंचाल के राजा द्रुपद ने द्रौपदी के स्वयंवर"
+        },
+        {
+          "start": 3.275,
+          "end": 5.708,
+          "text": "के लिए राजाओं और वीरों को बुलाया।"
+        },
+        {
+          "start": 5.708,
+          "end": 8.795,
+          "text": "मन ही मन वे चाहते थे कि अर्जुन उनकी पुत्री"
+        },
+        {
+          "start": 8.795,
+          "end": 11.603,
+          "text": "के पति बनें, पर उन्होंने यह बात किसी से"
+        },
+        {
+          "start": 11.603,
+          "end": 14.597,
+          "text": "नहीं कही। दूसरी ओर पांडव लाक्षागृह की आग"
+        },
+        {
+          "start": 14.597,
+          "end": 17.591,
+          "text": "से बचकर अपनी माँ कुंती के साथ गुप्त जीवन"
+        },
+        {
+          "start": 17.591,
+          "end": 20.304,
+          "text": "बिता रहे थे। वे ब्राह्मणों के वेश में"
+        },
+        {
+          "start": 20.304,
+          "end": 22.924,
+          "text": "पंचाल पहुँचे और कुम्हार के घर ठहरे।"
+        },
+        {
+          "start": 22.924,
+          "end": 25.357,
+          "text": "सभा में द्रौपदी वरमाला लेकर आईं।"
+        },
+        {
+          "start": 25.357,
+          "end": 28.445,
+          "text": "उनके भाई धृष्टद्युम्न ने चुनौती सुनाई:"
+        },
+        {
+          "start": 28.845,
+          "end": 32.44,
+          "text": "धृष्टद्युम्न: इस धनुष पर प्रत्यंचा चढ़ाकर पाँच तीरों से"
+        },
+        {
+          "start": 32.44,
+          "end": 35.083,
+          "text": "यंत्र के ऊपर लगे लक्ष्य को भेदो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/04-bow-and-target.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/13-target-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/05-suitors.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/06-karna-observes.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-full/group-03-paced.wav"
+      ],
+      "transcript": [
+        "कथा के इस रूप में तीर यंत्र के छेद से होकर निशाने तक पहुँचने थे। लोकप्रिय कथाओं में लक्ष्य को घूमती मछली और जल में उसके प्रतिबिंब के रूप में भी दिखाया जाता है। कई राजाओं का प्रयास असफल रहा। कर्ण भी वहाँ थे; उनके प्रयास का वर्णन अलग-अलग पाठों में भिन्न मिलता है।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.987,
+          "text": "कथा के इस रूप में तीर यंत्र के छेद से होकर"
+        },
+        {
+          "start": 2.987,
+          "end": 6.067,
+          "text": "निशाने तक पहुँचने थे। लोकप्रिय कथाओं में"
+        },
+        {
+          "start": 6.067,
+          "end": 8.68,
+          "text": "लक्ष्य को घूमती मछली और जल में उसके"
+        },
+        {
+          "start": 8.68,
+          "end": 11.574,
+          "text": "प्रतिबिंब के रूप में भी दिखाया जाता है।"
+        },
+        {
+          "start": 11.574,
+          "end": 13.72,
+          "text": "कई राजाओं का प्रयास असफल रहा।"
+        },
+        {
+          "start": 13.72,
+          "end": 16.52,
+          "text": "कर्ण भी वहाँ थे; उनके प्रयास का वर्णन"
+        },
+        {
+          "start": 16.52,
+          "end": 19.04,
+          "text": "अलग-अलग पाठों में भिन्न मिलता है।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/02-arjuna-disguised.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/11-arjuna-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/08-arjuna-aims.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/13-target-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/09-garland.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-full/group-04-paced.wav"
+      ],
+      "transcript": [
+        "राजाओं के बाद ब्राह्मणों के बीच बैठे अर्जुन उठे। कुछ दर्शक आश्चर्य में थे, कुछ उन्हें प्रोत्साहित कर रहे थे। अर्जुन ने धनुष पर प्रत्यंचा चढ़ाई और पाँच तीरों से लक्ष्य गिरा दिया। सभा गूँज उठी। द्रौपदी ने आगे बढ़कर अर्जुन को वरमाला पहनाई, पर उनकी पहचान अभी भी अधिकांश लोगों से छिपी थी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.01,
+          "text": "राजाओं के बाद ब्राह्मणों के बीच बैठे"
+        },
+        {
+          "start": 3.01,
+          "end": 6.221,
+          "text": "अर्जुन उठे। कुछ दर्शक आश्चर्य में थे, कुछ"
+        },
+        {
+          "start": 6.221,
+          "end": 8.629,
+          "text": "उन्हें प्रोत्साहित कर रहे थे।"
+        },
+        {
+          "start": 8.629,
+          "end": 12.041,
+          "text": "अर्जुन ने धनुष पर प्रत्यंचा चढ़ाई और पाँच"
+        },
+        {
+          "start": 12.041,
+          "end": 14.148,
+          "text": "तीरों से लक्ष्य गिरा दिया।"
+        },
+        {
+          "start": 14.148,
+          "end": 17.459,
+          "text": "सभा गूँज उठी। द्रौपदी ने आगे बढ़कर अर्जुन"
+        },
+        {
+          "start": 17.459,
+          "end": 20.369,
+          "text": "को वरमाला पहनाई, पर उनकी पहचान अभी भी"
+        },
+        {
+          "start": 20.369,
+          "end": 22.376,
+          "text": "अधिकांश लोगों से छिपी थी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/07-confrontation.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/16-brothers-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/03-potter-house.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/12-potter-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/10-draupadi-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/18-garland-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep10-full/09-garland.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/21-symbolic-hall.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep10-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "कुछ राजा इस परिणाम से क्रोधित होकर द्रुपद की ओर बढ़े। अर्जुन और भीम ने उनका सामना किया और कृष्ण ने राजाओं को लड़ाई रोकने के लिए समझाया। कुम्हार के घर लौटकर भाइयों ने द्रौपदी को उस दिन की भिक्षा बताया। कुंती ने बिना देखे सबको उसे मिलकर बाँटने को कहा। फिर द्रौपदी को देखकर वे चिंतित हुईं कि कहीं उसे कष्ट न पहुँचे। विचार-विमर्श के बाद द्रौपदी का विवाह पाँचों पांडवों से हुआ। अब उनके परिवार के सामने राज्य में अपने अधिकार का प्रश्न था। अगले भाग में देखेंगे खांडवप्रस्थ से इंद्रप्रस्थ के उदय की कहानी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.201,
+          "text": "कुछ राजा इस परिणाम से क्रोधित होकर द्रुपद"
+        },
+        {
+          "start": 3.201,
+          "end": 6.025,
+          "text": "की ओर बढ़े। अर्जुन और भीम ने उनका सामना"
+        },
+        {
+          "start": 6.025,
+          "end": 9.132,
+          "text": "किया और कृष्ण ने राजाओं को लड़ाई रोकने के"
+        },
+        {
+          "start": 9.132,
+          "end": 12.239,
+          "text": "लिए समझाया। कुम्हार के घर लौटकर भाइयों ने"
+        },
+        {
+          "start": 12.239,
+          "end": 14.78,
+          "text": "द्रौपदी को उस दिन की भिक्षा बताया।"
+        },
+        {
+          "start": 14.78,
+          "end": 17.887,
+          "text": "कुंती ने बिना देखे सबको उसे मिलकर बाँटने"
+        },
+        {
+          "start": 17.887,
+          "end": 20.711,
+          "text": "को कहा। फिर द्रौपदी को देखकर वे चिंतित"
+        },
+        {
+          "start": 20.711,
+          "end": 22.971,
+          "text": "हुईं कि कहीं उसे कष्ट न पहुँचे।"
+        },
+        {
+          "start": 22.971,
+          "end": 25.889,
+          "text": "विचार-विमर्श के बाद द्रौपदी का विवाह"
+        },
+        {
+          "start": 25.889,
+          "end": 28.902,
+          "text": "पाँचों पांडवों से हुआ। अब उनके परिवार के"
+        },
+        {
+          "start": 28.902,
+          "end": 32.009,
+          "text": "सामने राज्य में अपने अधिकार का प्रश्न था।"
+        },
+        {
+          "start": 32.009,
+          "end": 34.833,
+          "text": "अगले भाग में देखेंगे खांडवप्रस्थ से"
+        },
+        {
+          "start": 34.833,
+          "end": 36.998,
+          "text": "इंद्रप्रस्थ के उदय की कहानी।"
+        }
+      ]
+    }
+  ]
+}
