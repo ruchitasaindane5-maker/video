@@ -1,0 +1,556 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/03-potter-house.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/01-indraprastha.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/09-duryodhana.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "जिन पांडवों को मृत समझा गया था, वही एक दिन वैभवशाली राजधानी के स्वामी बने। मगर यह समृद्धि परिवार में ईर्ष्या भी जगाने वाली थी। यह कहानी है इंद्रप्रस्थ के उदय की।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.442,
+          "text": "जिन पांडवों को मृत समझा गया था, वही एक दिन"
+        },
+        {
+          "start": 3.442,
+          "end": 6.238,
+          "text": "वैभवशाली राजधानी के स्वामी बने।"
+        },
+        {
+          "start": 6.238,
+          "end": 10.002,
+          "text": "मगर यह समृद्धि परिवार में ईर्ष्या भी जगाने"
+        },
+        {
+          "start": 10.002,
+          "end": 13.551,
+          "text": "वाली थी। यह कहानी है इंद्रप्रस्थ के उदय की।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/09-garland.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep6-full/15-bhishma-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/02-court.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/05-market.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/12-court-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-02-paced.wav"
+      ],
+      "transcript": [
+        "द्रौपदी के स्वयंवर के बाद पांडवों के जीवित होने का समाचार हस्तिनापुर पहुँचा। पंचाल से उनका नया संबंध भी अब सबको मालूम था। भीष्म, द्रोण और विदुर ने धृतराष्ट्र को सलाह दी कि पांडवों को राज्य में उनका हिस्सा मिलना चाहिए। विदुर उन्हें वापस लाए और नगर के लोगों ने उनका स्वागत किया। परिवार में संघर्ष टालने के लिए धृतराष्ट्र ने युधिष्ठिर से कहा:"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.438,
+          "text": "द्रौपदी के स्वयंवर के बाद पांडवों के जीवित"
+        },
+        {
+          "start": 3.438,
+          "end": 6.188,
+          "text": "होने का समाचार हस्तिनापुर पहुँचा।"
+        },
+        {
+          "start": 6.188,
+          "end": 9.33,
+          "text": "पंचाल से उनका नया संबंध भी अब सबको मालूम"
+        },
+        {
+          "start": 9.33,
+          "end": 12.571,
+          "text": "था। भीष्म, द्रोण और विदुर ने धृतराष्ट्र को"
+        },
+        {
+          "start": 12.571,
+          "end": 15.42,
+          "text": "सलाह दी कि पांडवों को राज्य में उनका"
+        },
+        {
+          "start": 15.42,
+          "end": 18.759,
+          "text": "हिस्सा मिलना चाहिए। विदुर उन्हें वापस लाए"
+        },
+        {
+          "start": 18.759,
+          "end": 21.509,
+          "text": "और नगर के लोगों ने उनका स्वागत किया।"
+        },
+        {
+          "start": 21.509,
+          "end": 24.946,
+          "text": "परिवार में संघर्ष टालने के लिए धृतराष्ट्र"
+        },
+        {
+          "start": 24.946,
+          "end": 26.616,
+          "text": "ने युधिष्ठिर से कहा:"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep11-full/02-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-03-paced.wav"
+      ],
+      "transcript": [
+        "अपने भाइयों के साथ खांडवप्रस्थ जाओ और राज्य का आधा भाग लेकर वहाँ बसो।"
+      ],
+      "speakers": [
+        "धृतराष्ट्र"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.754,
+          "text": "धृतराष्ट्र: अपने भाइयों के साथ खांडवप्रस्थ जाओ और"
+        },
+        {
+          "start": 3.754,
+          "end": 6.661,
+          "text": "राज्य का आधा भाग लेकर वहाँ बसो।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep10-full/03-potter-house.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/03-foundation.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/04-builders.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/05-market.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/11-city-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-04-paced.wav"
+      ],
+      "transcript": [
+        "पांडव कुंती और द्रौपदी के साथ खांडवप्रस्थ पहुँचे। कृष्ण भी उनके साथ थे। व्यास की सहायता से भूमि नापी गई और राजधानी की नींव रखी गई। धीरे-धीरे परकोटे, द्वार, चौड़ी सड़कें, बाग और राजमहल बने। दूर-दूर से व्यापारी और शिल्पी आए। युधिष्ठिर के राज्य की यह नई राजधानी इंद्रप्रस्थ कहलायी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.512,
+          "text": "पांडव कुंती और द्रौपदी के साथ खांडवप्रस्थ"
+        },
+        {
+          "start": 3.512,
+          "end": 5.719,
+          "text": "पहुँचे। कृष्ण भी उनके साथ थे।"
+        },
+        {
+          "start": 5.719,
+          "end": 9.13,
+          "text": "व्यास की सहायता से भूमि नापी गई और राजधानी"
+        },
+        {
+          "start": 9.13,
+          "end": 12.24,
+          "text": "की नींव रखी गई। धीरे-धीरे परकोटे, द्वार,"
+        },
+        {
+          "start": 12.24,
+          "end": 14.748,
+          "text": "चौड़ी सड़कें, बाग और राजमहल बने।"
+        },
+        {
+          "start": 14.748,
+          "end": 17.457,
+          "text": "दूर-दूर से व्यापारी और शिल्पी आए।"
+        },
+        {
+          "start": 17.457,
+          "end": 20.367,
+          "text": "युधिष्ठिर के राज्य की यह नई राजधानी"
+        },
+        {
+          "start": 20.367,
+          "end": 22.073,
+          "text": "इंद्रप्रस्थ कहलायी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep7-full/17-forest-bow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/06-khandava-fire.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/13-fire-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/07-maya-rescue.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/14-rescue-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/05-market.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "नगर बसने के बहुत समय बाद, कृष्ण और अर्जुन ने अग्नि को खांडव वन जलाने में सहायता दी। इस अग्नि में अनेक जीव और वन के निवासी मारे गए। उसी विनाश के बीच मय नाम के दानव ने अर्जुन से प्राण रक्षा माँगी; अर्जुन ने उसे शरण दी। मय ने कृतज्ञ होकर सहायता का प्रस्ताव रखा। कृष्ण के सुझाव पर उसने युधिष्ठिर के लिए एक अनोखी सभा बनाने का संकल्प लिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.32,
+          "text": "नगर बसने के बहुत समय बाद, कृष्ण और अर्जुन"
+        },
+        {
+          "start": 3.32,
+          "end": 6.641,
+          "text": "ने अग्नि को खांडव वन जलाने में सहायता दी।"
+        },
+        {
+          "start": 6.641,
+          "end": 10.065,
+          "text": "इस अग्नि में अनेक जीव और वन के निवासी मारे"
+        },
+        {
+          "start": 10.065,
+          "end": 12.97,
+          "text": "गए। उसी विनाश के बीच मय नाम के दानव ने"
+        },
+        {
+          "start": 12.97,
+          "end": 16.601,
+          "text": "अर्जुन से प्राण रक्षा माँगी; अर्जुन ने उसे"
+        },
+        {
+          "start": 16.601,
+          "end": 19.403,
+          "text": "शरण दी। मय ने कृतज्ञ होकर सहायता का"
+        },
+        {
+          "start": 19.403,
+          "end": 22.412,
+          "text": "प्रस्ताव रखा। कृष्ण के सुझाव पर उसने"
+        },
+        {
+          "start": 22.412,
+          "end": 24.902,
+          "text": "युधिष्ठिर के लिए एक अनोखी सभा"
+        },
+        {
+          "start": 24.902,
+          "end": 26.666,
+          "text": "बनाने का संकल्प लिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep11-full/08-maya-sabha.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/15-hall-detail.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/01-indraprastha.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/05-market.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/09-duryodhana.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/16-duryodhana-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/15-hall-detail.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep1-full/01-hastinapura.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/10-dice.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep11-full/group-06-paced.wav"
+      ],
+      "transcript": [
+        "चौदह महीनों में बनी उस सभा में चमकते फर्श और कमल सरोवर थे। फिर समय बीतने पर युधिष्ठिर ने राजसूय यज्ञ किया। राजाओं के सामने पांडवों का वैभव और अधिकार प्रकट हुआ। यज्ञ के बाद दुर्योधन ने मय सभा में घूमते हुए जल को भूमि समझा और उसमें गिर पड़ा। भीम और कुछ लोगों की हँसी उसे अपमान जैसी लगी। पांडवों की समृद्धि देख उसकी ईर्ष्या और गहरी हुई। वह हस्तिनापुर लौटा। अगले भाग में शकुनि पासों का खेल सुझाएगा और यह संघर्ष नया मोड़ लेगा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.822,
+          "text": "चौदह महीनों में बनी उस सभा में चमकते फर्श"
+        },
+        {
+          "start": 3.822,
+          "end": 6.717,
+          "text": "और कमल सरोवर थे। फिर समय बीतने पर"
+        },
+        {
+          "start": 6.717,
+          "end": 9.612,
+          "text": "युधिष्ठिर ने राजसूय यज्ञ किया।"
+        },
+        {
+          "start": 9.612,
+          "end": 13.55,
+          "text": "राजाओं के सामने पांडवों का वैभव और अधिकार"
+        },
+        {
+          "start": 13.55,
+          "end": 17.255,
+          "text": "प्रकट हुआ। यज्ञ के बाद दुर्योधन ने मय सभा"
+        },
+        {
+          "start": 17.255,
+          "end": 21.077,
+          "text": "में घूमते हुए जल को भूमि समझा और उसमें गिर"
+        },
+        {
+          "start": 21.077,
+          "end": 24.667,
+          "text": "पड़ा। भीम और कुछ लोगों की हँसी उसे अपमान"
+        },
+        {
+          "start": 24.667,
+          "end": 28.141,
+          "text": "जैसी लगी। पांडवों की समृद्धि देख उसकी"
+        },
+        {
+          "start": 28.141,
+          "end": 31.847,
+          "text": "ईर्ष्या और गहरी हुई। वह हस्तिनापुर लौटा।"
+        },
+        {
+          "start": 31.847,
+          "end": 35.785,
+          "text": "अगले भाग में शकुनि पासों का खेल सुझाएगा और"
+        },
+        {
+          "start": 35.785,
+          "end": 37.985,
+          "text": "यह संघर्ष नया मोड़ लेगा।"
+        }
+      ]
+    }
+  ]
+}
