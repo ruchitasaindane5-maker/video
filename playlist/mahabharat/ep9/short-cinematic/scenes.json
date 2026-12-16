@@ -1,0 +1,242 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-short/01-karna-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/05-basket.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/08-karna-hero.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-short/group-01-paced.wav"
+      ],
+      "transcript": [
+        "जन्म के साथ ही एक बालक के शरीर पर दिव्य कवच और कानों में कुंडल थे। लेकिन उसकी माँ ने उसे नदी की लहरों पर छोड़ दिया। वही बालक आगे चलकर कर्ण कहलाया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.171,
+          "text": "जन्म के साथ ही एक बालक के"
+        },
+        {
+          "start": 2.171,
+          "end": 4.571,
+          "text": "शरीर पर दिव्य कवच और कानों"
+        },
+        {
+          "start": 4.571,
+          "end": 7.086,
+          "text": "में कुंडल थे। लेकिन उसकी माँ"
+        },
+        {
+          "start": 7.086,
+          "end": 9.485,
+          "text": "ने उसे नदी की लहरों पर छोड़"
+        },
+        {
+          "start": 9.485,
+          "end": 12.685,
+          "text": "दिया। वही बालक आगे चलकर कर्ण कहलाया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-short/02-sage.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/03-kunti-sunlight.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/04-kunti-infant.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/05-basket.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-short/group-02-paced.wav"
+      ],
+      "transcript": [
+        "पांडवों के जन्म से पहले कुंती ने ऋषि दुर्वासा का मंत्र परखा और सूर्य को बुलाया। इस कथा में कुंती के मना करने पर भी सूर्य से उन्हें पुत्र हुआ। परिजनों के डर से उन्होंने शिशु को टोकरी में रखकर नदी में बहा दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.276,
+          "text": "पांडवों के जन्म से पहले कुंती"
+        },
+        {
+          "start": 2.276,
+          "end": 4.553,
+          "text": "ने ऋषि दुर्वासा का मंत्र परखा"
+        },
+        {
+          "start": 4.553,
+          "end": 5.975,
+          "text": "और सूर्य को बुलाया।"
+        },
+        {
+          "start": 5.975,
+          "end": 8.062,
+          "text": "इस कथा में कुंती के मना करने"
+        },
+        {
+          "start": 8.062,
+          "end": 10.149,
+          "text": "पर भी सूर्य से उन्हें पुत्र"
+        },
+        {
+          "start": 10.149,
+          "end": 11.666,
+          "text": "हुआ। परिजनों के डर से"
+        },
+        {
+          "start": 11.666,
+          "end": 13.753,
+          "text": "उन्होंने शिशु को टोकरी में"
+        },
+        {
+          "start": 13.753,
+          "end": 15.365,
+          "text": "रखकर नदी में बहा दिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-short/06-family.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/07-karna-training.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-short/09-symbolic-hall.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-short/group-03-paced.wav"
+      ],
+      "transcript": [
+        "सारथी अधिरथ और राधा ने उसे अपना पुत्र बनाया और वसुषेण नाम दिया। स्नेह में पला वह बालक बड़ा होकर कुशल धनुर्धर बना। अगले भाग में चलेंगे द्रौपदी के स्वयंवर की ओर।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.303,
+          "text": "सारथी अधिरथ और राधा ने उसे"
+        },
+        {
+          "start": 2.303,
+          "end": 4.716,
+          "text": "अपना पुत्र बनाया और वसुषेण"
+        },
+        {
+          "start": 4.716,
+          "end": 6.91,
+          "text": "नाम दिया। स्नेह में पला वह"
+        },
+        {
+          "start": 6.91,
+          "end": 9.433,
+          "text": "बालक बड़ा होकर कुशल धनुर्धर"
+        },
+        {
+          "start": 9.433,
+          "end": 11.517,
+          "text": "बना। अगले भाग में चलेंगे"
+        },
+        {
+          "start": 11.517,
+          "end": 13.71,
+          "text": "द्रौपदी के स्वयंवर की ओर।"
+        }
+      ]
+    }
+  ]
+}

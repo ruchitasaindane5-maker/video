@@ -1,0 +1,491 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-full/05-basket-river.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/04-kunti-infant.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/01-karna-portrait.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/11-kunti-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "जिस बालक को उसकी माँ ने नदी की लहरों पर छोड़ दिया, वह जन्म से दिव्य कवच और कुंडल लेकर आया था। वही बालक आगे चलकर कर्ण कहलाया। उसकी कहानी पांडवों के जन्म से पहले, कुंती के युवाकाल में शुरू होती है।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "fade_in": 0.25,
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.184,
+          "text": "जिस बालक को उसकी माँ ने नदी की लहरों पर"
+        },
+        {
+          "start": 3.184,
+          "end": 6.474,
+          "text": "छोड़ दिया, वह जन्म से दिव्य कवच और कुंडल"
+        },
+        {
+          "start": 6.474,
+          "end": 9.34,
+          "text": "लेकर आया था। वही बालक आगे चलकर कर्ण"
+        },
+        {
+          "start": 9.34,
+          "end": 12.524,
+          "text": "कहलाया। उसकी कहानी पांडवों के जन्म से"
+        },
+        {
+          "start": 12.524,
+          "end": 15.814,
+          "text": "पहले, कुंती के युवाकाल में शुरू होती है।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-full/02-kunti-durvasa.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/10-sage-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/03-kunti-sunlight.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/11-kunti-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/12-kunti-window-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/13-kunti-infant-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-full/group-02-paced.wav"
+      ],
+      "transcript": [
+        "कुंती, जिन्हें पृथा भी कहा जाता था, को ऋषि दुर्वासा ने देवताओं का आह्वान करने का मंत्र दिया। जिज्ञासा में उन्होंने सूर्य को बुलाया। सूर्य के प्रकट होने पर कुंती ने कहा कि वह केवल मंत्र की परीक्षा कर रही थीं और उनसे लौट जाने को कहा। कथा के इस रूप में सूर्य ने दबाव डाला; कुंती की अनिच्छा के बावजूद उनसे एक पुत्र हुआ। बालक जन्म से ही कवच और कुंडलों से युक्त था।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.092,
+          "text": "कुंती, जिन्हें पृथा भी कहा जाता था, को"
+        },
+        {
+          "start": 3.092,
+          "end": 6.503,
+          "text": "ऋषि दुर्वासा ने देवताओं का आह्वान करने"
+        },
+        {
+          "start": 6.503,
+          "end": 9.701,
+          "text": "का मंत्र दिया। जिज्ञासा में उन्होंने"
+        },
+        {
+          "start": 9.701,
+          "end": 13.006,
+          "text": "सूर्य को बुलाया। सूर्य के प्रकट होने पर"
+        },
+        {
+          "start": 13.006,
+          "end": 16.417,
+          "text": "कुंती ने कहा कि वह केवल मंत्र की परीक्षा"
+        },
+        {
+          "start": 16.417,
+          "end": 19.189,
+          "text": "कर रही थीं और उनसे लौट जाने को कहा।"
+        },
+        {
+          "start": 19.189,
+          "end": 22.281,
+          "text": "कथा के इस रूप में सूर्य ने दबाव डाला;"
+        },
+        {
+          "start": 22.281,
+          "end": 25.799,
+          "text": "कुंती की अनिच्छा के बावजूद उनसे एक पुत्र"
+        },
+        {
+          "start": 25.799,
+          "end": 29.637,
+          "text": "हुआ। बालक जन्म से ही कवच और कुंडलों से युक्त था।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-full/04-kunti-infant.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/05-basket-river.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/14-basket-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/06-radha-adhiratha.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/15-family-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-full/group-03-paced.wav",
+        "audio/mahabharat-ep9-full/adhiratha-dialogue-paced.wav"
+      ],
+      "transcript": [
+        "कुंती अविवाहित थीं। परिजनों के भय और पुत्र के प्रति ममता के बीच घिरी, उन्होंने आँसुओं के साथ शिशु को सुरक्षित टोकरी में रखकर नदी में प्रवाहित किया। उन्होंने उसकी रक्षा के लिए प्रार्थना की। जल उसे दूर ले गया, जहाँ सारथी अधिरथ और उनकी पत्नी राधा ने टोकरी देखी।",
+        "राधा, हम इस बालक को अपना बेटा बनाकर पालेंगे।"
+      ],
+      "speakers": [
+        "",
+        "अधिरथ"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.933,
+          "text": "कुंती अविवाहित थीं। परिजनों के भय और"
+        },
+        {
+          "start": 2.933,
+          "end": 5.461,
+          "text": "पुत्र के प्रति ममता के बीच घिरी,"
+        },
+        {
+          "start": 5.461,
+          "end": 8.799,
+          "text": "उन्होंने आँसुओं के साथ शिशु को सुरक्षित"
+        },
+        {
+          "start": 8.799,
+          "end": 11.833,
+          "text": "टोकरी में रखकर नदी में प्रवाहित किया।"
+        },
+        {
+          "start": 11.833,
+          "end": 15.17,
+          "text": "उन्होंने उसकी रक्षा के लिए प्रार्थना की।"
+        },
+        {
+          "start": 15.17,
+          "end": 18.103,
+          "text": "जल उसे दूर ले गया, जहाँ सारथी अधिरथ और"
+        },
+        {
+          "start": 18.103,
+          "end": 20.53,
+          "text": "उनकी पत्नी राधा ने टोकरी देखी।"
+        },
+        {
+          "start": 20.93,
+          "end": 24.825,
+          "text": "अधिरथ: राधा, हम इस बालक को अपना बेटा बनाकर पालेंगे।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep8-full/19-sunlit-river.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/06-radha-adhiratha.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/17-karna-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/07-karna-training.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/08-arena-challenge.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-full/group-04-paced.wav"
+      ],
+      "transcript": [
+        "दोनों ने उसे स्नेह से पाला। कवच और कुंडल लेकर जन्मे बालक को वसुषेण नाम मिला; राधा के पुत्र के रूप में वह राधेय भी कहलाया। समय के साथ वह अस्त्र-शस्त्र में निपुण हुआ और द्रोण से भी शस्त्र-विद्या सीखने गया। बाद में राजकुमारों के शस्त्र प्रदर्शन में उसने अर्जुन को चुनौती दी।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.16,
+          "text": "दोनों ने उसे स्नेह से पाला।"
+        },
+        {
+          "start": 2.16,
+          "end": 5.347,
+          "text": "कवच और कुंडल लेकर जन्मे बालक को वसुषेण"
+        },
+        {
+          "start": 5.347,
+          "end": 8.33,
+          "text": "नाम मिला; राधा के पुत्र के रूप में वह"
+        },
+        {
+          "start": 8.33,
+          "end": 10.695,
+          "text": "राधेय भी कहलाया। समय के साथ वह"
+        },
+        {
+          "start": 10.695,
+          "end": 14.089,
+          "text": "अस्त्र-शस्त्र में निपुण हुआ और द्रोण से"
+        },
+        {
+          "start": 14.089,
+          "end": 16.454,
+          "text": "भी शस्त्र-विद्या सीखने गया।"
+        },
+        {
+          "start": 16.454,
+          "end": 19.745,
+          "text": "बाद में राजकुमारों के शस्त्र प्रदर्शन"
+        },
+        {
+          "start": 19.745,
+          "end": 22.11,
+          "text": "में उसने अर्जुन को चुनौती दी।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep9-full/17-karna-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/09-anga-friendship.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/12-kunti-window-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/01-karna-portrait.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/18-training-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep9-full/21-symbolic-hall.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep9-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "कृपाचार्य ने कर्ण से उसके माता-पिता और राजवंश का परिचय पूछा। तब दुर्योधन ने उसे अंग देश का राजा बनाया और दोनों मित्र बने। सभा में कुंती ने अपने खोए हुए पुत्र को पहचान लिया, मगर जन्म का रहस्य नहीं खोला। कर्ण की कहानी जन्म और पालन, सम्मान और मित्रता के प्रश्नों से जुड़ती है। अगले भाग में चलेंगे द्रौपदी के स्वयंवर, जहाँ अर्जुन एक नई चुनौती का सामना करेगा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.33,
+          "text": "कृपाचार्य ने कर्ण से उसके माता-पिता और"
+        },
+        {
+          "start": 3.33,
+          "end": 6.661,
+          "text": "राजवंश का परिचय पूछा। तब दुर्योधन ने उसे"
+        },
+        {
+          "start": 6.661,
+          "end": 9.679,
+          "text": "अंग देश का राजा बनाया और दोनों मित्र"
+        },
+        {
+          "start": 9.679,
+          "end": 12.905,
+          "text": "बने। सभा में कुंती ने अपने खोए हुए पुत्र"
+        },
+        {
+          "start": 12.905,
+          "end": 15.923,
+          "text": "को पहचान लिया, मगर जन्म का रहस्य नहीं"
+        },
+        {
+          "start": 15.923,
+          "end": 19.149,
+          "text": "खोला। कर्ण की कहानी जन्म और पालन, सम्मान"
+        },
+        {
+          "start": 19.149,
+          "end": 22.167,
+          "text": "और मित्रता के प्रश्नों से जुड़ती है।"
+        },
+        {
+          "start": 22.167,
+          "end": 25.498,
+          "text": "अगले भाग में चलेंगे द्रौपदी के स्वयंवर,"
+        },
+        {
+          "start": 25.498,
+          "end": 28.828,
+          "text": "जहाँ अर्जुन एक नई चुनौती का सामना करेगा।"
+        }
+      ]
+    }
+  ]
+}
