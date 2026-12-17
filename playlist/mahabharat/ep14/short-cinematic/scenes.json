@@ -1,0 +1,253 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep14-short/01-invitation.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/02-second-game.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/03-departure.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/04-kunti-vidura.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/06-draupadi-serving.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep14-short/group-01-paced.flac"
+      ],
+      "transcript": [
+        "पहला खेल खत्म हुआ, पर पांडवों को फिर पासों के लिए बुलाया गया। दूसरी बाज़ी हारी तो बारह साल जंगल और तेरहवाँ साल पहचान छिपाकर बिताना था। पांडव द्रौपदी के साथ वन को चले; कुंती विदुर के पास रहीं। युधिष्ठिर की प्रार्थना पर सूर्य ने एक पात्र दिया, जिससे द्रौपदी के भोजन करने तक सबके लिए भोजन मिलता रहा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.2,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.575,
+          "text": "पहला खेल खत्म हुआ, पर"
+        },
+        {
+          "start": 1.575,
+          "end": 3.74,
+          "text": "पांडवों को फिर पासों के लिए"
+        },
+        {
+          "start": 3.74,
+          "end": 6.003,
+          "text": "बुलाया गया। दूसरी बाज़ी हारी"
+        },
+        {
+          "start": 6.003,
+          "end": 8.168,
+          "text": "तो बारह साल जंगल और तेरहवाँ"
+        },
+        {
+          "start": 8.168,
+          "end": 10.333,
+          "text": "साल पहचान छिपाकर बिताना था।"
+        },
+        {
+          "start": 10.333,
+          "end": 12.4,
+          "text": "पांडव द्रौपदी के साथ वन को"
+        },
+        {
+          "start": 12.4,
+          "end": 14.269,
+          "text": "चले; कुंती विदुर के पास"
+        },
+        {
+          "start": 14.269,
+          "end": 16.631,
+          "text": "रहीं। युधिष्ठिर की प्रार्थना"
+        },
+        {
+          "start": 16.631,
+          "end": 18.599,
+          "text": "पर सूर्य ने एक पात्र दिया,"
+        },
+        {
+          "start": 18.599,
+          "end": 20.764,
+          "text": "जिससे द्रौपदी के भोजन करने"
+        },
+        {
+          "start": 20.764,
+          "end": 22.831,
+          "text": "तक सबके लिए भोजन मिलता रहा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep14-short/art-11-shiva-historic.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/art-12-hanuman-historic.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/09-lake.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/art-14-yaksha-historic.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/11-madri.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/art-14-yaksha-historic.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep14-short/03-departure.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep14-short/group-02-paced.flac"
+      ],
+      "transcript": [
+        "वन में अर्जुन ने शिव से पाशुपतास्त्र पाया और भीम की मुलाकात हनुमान से हुई। वनवास के अंत में एक सरोवर पर चारों भाई चेतावनी अनसुनी कर गिर पड़े। यक्ष ने युधिष्ठिर को केवल एक भाई चुनने को कहा। उन्होंने नकुल को चुना, ताकि माद्री का भी एक पुत्र जीवित रहे। यक्ष ने प्रसन्न होकर चारों को जीवन दिया। बारह वर्ष पूरे हुए, पर अब छिपकर जीने का कठिन वर्ष शेष था।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.2,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.919,
+          "text": "वन में अर्जुन ने शिव से"
+        },
+        {
+          "start": 1.919,
+          "end": 4.371,
+          "text": "पाशुपतास्त्र पाया और भीम की"
+        },
+        {
+          "start": 4.371,
+          "end": 6.29,
+          "text": "मुलाकात हनुमान से हुई।"
+        },
+        {
+          "start": 6.29,
+          "end": 8.636,
+          "text": "वनवास के अंत में एक सरोवर पर"
+        },
+        {
+          "start": 8.636,
+          "end": 11.088,
+          "text": "चारों भाई चेतावनी अनसुनी कर"
+        },
+        {
+          "start": 11.088,
+          "end": 13.433,
+          "text": "गिर पड़े। यक्ष ने युधिष्ठिर"
+        },
+        {
+          "start": 13.433,
+          "end": 15.672,
+          "text": "को केवल एक भाई चुनने को कहा।"
+        },
+        {
+          "start": 15.672,
+          "end": 18.018,
+          "text": "उन्होंने नकुल को चुना, ताकि"
+        },
+        {
+          "start": 18.018,
+          "end": 20.363,
+          "text": "माद्री का भी एक पुत्र जीवित"
+        },
+        {
+          "start": 20.363,
+          "end": 22.495,
+          "text": "रहे। यक्ष ने प्रसन्न होकर"
+        },
+        {
+          "start": 22.495,
+          "end": 24.094,
+          "text": "चारों को जीवन दिया।"
+        },
+        {
+          "start": 24.094,
+          "end": 26.12,
+          "text": "बारह वर्ष पूरे हुए, पर अब"
+        },
+        {
+          "start": 26.12,
+          "end": 28.679,
+          "text": "छिपकर जीने का कठिन वर्ष शेष था।"
+        }
+      ]
+    }
+  ]
+}
