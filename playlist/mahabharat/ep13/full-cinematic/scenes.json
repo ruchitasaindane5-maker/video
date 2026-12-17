@@ -1,0 +1,544 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/01-queen-and-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/11-queen-in-court-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/02-elder-dilemma.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-01-paced.wav"
+      ],
+      "transcript": [
+        "एक प्रश्न ने हस्तिनापुर की सभा का न्याय परख लिया। द्रौपदी ने पूछा—जो राजा स्वयं को हार चुका था, उसे किसी और को दाँव पर लगाने का अधिकार कैसे था?"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.658,
+          "text": "एक प्रश्न ने हस्तिनापुर की सभा का न्याय"
+        },
+        {
+          "start": 3.658,
+          "end": 7.43,
+          "text": "परख लिया। द्रौपदी ने पूछा—जो राजा स्वयं को"
+        },
+        {
+          "start": 7.43,
+          "end": 10.973,
+          "text": "हार चुका था, उसे किसी और को दाँव पर लगाने"
+        },
+        {
+          "start": 10.973,
+          "end": 12.573,
+          "text": "का अधिकार कैसे था?"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep12-full/06-dice-game.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/11-queen-in-court-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/10-empty-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/15-elder-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/03-vikarna-speaks.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-02-paced.wav"
+      ],
+      "transcript": [
+        "पिछले खेल में युधिष्ठिर ने सब कुछ हारने के बाद द्रौपदी को दाँव पर लगाया था। उनका सवाल सभा तक पहुँचा, लेकिन कोई निर्णायक उत्तर न मिला। दुर्योधन के आदेश पर दुःशासन उन्हें बलपूर्वक सभा में ले आया। भीष्म ने प्रश्न को कठिन बताया। तभी दुर्योधन का भाई विकर्ण उठा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.868,
+          "text": "पिछले खेल में युधिष्ठिर ने सब कुछ हारने के"
+        },
+        {
+          "start": 3.868,
+          "end": 6.713,
+          "text": "बाद द्रौपदी को दाँव पर लगाया था।"
+        },
+        {
+          "start": 6.713,
+          "end": 9.785,
+          "text": "उनका सवाल सभा तक पहुँचा, लेकिन कोई"
+        },
+        {
+          "start": 9.785,
+          "end": 13.653,
+          "text": "निर्णायक उत्तर न मिला। दुर्योधन के आदेश पर"
+        },
+        {
+          "start": 13.653,
+          "end": 17.294,
+          "text": "दुःशासन उन्हें बलपूर्वक सभा में ले आया।"
+        },
+        {
+          "start": 17.294,
+          "end": 20.025,
+          "text": "भीष्म ने प्रश्न को कठिन बताया।"
+        },
+        {
+          "start": 20.025,
+          "end": 22.869,
+          "text": "तभी दुर्योधन का भाई विकर्ण उठा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/12-vikarna-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/03-vikarna-speaks.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-03-paced.wav"
+      ],
+      "transcript": [
+        "जिसने पहले स्वयं को हार दिया, वह द्रौपदी को दाँव पर कैसे लगा सकता है? मैं इस जीत को न्याय नहीं मानता।"
+      ],
+      "speakers": [
+        "विकर्ण"
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.652,
+          "text": "विकर्ण: जिसने पहले स्वयं को हार दिया, वह द्रौपदी"
+        },
+        {
+          "start": 3.652,
+          "end": 6.048,
+          "text": "को दाँव पर कैसे लगा सकता है?"
+        },
+        {
+          "start": 6.048,
+          "end": 8.786,
+          "text": "मैं इस जीत को न्याय नहीं मानता।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/04-karna-objecting.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/14-karna-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/01-queen-and-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/05-prayer-symbolic.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/13-prayer-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-04-paced.wav"
+      ],
+      "transcript": [
+        "विकर्ण का कुछ लोगों ने समर्थन किया, लेकिन कर्ण ने उसका विरोध किया और दुःशासन को द्रौपदी के वस्त्र उतारने को कहा। जब दुःशासन ने वस्त्र खींचने का प्रयास किया, द्रौपदी ने कृष्ण को पुकारा। कथा में उनके वस्त्र बार-बार प्रकट होते रहे, और दुःशासन थककर रुक गया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.364,
+          "text": "विकर्ण का कुछ लोगों ने समर्थन किया, लेकिन"
+        },
+        {
+          "start": 3.364,
+          "end": 6.421,
+          "text": "कर्ण ने उसका विरोध किया और दुःशासन को"
+        },
+        {
+          "start": 6.421,
+          "end": 9.072,
+          "text": "द्रौपदी के वस्त्र उतारने को कहा।"
+        },
+        {
+          "start": 9.072,
+          "end": 12.231,
+          "text": "जब दुःशासन ने वस्त्र खींचने का प्रयास"
+        },
+        {
+          "start": 12.231,
+          "end": 14.882,
+          "text": "किया, द्रौपदी ने कृष्ण को पुकारा।"
+        },
+        {
+          "start": 14.882,
+          "end": 18.143,
+          "text": "कथा में उनके वस्त्र बार-बार प्रकट होते"
+        },
+        {
+          "start": 18.143,
+          "end": 20.386,
+          "text": "रहे, और दुःशासन थककर रुक गया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/06-bhima-vow.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/07-vidura-justice.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/18-vidura-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-full/04-vidura-warning.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-05-paced.wav"
+      ],
+      "transcript": [
+        "भीम क्रोध में प्रतिकार की प्रतिज्ञा करने लगे। विदुर ने सभा को याद दिलाया कि द्रौपदी के प्रश्न का उत्तर देना उसका कर्तव्य है। अशुभ संकेतों और विनाश की आशंका से धृतराष्ट्र विचलित हुए। उन्होंने द्रौपदी से वर माँगने को कहा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.458,
+          "text": "भीम क्रोध में प्रतिकार की प्रतिज्ञा करने"
+        },
+        {
+          "start": 3.458,
+          "end": 6.814,
+          "text": "लगे। विदुर ने सभा को याद दिलाया कि द्रौपदी"
+        },
+        {
+          "start": 6.814,
+          "end": 10.069,
+          "text": "के प्रश्न का उत्तर देना उसका कर्तव्य है।"
+        },
+        {
+          "start": 10.069,
+          "end": 12.814,
+          "text": "अशुभ संकेतों और विनाश की आशंका से"
+        },
+        {
+          "start": 12.814,
+          "end": 16.476,
+          "text": "धृतराष्ट्र विचलित हुए। उन्होंने द्रौपदी से"
+        },
+        {
+          "start": 16.476,
+          "end": 17.798,
+          "text": "वर माँगने को कहा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/08-boons.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/17-queen-boons-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-full/07-brothers.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/16-king-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/09-leaving.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-06-paced.wav"
+      ],
+      "transcript": [
+        "द्रौपदी ने पहले युधिष्ठिर की स्वतंत्रता माँगी। दूसरे वर में उन्होंने बाकी चार पांडवों को उनके अस्त्रों सहित मुक्त करने को कहा। तीसरा वर देने की पेशकश पर उन्होंने और कुछ नहीं माँगा। इसके बाद धृतराष्ट्र ने युधिष्ठिर को राज्य और धन के साथ लौटने दिया।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.454,
+          "text": "द्रौपदी ने पहले युधिष्ठिर की स्वतंत्रता"
+        },
+        {
+          "start": 3.454,
+          "end": 6.502,
+          "text": "माँगी। दूसरे वर में उन्होंने बाकी चार"
+        },
+        {
+          "start": 6.502,
+          "end": 9.956,
+          "text": "पांडवों को उनके अस्त्रों सहित मुक्त करने"
+        },
+        {
+          "start": 9.956,
+          "end": 13.308,
+          "text": "को कहा। तीसरा वर देने की पेशकश पर उन्होंने"
+        },
+        {
+          "start": 13.308,
+          "end": 16.66,
+          "text": "और कुछ नहीं माँगा। इसके बाद धृतराष्ट्र ने"
+        },
+        {
+          "start": 16.66,
+          "end": 20.114,
+          "text": "युधिष्ठिर को राज्य और धन के साथ लौटने दिया।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-full/01-queen-and-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/09-leaving.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep11-full/10-dice.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-full/10-empty-court.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-full/group-07-paced.wav"
+      ],
+      "transcript": [
+        "द्रौपदी के प्रश्न ने सत्ता के सामने न्याय की कसौटी रख दी। पांडव लौटे, पर शांति अधिक देर नहीं ठहरी। अगली कहानी में उन्हें फिर द्यूत के लिए बुलाया जाएगा, और वनवास का मार्ग खुलेगा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 3.83,
+          "text": "द्रौपदी के प्रश्न ने सत्ता के सामने न्याय"
+        },
+        {
+          "start": 3.83,
+          "end": 7.323,
+          "text": "की कसौटी रख दी। पांडव लौटे, पर शांति अधिक"
+        },
+        {
+          "start": 7.323,
+          "end": 10.928,
+          "text": "देर नहीं ठहरी। अगली कहानी में उन्हें फिर"
+        },
+        {
+          "start": 10.928,
+          "end": 13.519,
+          "text": "द्यूत के लिए बुलाया जाएगा, और"
+        },
+        {
+          "start": 13.519,
+          "end": 15.546,
+          "text": "वनवास का मार्ग खुलेगा।"
+        }
+      ]
+    }
+  ]
+}

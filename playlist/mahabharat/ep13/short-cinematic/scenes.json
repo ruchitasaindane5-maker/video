@@ -1,0 +1,252 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video_crf": 24,
+  "video_preset": "fast",
+  "scenes": [
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-short/01-queen-in-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/08-draupadi-close.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep12-short/03-duryodhana.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-short/group-01-paced.wav"
+      ],
+      "transcript": [
+        "हस्तिनापुर की सभा में द्रौपदी ने पूछा—जो खुद को हार चुका था, उसे मुझे दाँव पर लगाने का क्या अधिकार था? लेकिन उत्तर के बजाय, दुर्योधन ने दुःशासन को उन्हें सभा में लाने भेजा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 1.805,
+          "text": "हस्तिनापुर की सभा में"
+        },
+        {
+          "start": 1.805,
+          "end": 3.811,
+          "text": "द्रौपदी ने पूछा—जो खुद को"
+        },
+        {
+          "start": 3.811,
+          "end": 5.817,
+          "text": "हार चुका था, उसे मुझे दाँव"
+        },
+        {
+          "start": 5.817,
+          "end": 7.923,
+          "text": "पर लगाने का क्या अधिकार था?"
+        },
+        {
+          "start": 7.923,
+          "end": 9.528,
+          "text": "लेकिन उत्तर के बजाय,"
+        },
+        {
+          "start": 9.528,
+          "end": 11.434,
+          "text": "दुर्योधन ने दुःशासन को"
+        },
+        {
+          "start": 11.434,
+          "end": 13.44,
+          "text": "उन्हें सभा में लाने भेजा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-short/01-queen-in-court.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/02-vikarna.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/13-queen-in-court-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/04-prayer.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-short/group-02-paced.wav"
+      ],
+      "transcript": [
+        "द्रौपदी को बलपूर्वक सभा में लाया गया। विकर्ण ने उनके पक्ष में आवाज़ उठाई, पर कर्ण ने उसका विरोध किया। दुःशासन ने उनके वस्त्र खींचने का प्रयास किया; द्रौपदी ने कृष्ण को पुकारा।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.226,
+          "text": "द्रौपदी को बलपूर्वक सभा में"
+        },
+        {
+          "start": 2.226,
+          "end": 4.064,
+          "text": "लाया गया। विकर्ण ने उनके"
+        },
+        {
+          "start": 4.064,
+          "end": 6.193,
+          "text": "पक्ष में आवाज़ उठाई, पर कर्ण"
+        },
+        {
+          "start": 6.193,
+          "end": 7.644,
+          "text": "ने उसका विरोध किया।"
+        },
+        {
+          "start": 7.644,
+          "end": 9.483,
+          "text": "दुःशासन ने उनके वस्त्र"
+        },
+        {
+          "start": 9.483,
+          "end": 11.321,
+          "text": "खींचने का प्रयास किया;"
+        },
+        {
+          "start": 11.321,
+          "end": 13.45,
+          "text": "द्रौपदी ने कृष्ण को पुकारा।"
+        }
+      ]
+    },
+    {
+      "shots": [
+        {
+          "image": "assets/mahabharat-ep13-short/12-prayer-close.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/05-king.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/06-leaving.jpg",
+          "fx": {
+            "phase": 0.0
+          }
+        },
+        {
+          "image": "assets/mahabharat-ep13-short/07-empty-court.jpg",
+          "fx": {
+            "phase": 3.141593
+          }
+        }
+      ],
+      "audio": [
+        "audio/mahabharat-ep13-short/group-03-paced.wav"
+      ],
+      "transcript": [
+        "कथा में वस्त्र बार-बार प्रकट होते रहे, और दुःशासन थककर रुक गया। धृतराष्ट्र ने वर दिए तो द्रौपदी ने पांडवों की स्वतंत्रता माँगी। पर एक और पासों का खेल अभी बाकी था।"
+      ],
+      "speakers": [
+        ""
+      ],
+      "hold": 0.3,
+      "transition": "cut",
+      "oversample": 1.25,
+      "fx": {
+        "continuous": true,
+        "mode": "oscillate",
+        "zoom": 0.13,
+        "drift": 0.007,
+        "cycles": 1
+      },
+      "captions": [
+        {
+          "start": 0.0,
+          "end": 2.558,
+          "text": "कथा में वस्त्र बार-बार प्रकट"
+        },
+        {
+          "start": 2.558,
+          "end": 4.69,
+          "text": "होते रहे, और दुःशासन थककर"
+        },
+        {
+          "start": 4.69,
+          "end": 6.821,
+          "text": "रुक गया। धृतराष्ट्र ने वर"
+        },
+        {
+          "start": 6.821,
+          "end": 9.273,
+          "text": "दिए तो द्रौपदी ने पांडवों की"
+        },
+        {
+          "start": 9.273,
+          "end": 10.872,
+          "text": "स्वतंत्रता माँगी।"
+        },
+        {
+          "start": 10.872,
+          "end": 13.536,
+          "text": "पर एक और पासों का खेल अभी बाकी था।"
+        }
+      ]
+    }
+  ]
+}

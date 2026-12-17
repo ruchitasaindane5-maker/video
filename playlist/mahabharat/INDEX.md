@@ -70,3 +70,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 11 English titles, descriptions and chapters: `docs/mahabharat-ep11-upload-pack.md`. Production and QA: `docs/mahabharat-ep11-render-notes.md`.
 - Ep 12 (The Game of Dice That Changed Everything): Short 0:43.48 and Full 2:16.97 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep12/dice-game-short.mp4` and `video/mahabharat-ep12/dice-game-full.mp4`.
 - Ep 12 English titles, descriptions and chapters: `docs/mahabharat-ep12-upload-pack.md`. Production and QA: `docs/mahabharat-ep12-render-notes.md` and `docs/mahabharat-ep12-qa.json`.
+- Ep 13 (Draupadi's Question in the Royal Court): Short 0:42.56 and Full 2:03.02 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep13/draupadi-court-short.mp4` and `video/mahabharat-ep13/draupadi-court-full.mp4`.
+- Ep 13 English titles, descriptions and chapters: `docs/mahabharat-ep13-upload-pack.md`. Production and QA: `docs/mahabharat-ep13-render-notes.md` and `docs/mahabharat-ep13-qa.json`.

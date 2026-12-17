@@ -1,0 +1,548 @@
+{
+  "short": {
+    "media": {
+      "duration": 42.56,
+      "width": 1080,
+      "height": 1920,
+      "sar": "1:1",
+      "video_start_pts": 0.021354,
+      "bytes": 9882246
+    },
+    "predicted_duration": 42.533,
+    "decoded_frames": 1276,
+    "expected_frames": 1276,
+    "scene_starts_predicted": [
+      0.0,
+      14.133,
+      28.3
+    ],
+    "shots": 11,
+    "clips": 3,
+    "cues": 20,
+    "shot_duration_range_s": [
+      3.533,
+      4.733
+    ],
+    "decode_loudness": {
+      "strict_complete_decode": true,
+      "black_intervals": [],
+      "integrated_lufs": -17.1,
+      "true_peak_dbtp": -1.4
+    },
+    "cuts": [
+      {
+        "predicted_s": 4.733,
+        "detected_pts_s": 4.755,
+        "mean_luma_difference": 60.949,
+        "delta_s": 0.0214
+      },
+      {
+        "predicted_s": 9.433,
+        "detected_pts_s": 9.455,
+        "mean_luma_difference": 58.376,
+        "delta_s": 0.0214
+      },
+      {
+        "predicted_s": 14.133,
+        "detected_pts_s": 14.161,
+        "mean_luma_difference": 50.642,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 17.7,
+        "detected_pts_s": 17.728,
+        "mean_luma_difference": 48.66,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 21.233,
+        "detected_pts_s": 21.261,
+        "mean_luma_difference": 45.731,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 24.767,
+        "detected_pts_s": 24.794,
+        "mean_luma_difference": 58.075,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 28.3,
+        "detected_pts_s": 28.328,
+        "mean_luma_difference": 37.458,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 31.867,
+        "detected_pts_s": 31.894,
+        "mean_luma_difference": 61.403,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 35.433,
+        "detected_pts_s": 35.461,
+        "mean_luma_difference": 65.778,
+        "delta_s": 0.0277
+      },
+      {
+        "predicted_s": 39.0,
+        "detected_pts_s": 39.028,
+        "mean_luma_difference": 81.01,
+        "delta_s": 0.0277
+      }
+    ],
+    "cut_method": "Expected frame indices checked against complete decoded-frame count; presentation times from showinfo PTS and mean luma difference excludes captions and brand.",
+    "motion": {
+      "in": {
+        "scale": 1.11506,
+        "matches": 875,
+        "inliers": 798
+      },
+      "out": {
+        "scale": 0.9059,
+        "matches": 898,
+        "inliers": 829
+      }
+    },
+    "audio": {
+      "peak_sample": 0.85522,
+      "samples_at_full_scale": 0,
+      "timing": [
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 2.11,
+          "offset_s": 0.0263,
+          "correlation": 0.897,
+          "narration_minus_picture_ms": 4.95
+        },
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 6.09,
+          "offset_s": 0.0263,
+          "correlation": 0.945,
+          "narration_minus_picture_ms": 4.9
+        },
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 10.18,
+          "offset_s": 0.0262,
+          "correlation": 0.911,
+          "narration_minus_picture_ms": 4.81
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 2.11,
+          "offset_s": 0.0327,
+          "correlation": 0.876,
+          "narration_minus_picture_ms": 5.03
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 6.15,
+          "offset_s": 0.0326,
+          "correlation": 0.897,
+          "narration_minus_picture_ms": 4.94
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 9.83,
+          "offset_s": 0.0327,
+          "correlation": 0.912,
+          "narration_minus_picture_ms": 5.01
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 2.98,
+          "offset_s": 0.0326,
+          "correlation": 0.941,
+          "narration_minus_picture_ms": 4.63
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 6.44,
+          "offset_s": 0.0326,
+          "correlation": 0.908,
+          "narration_minus_picture_ms": 4.61
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 10.45,
+          "offset_s": 0.0326,
+          "correlation": 0.933,
+          "narration_minus_picture_ms": 4.63
+        }
+      ],
+      "timing_method": "0.65-second active speech windows near 20%, 50%, and 78% of each paced clip cross-correlated with final mix. Picture starts include decoded PTS and measured scene cuts."
+    },
+    "raw_video_md5": "MD5=34168d9b01e26cab28094c11c554054c",
+    "final_video_md5": "MD5=34168d9b01e26cab28094c11c554054c"
+  },
+  "full": {
+    "media": {
+      "duration": 123.02,
+      "width": 1920,
+      "height": 1080,
+      "sar": "1:1",
+      "video_start_pts": 0.021354,
+      "bytes": 30356282
+    },
+    "predicted_duration": 122.967,
+    "decoded_frames": 3689,
+    "expected_frames": 3689,
+    "scene_starts_predicted": [
+      0.0,
+      13.267,
+      36.833,
+      46.333,
+      67.433,
+      85.933,
+      106.733
+    ],
+    "shots": 28,
+    "clips": 7,
+    "cues": 38,
+    "shot_duration_range_s": [
+      4.033,
+      4.767
+    ],
+    "decode_loudness": {
+      "strict_complete_decode": true,
+      "black_intervals": [],
+      "integrated_lufs": -16.6,
+      "true_peak_dbtp": -1.4
+    },
+    "cuts": [
+      {
+        "predicted_s": 4.433,
+        "detected_pts_s": 4.455,
+        "mean_luma_difference": 40.348,
+        "delta_s": 0.0214
+      },
+      {
+        "predicted_s": 8.867,
+        "detected_pts_s": 8.888,
+        "mean_luma_difference": 43.654,
+        "delta_s": 0.0214
+      },
+      {
+        "predicted_s": 13.267,
+        "detected_pts_s": 13.294,
+        "mean_luma_difference": 44.792,
+        "delta_s": 0.0278
+      },
+      {
+        "predicted_s": 18.0,
+        "detected_pts_s": 18.028,
+        "mean_luma_difference": 43.645,
+        "delta_s": 0.0278
+      },
+      {
+        "predicted_s": 22.733,
+        "detected_pts_s": 22.761,
+        "mean_luma_difference": 40.942,
+        "delta_s": 0.0278
+      },
+      {
+        "predicted_s": 27.433,
+        "detected_pts_s": 27.461,
+        "mean_luma_difference": 47.684,
+        "delta_s": 0.0278
+      },
+      {
+        "predicted_s": 32.133,
+        "detected_pts_s": 32.161,
+        "mean_luma_difference": 52.239,
+        "delta_s": 0.0278
+      },
+      {
+        "predicted_s": 36.833,
+        "detected_pts_s": 36.864,
+        "mean_luma_difference": 43.959,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 41.6,
+        "detected_pts_s": 41.63,
+        "mean_luma_difference": 46.293,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 46.333,
+        "detected_pts_s": 46.364,
+        "mean_luma_difference": 37.928,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 50.567,
+        "detected_pts_s": 50.597,
+        "mean_luma_difference": 41.23,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 54.8,
+        "detected_pts_s": 54.83,
+        "mean_luma_difference": 42.768,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 59.033,
+        "detected_pts_s": 59.064,
+        "mean_luma_difference": 47.905,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 63.233,
+        "detected_pts_s": 63.264,
+        "mean_luma_difference": 32.21,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 67.433,
+        "detected_pts_s": 67.464,
+        "mean_luma_difference": 55.604,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 72.067,
+        "detected_pts_s": 72.097,
+        "mean_luma_difference": 38.636,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 76.7,
+        "detected_pts_s": 76.73,
+        "mean_luma_difference": 39.479,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 81.333,
+        "detected_pts_s": 81.364,
+        "mean_luma_difference": 41.317,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 85.933,
+        "detected_pts_s": 85.964,
+        "mean_luma_difference": 53.993,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 90.1,
+        "detected_pts_s": 90.13,
+        "mean_luma_difference": 64.438,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 94.267,
+        "detected_pts_s": 94.297,
+        "mean_luma_difference": 79.642,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 98.433,
+        "detected_pts_s": 98.464,
+        "mean_luma_difference": 62.637,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 102.6,
+        "detected_pts_s": 102.63,
+        "mean_luma_difference": 59.625,
+        "delta_s": 0.0303
+      },
+      {
+        "predicted_s": 106.733,
+        "detected_pts_s": 106.778,
+        "mean_luma_difference": 55.892,
+        "delta_s": 0.0446
+      },
+      {
+        "predicted_s": 110.8,
+        "detected_pts_s": 110.845,
+        "mean_luma_difference": 60.669,
+        "delta_s": 0.0446
+      },
+      {
+        "predicted_s": 114.867,
+        "detected_pts_s": 114.911,
+        "mean_luma_difference": 69.591,
+        "delta_s": 0.0446
+      },
+      {
+        "predicted_s": 118.933,
+        "detected_pts_s": 118.978,
+        "mean_luma_difference": 45.812,
+        "delta_s": 0.0446
+      }
+    ],
+    "cut_method": "Expected frame indices checked against complete decoded-frame count; presentation times from showinfo PTS and mean luma difference excludes captions and brand.",
+    "motion": {
+      "in": {
+        "scale": 1.11605,
+        "matches": 808,
+        "inliers": 715
+      },
+      "out": {
+        "scale": 0.90473,
+        "matches": 895,
+        "inliers": 860
+      }
+    },
+    "audio": {
+      "peak_sample": 0.85135,
+      "samples_at_full_scale": 0,
+      "timing": [
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 1.93,
+          "offset_s": 0.0262,
+          "correlation": 0.913,
+          "narration_minus_picture_ms": 4.86
+        },
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 6.31,
+          "offset_s": 0.0263,
+          "correlation": 0.932,
+          "narration_minus_picture_ms": 4.95
+        },
+        {
+          "clip": "group-01-paced.wav",
+          "position_s": 9.7,
+          "offset_s": 0.0263,
+          "correlation": 0.959,
+          "narration_minus_picture_ms": 4.95
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 4.19,
+          "offset_s": 0.0327,
+          "correlation": 0.951,
+          "narration_minus_picture_ms": 5.39
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 10.66,
+          "offset_s": 0.0327,
+          "correlation": 0.903,
+          "narration_minus_picture_ms": 5.37
+        },
+        {
+          "clip": "group-02-paced.wav",
+          "position_s": 17.43,
+          "offset_s": 0.0328,
+          "correlation": 0.893,
+          "narration_minus_picture_ms": 5.43
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 1.18,
+          "offset_s": 0.0353,
+          "correlation": 0.76,
+          "narration_minus_picture_ms": 4.59
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 4.02,
+          "offset_s": 0.0352,
+          "correlation": 0.835,
+          "narration_minus_picture_ms": 4.5
+        },
+        {
+          "clip": "group-03-paced.wav",
+          "position_s": 6.5,
+          "offset_s": 0.0349,
+          "correlation": 0.796,
+          "narration_minus_picture_ms": 4.25
+        },
+        {
+          "clip": "group-04-paced.wav",
+          "position_s": 3.5,
+          "offset_s": 0.0352,
+          "correlation": 0.949,
+          "narration_minus_picture_ms": 4.55
+        },
+        {
+          "clip": "group-04-paced.wav",
+          "position_s": 10.17,
+          "offset_s": 0.0353,
+          "correlation": 0.877,
+          "narration_minus_picture_ms": 4.62
+        },
+        {
+          "clip": "group-04-paced.wav",
+          "position_s": 15.14,
+          "offset_s": 0.0353,
+          "correlation": 0.871,
+          "narration_minus_picture_ms": 4.59
+        },
+        {
+          "clip": "group-05-paced.wav",
+          "position_s": 3.83,
+          "offset_s": 0.0351,
+          "correlation": 0.88,
+          "narration_minus_picture_ms": 4.44
+        },
+        {
+          "clip": "group-05-paced.wav",
+          "position_s": 8.72,
+          "offset_s": 0.0353,
+          "correlation": 0.929,
+          "narration_minus_picture_ms": 4.59
+        },
+        {
+          "clip": "group-05-paced.wav",
+          "position_s": 13.33,
+          "offset_s": 0.0353,
+          "correlation": 0.905,
+          "narration_minus_picture_ms": 4.62
+        },
+        {
+          "clip": "group-06-paced.wav",
+          "position_s": 4.29,
+          "offset_s": 0.0353,
+          "correlation": 0.916,
+          "narration_minus_picture_ms": 4.64
+        },
+        {
+          "clip": "group-06-paced.wav",
+          "position_s": 9.28,
+          "offset_s": 0.0353,
+          "correlation": 0.778,
+          "narration_minus_picture_ms": 4.59
+        },
+        {
+          "clip": "group-06-paced.wav",
+          "position_s": 14.93,
+          "offset_s": 0.0353,
+          "correlation": 0.896,
+          "narration_minus_picture_ms": 4.64
+        },
+        {
+          "clip": "group-07-paced.wav",
+          "position_s": 2.98,
+          "offset_s": 0.0496,
+          "correlation": 0.83,
+          "narration_minus_picture_ms": 4.9
+        },
+        {
+          "clip": "group-07-paced.wav",
+          "position_s": 7.0,
+          "offset_s": 0.0496,
+          "correlation": 0.837,
+          "narration_minus_picture_ms": 4.93
+        },
+        {
+          "clip": "group-07-paced.wav",
+          "position_s": 11.27,
+          "offset_s": 0.0492,
+          "correlation": 0.893,
+          "narration_minus_picture_ms": 4.56
+        }
+      ],
+      "timing_method": "0.65-second active speech windows near 20%, 50%, and 78% of each paced clip cross-correlated with final mix. Picture starts include decoded PTS and measured scene cuts."
+    },
+    "raw_video_md5": "MD5=0c0bc7b24ac8ded13e79962b94ac63b3",
+    "final_video_md5": "MD5=0c0bc7b24ac8ded13e79962b94ac63b3"
+  }
+}
