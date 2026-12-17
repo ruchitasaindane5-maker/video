@@ -7,7 +7,7 @@ These standards apply to every new episode **from Episode 2 onward**, in both fo
 - Start with a compelling question or dramatic moment, then develop the story with clear stakes, emotional pacing and a meaningful transition to the next episode. Avoid repetitive recaps and unsupported claims.
 - Respect the epic's chronology and acknowledge that retellings may differ. Imagined character dialogue is dramatic writing, not a verbatim quotation from scripture.
 - Make one Short (9:16) and one Full (16:9) per episode, with natural Hindi narration, readable Devanagari captions and English upload descriptions.
-- From Episode 5 onward, target **40–50 seconds for the Short** and **2:00–2:30 for the Full**. Fill the added time with meaningful story and natural pacing, not arbitrary silence or repeated visuals. Earlier finished episodes do not need automatic remastering.
+- Starting with the revised Episode 14 and for future episodes, keep the **Short between 45–55 seconds** and the **Full between 3:00–3:30 minutes**. Use meaningful story and natural pacing, not arbitrary silence, excessive speed or repeated visuals. Earlier finished episodes do not need automatic remastering.
 - Continue using the voices selected by the user for narration and character dialogue unless they request a change; present an audio preview. The available speech generator does not expose precise per-emotion controls, so do not promise them.
 
 ## Visual direction

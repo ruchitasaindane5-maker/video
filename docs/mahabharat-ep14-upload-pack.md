@@ -2,7 +2,7 @@
 
 - **Playlist:** Ancient India: The Epic of Mahabharat
 - **Short:** `video/mahabharat-ep14/pandavas-exile-short.mp4` — 0:52.93, 1080×1920
-- **Full:** `video/mahabharat-ep14/pandavas-exile-full.mp4` — 5:01.63, 1920×1080
+- **Full:** `video/mahabharat-ep14/pandavas-exile-full.mp4` — 3:19.52, 1920×1080
 
 ## Short
 
@@ -30,7 +30,7 @@ Hindi narration with Devanagari captions. AI-generated imagery and labelled hist
 
 A second invitation to the dice hall changes everything: the Pandavas and Draupadi must spend twelve years in the forest, followed by a year in disguise.
 
-Follow their journey from Surya's life-sustaining vessel and Draupadi's questions about justice to Arjuna's encounter with Shiva. While Arjuna is away, Bhima meets Hanuman and learns a lesson in humility. Later, Draupadi resists Jayadratha, and her family pursues him.
+Follow their journey from Surya's life-sustaining vessel to Arjuna's encounter with Shiva. While Arjuna is away, Bhima meets Hanuman and learns a lesson in humility. Later, Draupadi resists Jayadratha, and her family pursues him.
 
 Near the end of exile, a mysterious voice guards a lake. Yudhishthira answers the Yaksha's questions and must choose which brother will live again. His answer reveals what fairness means to him—and leads towards the Pandavas' most secret year.
 
@@ -40,14 +40,13 @@ Hindi narration with Devanagari captions. This is a condensed dramatic retelling
 
 ```text
 00:00 The second game of dice
-00:37 Leaving for the forest
-01:15 Draupadi's questions and Arjuna's quest
-01:54 Arjuna faces Shiva
-02:33 The flower and Bhima's meeting with Hanuman
-03:12 Jayadratha and the deer
-04:00 The Yaksha's questions
-04:29 Yudhishthira chooses Nakula
-04:49 A year in disguise awaits
+00:31 Surya's vessel in the forest
+00:58 Arjuna's encounter with Shiva
+01:26 Bhima meets Hanuman
+01:55 Jayadratha and the deer
+02:29 The Yaksha's question
+02:39 Yudhishthira's answer and choice
+03:09 A year in disguise awaits
 ```
 
 Next: the Pandavas and Draupadi must remain unrecognised for a year.
@@ -56,4 +55,4 @@ Next: the Pandavas and Draupadi must remain unrecognised for a year.
 
 ---
 
-Chapter markers use estimated narration/scene positions, rounded down to whole seconds. Captions are proportional estimates, not word-level forced alignment. Artwork credits and sources are in `docs/mahabharat-ep14-render-notes.md` and the asset README.
+Scene chapters use predicted scene starts rounded down; the final chapter is an estimated intra-scene narration position. Captions are proportional estimates, not word-level forced alignment. Artwork credits and sources are in `docs/mahabharat-ep14-render-notes.md` and the asset README. Publisher review of rights and Hindi audio is recommended before upload.

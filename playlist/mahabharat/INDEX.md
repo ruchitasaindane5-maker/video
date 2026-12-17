@@ -2,7 +2,7 @@
 
 A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + one Full (16:9), Hindi narration, Devanagari captions, English upload descriptions.
 
-**From Episode 2 onward:** apply the [playlist-wide creative standard](CREATIVE-GUIDELINES.md), including stronger stories, frequent shot changes and continuous zooming in and out. The same standard applies to future remasters. From Episode 5, target 40–50-second Shorts and 2:00–2:30 Full episodes, unless a later episode explicitly calls for a longer format.
+**From Episode 2 onward:** apply the [playlist-wide creative standard](CREATIVE-GUIDELINES.md), including stronger stories, frequent shot changes and continuous zooming in and out. The same standard applies to future remasters. From the revised Episode 14 onward, keep Shorts 45–55 seconds and Full episodes 3:00–3:30 minutes.
 
 ## Season 1: The Beginning of Mahabharat
 1. 🌊 The Untold Story of King Shantanu and Ganga
@@ -72,5 +72,5 @@ A 30-episode animated storytelling playlist. Each episode: one Short (9:16) + on
 - Ep 12 English titles, descriptions and chapters: `docs/mahabharat-ep12-upload-pack.md`. Production and QA: `docs/mahabharat-ep12-render-notes.md` and `docs/mahabharat-ep12-qa.json`.
 - Ep 13 (Draupadi's Question in the Royal Court): Short 0:42.56 and Full 2:03.02 complete with Hindi narration, Devanagari captions and continuously moving cinematic shots. Videos: `video/mahabharat-ep13/draupadi-court-short.mp4` and `video/mahabharat-ep13/draupadi-court-full.mp4`.
 - Ep 13 English titles, descriptions and chapters: `docs/mahabharat-ep13-upload-pack.md`. Production and QA: `docs/mahabharat-ep13-render-notes.md` and `docs/mahabharat-ep13-qa.json`.
-- Ep 14 (The Pandavas' 12 Years in Exile): Short 0:52.93 and Full 5:01.63 complete with Hindi narration, Devanagari captions and moving illustrated shots. Videos: `video/mahabharat-ep14/pandavas-exile-short.mp4` and `video/mahabharat-ep14/pandavas-exile-full.mp4`.
+- Ep 14 (The Pandavas' 12 Years in Exile): Short 0:52.93 and revised Full 3:19.52 complete with Hindi narration, Devanagari captions and moving illustrated shots. Videos: `video/mahabharat-ep14/pandavas-exile-short.mp4` and `video/mahabharat-ep14/pandavas-exile-full.mp4`.
 - Ep 14 English titles, descriptions and chapters: `docs/mahabharat-ep14-upload-pack.md`. Production, sources and QA: `docs/mahabharat-ep14-render-notes.md` and `docs/mahabharat-ep14-qa.json`.
