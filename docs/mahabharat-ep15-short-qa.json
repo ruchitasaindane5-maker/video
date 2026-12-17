@@ -1,0 +1,203 @@
+{
+  "media": {
+    "duration": 54.24,
+    "width": 1080,
+    "height": 1920,
+    "sar": "1:1",
+    "video_start_pts": 0.021354,
+    "bytes": 12677676,
+    "sha256": "47fd4da01d8694000dc0d1e467559d4d30661212e7c67adc732711af0e4a73e5"
+  },
+  "predicted_duration": 54.2,
+  "decoded_frames": 1626,
+  "expected_frames": 1626,
+  "scene_starts_predicted": [
+    0.0,
+    24.067,
+    40.5,
+    49.333
+  ],
+  "shots": 13,
+  "clips": 4,
+  "cues": 26,
+  "shot_duration_range_s": [
+    4.0,
+    4.867
+  ],
+  "decode_loudness": {
+    "strict_complete_decode": true,
+    "black_intervals": [],
+    "integrated_lufs": -17.5,
+    "true_peak_dbtp": -1.3
+  },
+  "cuts": [
+    {
+      "frame": 121,
+      "predicted_s": 4.033,
+      "decoded_pts_s": 4.05469,
+      "mean_luma_difference": 81.782
+    },
+    {
+      "frame": 242,
+      "predicted_s": 8.067,
+      "decoded_pts_s": 8.08802,
+      "mean_luma_difference": 49.265
+    },
+    {
+      "frame": 362,
+      "predicted_s": 12.067,
+      "decoded_pts_s": 12.08802,
+      "mean_luma_difference": 70.419
+    },
+    {
+      "frame": 482,
+      "predicted_s": 16.067,
+      "decoded_pts_s": 16.08802,
+      "mean_luma_difference": 90.332
+    },
+    {
+      "frame": 602,
+      "predicted_s": 20.067,
+      "decoded_pts_s": 20.08802,
+      "mean_luma_difference": 84.418
+    },
+    {
+      "frame": 722,
+      "predicted_s": 24.067,
+      "decoded_pts_s": 24.08802,
+      "mean_luma_difference": 74.008
+    },
+    {
+      "frame": 846,
+      "predicted_s": 28.2,
+      "decoded_pts_s": 28.22135,
+      "mean_luma_difference": 68.027
+    },
+    {
+      "frame": 969,
+      "predicted_s": 32.3,
+      "decoded_pts_s": 32.32135,
+      "mean_luma_difference": 45.491
+    },
+    {
+      "frame": 1092,
+      "predicted_s": 36.4,
+      "decoded_pts_s": 36.42135,
+      "mean_luma_difference": 44.652
+    },
+    {
+      "frame": 1215,
+      "predicted_s": 40.5,
+      "decoded_pts_s": 40.52135,
+      "mean_luma_difference": 55.339
+    },
+    {
+      "frame": 1348,
+      "predicted_s": 44.933,
+      "decoded_pts_s": 44.95469,
+      "mean_luma_difference": 77.667
+    },
+    {
+      "frame": 1480,
+      "predicted_s": 49.333,
+      "decoded_pts_s": 49.36016,
+      "mean_luma_difference": 69.731
+    }
+  ],
+  "cut_method": "All expected cut frame PTS and cropped-frame luma changes measured on decoded video.",
+  "motion": {
+    "in": {
+      "scale": 1.1253,
+      "matches": 2137,
+      "inliers": 1758
+    },
+    "out": {
+      "scale": 0.88996,
+      "matches": 2354,
+      "inliers": 2296
+    }
+  },
+  "audio": {
+    "peak_sample": 0.85623,
+    "samples_at_full_scale": 0,
+    "timing": [
+      {
+        "clip": "group-01-paced.flac",
+        "position_s": 5.13,
+        "correlation": 0.946,
+        "narration_minus_picture_ms": 4.93
+      },
+      {
+        "clip": "group-01-paced.flac",
+        "position_s": 12.14,
+        "correlation": 0.842,
+        "narration_minus_picture_ms": 4.97
+      },
+      {
+        "clip": "group-01-paced.flac",
+        "position_s": 18.51,
+        "correlation": 0.904,
+        "narration_minus_picture_ms": 4.95
+      },
+      {
+        "clip": "group-02-paced.flac",
+        "position_s": 3.6,
+        "correlation": 0.941,
+        "narration_minus_picture_ms": 4.93
+      },
+      {
+        "clip": "group-02-paced.flac",
+        "position_s": 7.6,
+        "correlation": 0.838,
+        "narration_minus_picture_ms": 4.97
+      },
+      {
+        "clip": "group-02-paced.flac",
+        "position_s": 12.4,
+        "correlation": 0.893,
+        "narration_minus_picture_ms": 4.97
+      },
+      {
+        "clip": "group-03-paced.flac",
+        "position_s": 2.09,
+        "correlation": 0.733,
+        "narration_minus_picture_ms": 4.88
+      },
+      {
+        "clip": "group-03-paced.flac",
+        "position_s": 3.57,
+        "correlation": 0.815,
+        "narration_minus_picture_ms": 4.86
+      },
+      {
+        "clip": "group-03-paced.flac",
+        "position_s": 6.09,
+        "correlation": 0.799,
+        "narration_minus_picture_ms": 4.86
+      },
+      {
+        "clip": "group-04-paced.flac",
+        "position_s": 0.34,
+        "correlation": 0.934,
+        "narration_minus_picture_ms": 4.99
+      },
+      {
+        "clip": "group-04-paced.flac",
+        "position_s": 2.31,
+        "correlation": 0.928,
+        "narration_minus_picture_ms": 4.95
+      },
+      {
+        "clip": "group-04-paced.flac",
+        "position_s": 2.84,
+        "correlation": 0.914,
+        "narration_minus_picture_ms": 5.01
+      }
+    ]
+  },
+  "raw_video_md5": "0de53c8d8cf20f03e1165ecce0ec728e",
+  "final_video_md5": "0de53c8d8cf20f03e1165ecce0ec728e",
+  "master_matches_pcm": true,
+  "captions": "Proportional estimates, not word-level forced alignment.",
+  "subjective_audio_listening": "not performed"
+}
